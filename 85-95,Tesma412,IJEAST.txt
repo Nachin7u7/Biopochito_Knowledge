@@ -1,0 +1,612 @@
+International Journal of Engineering Applied Sciences and Technology, 2020
+Vol. 4, Issue 12, ISSN No. 2455-2143, Pages 85-95
+Published Online April 2020 in IJEAST (http://www.ijeast.com)
+PLASTIC POLLUTION: CAUSES, EFFECTS
+AND PREVENTIONS
+Obebe S.B., Adamu A.A.
+Department of Mechanical Engineering,
+Bayero University Kano,
+P.M.B. 3011, Kano, Nigeria
+Abstract - Most of today’s plastics are made from is concentrated around the current carrying the debris,
+Organic polymers produced from petroleum- plastic can be found off the coast of some islands.
+based Chemicals. This may change as scientists Mega-plastics and micro-plastics are normally used
+shift to developing plastics made from biologically in the manufacturing of packaging materials (such as
+based chemicals. With the production outspacing plastic bottles, plastic bags etc.), footwear and other
+almost every other material production, plastic domestic items. These are later found being washed
+waste is now one of the biggest environmental off of ships or discarded in landfills. Some of the
+scourges of the time. The scale of the challenge is items used in fishing activities are also found around
+daunting. The exposure of humans to plastic remote islands. All these are still known as micro-
+pollution also has health challenges. According to plastic, meso-plastic and macro –plastic.
+the state of plastics report, only nine percent (9%)
+of the nine billion tonnes of plastic in the world Plastics are in expensive and durable. These
+ever produced has been recycled. Most ends up in are the reason why the plastic production by humans
+landfills, dumps or in the environment especially are very high and the demand keeps on increasing
+the oceans. The research methodology used is day by day. Human activities have the potential to
+based on the interactions with the plastics endanger human life and the natural ecosystems. This
+industries, the Environmentalists, Medical is experienced when plastics such as plastic bottle,
+Practitioners, Ministry of Environment, Ministry plastic bags etc are being utilised/used for packaging,
+of Health, and Bottling Companies. This paper is after they are being utilised, it is realised that they are
+also based on visits to restaurants, and events discarded recklessly without thinking of what will be
+centres, examination of nooks, crannies, and the consequence. These plastic wastes litters
+drainages. everywhere when not well discarded/disposed
+affecting the wildlife, wildlife habitat, humans and
+Keywords –Landfills, Environment, Discard, Debris,
+producing chocking, and pungent odour. Therefore,
+Degradation, Biodegradable, Plastic, Recycling,
+plastic pollution can affect land, waterways and
+Environmental Effects, Health Effects,
+oceans. The figure 1 below shows plastic pollution
+afflicting land.
+I. INTRODUCTION
+Plastic pollution is the accumulation of
+plastic particles and objects in the Earth’s
+environment that adversely affect humans, wildlife
+and wildlife habitat [1]. Pollutants are substances that
+adversely affect the health, activities or survival of a
+population [2]. Every day, thousands of tons of
+pollutants are discarded into the air by natural events
+and human actions. Far more damaging are the
+substances discharged into the atmosphere by human
+actions [3]. Plastics acting as pollutants can be
+classified based on their sizes into three aspects
+which are: micro debris plastic, mega debris plastic,
+Fig.1. Shows Plastic Pollution Afflicting
+and micro debris plastic. According to [1], mega
+Land.
+plastics and micro plastics have accumulated in
+highest densities in the Northern Hemisphere, which
+85International Journal of Engineering Applied Sciences and Technology, 2020
+Vol. 4, Issue 12, ISSN No. 2455-2143, Pages 85-95
+Published Online April 2020 in IJEAST (http://www.ijeast.com)
+Source: wasteaid.org polymers from biologically based chemicals without
+having to use high temperatures. With proper
+Most plastics have chemical structure which makes decision and mass production, such bioplastics, could
+them to be highly resistant to many natural processes be lighter, stronger and cheaper, and the process of
+of degradation and as a result of this it takes them a making them could require less energy and produce
+long period of time to degrade. These two factors less pollution per unit of weight than is involved in
+have resulted into enormous presence of plastic the making of conventional petroleum-based plastics.
+pollution in the environment and at the same time Instead of being sent to landfills, packaging made
+affecting human health adversely. As the human from such bioplastic could be composted to produce a
+population grows exponentially, so do the demands soil conditioner, in keeping with the nutrient
+for plastic increases without thinking about the recycling principle of sustainability. Presently,
+consequences after being used/utilised when Toyota is investing 38billion dollar in a process that
+discarded/disposed. This population continue to grow makes plastics from plants. By 2020, it expects to
+as the amount of garbage produced by people control two-thirds of the world`s supply of such
+increases. These disposable products such as bottles bioplastics [4].
+of water, soda cans, plastic bag etc are
+discarded/disposed easily, but the accumulation of According to [2], billions of metric tons of
+these products have resulted to increase in the solid wastes are dumped, burned, and buried annually
+amounts of plastics pollution around the world. in the United States alone. This includes 50 billion
+non-returnable cans and bottles. Paper products make
+II. LITERATURE REVIEW up one-half of the total volume of solid wastes. In
+natural ecosystems, solid wastes are recycled but we
+Plastic debris is classified as either primary humans bury them in landfills or incinerate them.
+or secondary. Primary plastics are in the state of their Incinerators can add heavy metals and other
+original form when collected. Examples of these are pollutants to the air and leave a highly toxic ash that
+cigarette butts, microbeads, and bottle caps. must be disposed off safely. Land that is both
+Secondary plastics, on the other hand, are referring to available and acceptable for landfills is scare and
+smaller plastics that are obtained as a result of becoming scarer. All landfills eventually “leak”,
+degradation of primary plastics. posing a threat to groundwater supplies. That is one
+reason why communities increasingly take the “Not
+The search for biological based plastics In My Back Yard” (NIMBY) approach to landfills.
+dates from 1913 when a French Scientist and a On the plus side, more and more people now
+Brutish Scientist filed independently for patents on a participate in recycling programs. In addition to
+soy-based plastic. At that time, there was intense recycling, you can play a role by refusing to buy
+competition between the petrochemical and goods that are lavishly boxed and wrapped, packaged
+agricultural industries to dominate the market for in indestructible containers, or designed for one-time
+plastics made from organic polymers. Henry Ford, use.
+who developed the first Ford motorcar, supported
+research on the development of a bioplastic made According [1], estimation shows that 1.1 -
+from soybeans. A 1914 photograph showed him 8.8 million metric tons (MT) of plastic waste gets
+using an ax to strike the body of a car made from soy into the ocean from the surrounding coastal
+bioplastic to demonstrate its strength. But as oil communities each year. Living organisms, especially
+became rudely available, petrochemical plastics took seal marine animals become harmed either by
+over the market. Now with projected climate change mechanical effects such as problems related to
+and other environmental problems associated with the ingestion of plastic waste, entanglement in plastic
+use of oil, chemists are stepping up efforts to make objects, or through exposure to chemicals with the
+biodegradable and more environmentally sustainable plastics that interfere with their physiology. Among
+plastics from a variety of green polymers. Such the effects on humans include the disruption of
+bioplastic can be made from corn, soybeans, various hormonal mechanisms causing hormonal
+sugarcane, switchgrass, chicken feathers, and some disorder. As at the year 2012, there was an estimation
+components of garbage. Also the CO extracted from that there is approximately 165 million tons of plastic
+2
+coal-burning power plant emissions could be used in pollution in the world`s oceans. Research shows that
+this process. The key to making such biopolymers is China, Indonesia, Philippines, Thailand and Vietnam
+to find chemicals, called catalyst, which will dump more plastic in the sea than all other countries
+accelerate reaction that chemists can use to form in the world. A study gave estimation that there are
+86International Journal of Engineering Applied Sciences and Technology, 2020
+Vol. 4, Issue 12, ISSN No. 2455-2143, Pages 85-95
+Published Online April 2020 in IJEAST (http://www.ijeast.com)
+more than 5 trillion plastic pieces of different sizes
+such as microplastics, large microplastics,
+mesoplastics and microplastics floating on the sea. III. CAUSES OF PLASTIC POLLUTION
+The litter being discharged into the oceans is toxic to
+marine life and humans. The toxins that made up the The plastics causing the pollution are in
+components of plastic include diethyhexyl phthalate, different sizes from big to microscopic. There are
+which is a toxic carcinogen, as well as cadmium, many kinds of plastics. They exist depending on their
+mercury and lead. As at the year 2018, there was precursors and method for their polymerization. The
+availability of about 380 million tons of plastic being main contributory factors to the problem of plastic
+produced worldwide each year. From the 1950s up to pollution are fishing nets, plain old trash, disposing of
+2018, there was an estimate of 6.3 billion tons of plastic and garbage, and over-utilisation of plastics.
+plastic which has been produced worldwide, of which
+an estimated 9% has been recycled and another 12%  Fishing Nets: Fishing is an agricultural activity
+has been incinerated. normally practised all over the world. The
+commercial aspect of fishing is an economic
+According to [5] , he predicted that necessity in which people consume fish for their
+if the current consumption patterns and waste daily survival and maintenance of good balanced
+management practices continue, by 2050, there would diet. The ocean has faced different problems of
+be around 12 billion tones of plastic litter in landfills plastics pollution created by the fishing industry.
+and the environment. By this time, if the growth in The nets used for large scale fishing activities are
+plastic production continues at its current rate, them usually made of plastic. At the initial stage, these
+the plastic industry may account for 20 percent of the fishing nets become submerged in water, on
+world`s total oil consumption. The growing trend has spending much time it releases toxin at will.
+given nightmare to environmentalists and sanitation Later, they get broken up. This kills and harms
+agencies in Nigeria. Plastics litter all nooks and the local wildlife, but it ensures that pollutants
+crannies of major cities and towns. The most enter the water and fish of the area. According to
+common are plastic drinking bottles, food wrappers, [1], most ocean plastic pollution comes from
+plastic grocery bags, plastics bottle caps, straws and Chinese cargo ships as said by the ocean cleanup
+stirrers, plastic lids, other types of plastic bags, and spokesperson. The largest ocean-based source of
+foam take-away containers. Like in advanced plastic pollution is discarded fishing gear which
+countries, Nigerians have been caught up with a includes traps and nets, and it is estimated to be
+throwaway culture that treats plastic as a disposable up to 90% of plastic debris in some areas.
+material rather than a valuable resource to be Continental plastic litter gets into the ocean
+harnessed. No day passes without commuters largely through storm-water runoff, flowing into
+throwing plastic bottles on the streets. The watercourses or directly discharged into the
+indiscipline has reached a feverish level. Everywhere coastal waters. Plastic in the ocean has been
+you go, empty plastics litter the surroundings and shown to follow ocean currents which eventually
+becoming a nuisance. Most plastics do not form what is known as Great Garbage Patches.
+biodegrade. Instead, they slowly break down into The knowledge of the routes that plastic follows
+smaller fragments known as micro plastics. in ocean currents comes from the accidental
+Therefore, there have been important efforts to container drops from ship carriers. For example,
+reduce/alleviate the prominence of of free range in May 1990, the Hansa carrier, sailing from
+plastic pollution by reducing plastic consumption, Korea to the United States, broke apart due to a
+promoting plastic recycling, and litter cleanup. storm, which resulted into thousands of dumped
+shoes and these eventually started showing up on
+According to [6], Cameroon, among the the U.S. Western coast, and Hawaii. The
+other courtiers in the world, plastic, placed a ban on estimate show that over 400,000 marine
+non-biodegradable plastic shopping due to the mammals perish every year due to plastic
+adverse effects it has on the environment. These pollution in oceans. Marine organisms become
+plastic bags have made the roads and streets untidy caught in discarded/disposed fishing equipment,
+and clog seas and rivers. It has become a serious e.g. ghost nets. The ropes and nets used for
+threat to wildlife. These plastic bags are made using fishing activities are often made of synthetic
+energy and non-renewable resources such as oil materials such as nylon, which makes fishing
+which are unfriendly to the environment. equipment more durable and buoyant. These
+organisms can also become caught in circular
+87International Journal of Engineering Applied Sciences and Technology, 2020
+Vol. 4, Issue 12, ISSN No. 2455-2143, Pages 85-95
+Published Online April 2020 in IJEAST (http://www.ijeast.com)
+plastic packaging materials, and if the animals continuous. Most of the wastes in the form of
+continue to grow in size, the plastic can cut into plastic in landfills, are single-use items such as
+their flash. Equipment such as nets can also drag packaging. When plastics are being discarded
+along the seabed there by causing damage to /disposed in this way, it leads to accumulation.
+coral reefs [1]. But, disposing plastic wastes in landfills has less
+ Plain Old Trash: Plastics are found everywhere of a gas emission risk than disposal through
+along the streets and roads of every cities and incineration, the landfills has space limitations.
+towns in Nigeria making them to be untidy. The Another factor to be considered is that the liners
+cartons of some products such as can-milk, can- acting as protective layers between the landfills
+beverages, can-tomatoes are lined with plastics and environment can break, thereby leaking
+so as to allow proper packaging. Plastic drinking toxin and contaminating the nearby soil and
+bottles, water bottles, straws and stirrers used for water. The recycling of plastics is not enough to
+soft drinks in hotels, restaurants and events reduce the large number of plastics that litters
+centres for entertainment during conferences, everywhere. The process of recycling plastic
+seminars, symposiums, wedding receptions, could result to the release of plastic irritants and
+Annual General Meetings (AGMs) etc are harmful chemicals into the environment.
+disposed/discarded littering everywhere by the  Over-utilisation of Plastics: This refers to
+participants and invited guests ignoring the plastics being over-used. It is less expensive and
+environmental consequence. Some of these durable. These enable both the priviledged and
+products may even contain tiny plastic beads. less priviledged people in the society to afford
+Whenever one of these items is being patronising plastic materials/items. It is one of
+discarded/disposed or washed down a sink, the the most widely available and over – used item
+toxic pollutants pose threats to the environment in the world today. When plastic is disposed/
+there by causing harm. Trash dumps and landfills discarded, it does not decompose easily there by
+are major problems because the pollutants are polluting the land or air nearby when burnt in the
+allowed to get into the ground thereby affecting open air. Also, plastic items that are not properly
+the wildlife and groundwater. According to [1], discarded can be carried to oceans through storm
+the plastic pollution on the land poses a threat to waters.
+the plants and animals including humans
+occupying the land. The estimates of the amount IV. ENVIRONMENTAL EFFECTS OF
+of plastic concentration on land are between four PLASTIC POLLUTION
+and twenty three times that of the ocean. The
+amount of plastic poised on the land is greater Plastics consist of major toxic pollutants
+and more concentrated than that in the water. having the potential to cause important harm to the
+ Disposing of Plastic and Garbage: Plastics environment in the form of water, land and air
+have complex chemical composition. This makes pollution. Plastic is a material that is non-
+plastic to be durable and do not break down biodegradable, hence it can wreak havoc on natural
+easily. Plastics and resins have different environment resulting into long-term issues for
+properties related to contaminant absorption and animals, plants and humans. The distribution of
+adsorption depending on their chemical plastic debris varies due to some factors among
+composition. The polymer degradation takes a which are wind and ocean currents, urban areas,
+long period of time due to saline environments coastline geography, and trade routes. The population
+and cooling effect of the sea. These are of humans in some areas also plays a large role in
+contributory factors to the persistence of plastic this. Plastic are normally found in enclosed regions
+debris in certain environments. Findings carried such as nooks and crannies of cities and towns
+out by the marine experts have made them to thereby affecting the environment. This plays the role
+predict the rates of decomposition of different of distribution of organisms to remote coasts that are
+plastic products. It is estimated that a plastic not their natural environments. Among the effects
+beverage holder will take 400 years, a foam plastic pollution has on our environments are
+plastic cup will take 50 years, a disposable nappy groundwater pollution, upsetting of the food chain,
+will take 450 years, and fishing line will take 600 killings of animals, land pollution, poisonous ability,
+years, to degrade. The burning of plastic is toxic air pollution, expensiveness.
+which can harm the atmospheric conditions
+resulting to deadly illness. Therefore, if it is in a  Groundwater Pollution: Groundwater is water
+landfill, the releasing of toxins in that area is that is present in rocks or unconsolidated
+88International Journal of Engineering Applied Sciences and Technology, 2020
+Vol. 4, Issue 12, ISSN No. 2455-2143, Pages 85-95
+Published Online April 2020 in IJEAST (http://www.ijeast.com)
+materials below the Earth’s surface.  Killings of Animals: The availability of plastic
+Groundwater forges a link between surface water wastes such as plastic bags and containers, six-
+systems and the material in Earth’s Crust [7]. ring plastic can holders etc in the crannies and
+According to [8], groundwater in its natural state nooks of the environment that are being
+tends to be relatively free of contaminant in most discarded each day has resulted in the death of
+areas. Because it is a widely used source of some animals such as duck, dolphins, fish, fowl,
+drinking water, the contamination of turkey, tortoises etc in the environment when
+groundwater can be a very serious problem. Our they become trapped in them or poisoned from
+drinking water, whether we buy it in bottles or the toxins released by plastics wastes. This
+get it out of the tap, originally comes from causes adverse effects to the surrounding animals
+streams and lakes on Earth’s surface or from thereby affecting the ecosystem. According to
+groundwater [7]. This shows that the world’s [1], many marine organisms such as fish, turtles,
+water is in great danger due to the leaking of birds etc have become entangled in plastic debris
+plastics and waste. When rain falls, all these which is responsible for their deaths. These
+garbage dumps, landfills, and plastic wastes that animals become caught along the way in the
+litters everywhere become leached into the debris and end up suffocating or drowning. Due
+groundwater supplies which is part of our to their inability to untangle themselves, they
+drinking water. Groundwater and reservoirs are also die from starvation or from their inability to
+susceptible to leaking environmental toxins escape predators. Being entangled also often
+thereby resulting into contaminated water. results in severe lacerations and ulcers. It was
+Plastics have littered and polluted the world’s estimated that at least 267 different animal
+ocean having adverse effects on it. This has species have suffered from entanglement and
+caused devastating environmental consequences ingestion of plastic debris in the 2006 report
+on many marine species thereby creating adverse known as plastic debris in the World’s Oceans.
+effects on the people consuming fish and other [5] said that the economic damage caused by
+marine life for their nutrients. plastic waste is vast. Studies reveal that the total
+ It Upsets the Food Chain: A food chain is a economic damage to the world ‘s marine
+linear sequence of who eats whom in an ecosystem amounts to at least 3 billion dollar
+ecosystem. Most species belong to more than one yearly. It has also impact on the tourism, fishing
+food chain, especially when they are at a low and shipping industries.
+feeding level [2]. An ecosystem consists of one  Land pollution: Plastic waste are normally
+or more communities of organisms interacting dumped in landfills. When this takes place, there
+with one another and with the physical is interaction with water there by forming
+environment though a flow of energy and a hazardous chemicals. When these chemicals seep
+cycling of materials [2]. According to [2], each underground, the quality of water become
+species in an ecosystem has its own position in a degraded. Wind has contributed to plastic
+hierarchy of feeding levels/tropic levels. A key pollution thereby carrying and depositing plastic
+factor in how any ecosystem functions is the from one place to another, increasing the land
+transfer of energy from one of its feeding level to litter. The plastic wastes can also get stuck on
+another [2]. The food chain consists of trees, fences, towers, poles, traffic lights, roofs
+producers, consumers and decomposers. Most of etc and the animals coming in contact with them
+the organism in the food chain feeds on the in the surrounding and might suffocate them
+plastic wastes. The plastic wastes come in leading to death. According to [9], the supply of
+different sizes be it large or small. Due to this, open land and a free- enterprise system of waste
+the tiniest organism in the world such as collection and disposal led most American
+plankton is being. affected by plastic pollution. communities to opt for dumping urban refuse in
+When these organisms, being producers, feed on landfills. In earlier periods, most of these were
+plastics, they become ingested and poisoned, simply open dumps on the land, a menace to
+thereby causing problem for the higher animals, public health and esthetic blot on the landscape.
+being consumers, that depend on them for food Beginning in the 1960s, more stringent Federal
+in the food chain. This leads to obstruction in the controls began to require waste disposal in what
+food chain and ecosystem as whole. Also, this was considered a more environmentally sound
+can cause a lot of ingestion of highly toxic manner called the sanitary landfill. This involves
+carcinogens and chemicals in plankton, fish, and depositing refuse in a natural depression or
+mainly the humans, through the food chain. excavated trench, compacting it, and then
+89International Journal of Engineering Applied Sciences and Technology, 2020
+Vol. 4, Issue 12, ISSN No. 2455-2143, Pages 85-95
+Published Online April 2020 in IJEAST (http://www.ijeast.com)
+covering it each day with soil to seal it. Open because the plastic blocks the digestic tract of the
+dumping was outlawed in 1976. Some 75% of animal. Sometimes, marine mammals become
+the country’s municipal waste is disposed of by entangled in plastic products such as nets, which
+landfill. In the 1970s and 1980s, there was a real can harm or kill them. The processes of
+fear that the available, affordable, or permitted producing, storing, using, disposing of, and just
+landfill sites were rapidly disappearing the cost being around plastics can be totally
+of solid waste disposal would soon greatly dangerous/detrimental to living things. Toxins
+increase. Some two – thirds of all landfills in from emissions, fly ash, and slag in a burn pile
+operation in the late 1970s were failed and closed can travel long distances and deposit in soil and
+by 1990, and more than half the cities on the East water, eventually entering human bodies after
+Coast were without any local landfill sites in the being accumulated in the tissues of animals and
+middle 1990s. Because of changes in garbage plants.
+economics during the 1990s, however, those  Air Pollution: It is the presence of chemicals in
+earlier fears proved unnecessary. the atmosphere in concentrations high enough to
+Plastic pollution on land poses a great harm organisms, ecosystem, or human made
+threat to the plants and animals including materials, or to alter climate [4]. Today, air
+humans who inhabit the land and making them pollution is a global problem; areas far from the
+not comfortable with the environment. polluting source may be adversely affected as at
+Mismanaged plastic wastes ranges from sixty atmospheric, circulation moves pollutants freely
+(60) percent in East Asia and Pacific to one (1) without regard to political boundaries [3]. When
+percent in North America. The percentage plastics are burnt in the open air, landfills or
+mismanaged plastic waste reaching the ocean incinerators, poisonous/toxic chemicals are
+annually and thereby becoming plastic marine released thereby causing environmental
+debris is between one third and one half the total pollution. Also, discarded plastics contribute to
+mismanaged wastes for that year. Chlorinated Greenhouse gas emission to the atmosphere
+plastic can release harmful chemicals into the having adverse effects on both humans and
+surrounding soil, which can then seeps into animals when inhaled. Therefore, the polluted air
+groundwater or other surrounding water sources when inhaled by animals and humans affect their
+and also the ecosystem of the world. This can health thereby causing endocrine and respiratory
+result to serious harm to the species that drink problems etc.
+the water [1]. As the toxic chemicals released  Expensiveness: Plastic pollution is expensive.
+from plastic wastes on interaction with water As landfills and incinerators are common
+seeps into the soil, it makes the soil to be infertile everywhere, it costs millions of Nairas/Dollars
+and affects the plant growth. The landfills every year to clean up the affected areas after
+located near oceans often contribute to ocean being exposed. This has led to the loss of life to
+debris because the content is easily swept up and animals, plants, and humans inhaling toxical
+transported to the sea by wind or small chemicals from plastic wastes. The land becomes
+waterways like rivers and streams. Marine debris more valuable as it is being used for different
+can also result from sewage water that has not purposes and to find a place to put garbage and
+been efficiently treated, which is eventually trash has become a problem in many parts of the
+transported to the ocean through rivers. world. Excess pollution results into decrease in
+ Poisonous Ability: The plastic pollution is tourism and recreational centres in the affected
+poisonous. Plastic pollution has the potential to areas thereby affecting the economy.
+poison animals, which can then adversely affect
+human food supplies. A number of toxic V. HEALTH EFFECTS OF PLASTIC
+chemicals are artificially used by man to produce POLLUTION
+plastic. Generally, the use of and exposure to
+plastics has been linked to numerous health Plastic pollution occur when plastic
+concerns which is affecting people all over the accumulates/gathers in an area and begins to have
+world. The plastic pollution is highly detrimental negative impact on the natural environment thereby
+to large marine mammals. It poses single greatest creating problem for plants, wildlife, and the human
+threat to them. Some marine species, such as sea population. This involves killing plant life, and
+turtles, have been found to contain large posing dangers to humans and local animals. Plastics
+proportions of plastics in their stomach. When is an incredibly useful material both at home and
+this occurs, the animal because starved. This is
+90International Journal of Engineering Applied Sciences and Technology, 2020
+Vol. 4, Issue 12, ISSN No. 2455-2143, Pages 85-95
+Published Online April 2020 in IJEAST (http://www.ijeast.com)
+larger societies, and it is made from toxic chemical chain. Therefore, consumers need to be very
+compounds which can cause illness in humans. careful/cautious of chemicals leaching into food or
+drink products. It is advisable for humans to keep
+According to [1], the study carried out in away from PVC (often found in pipes) and PS
+2017 showed that 83% of tap water samples taken (Styrofoam, often used as food/drink containers).
+around the world contained plastic pollutants. This
+was the first study to focus on global drinking water Most plastics originate from crude oil. It is
+pollution with plastics, and showed that with a only the plastic labeled PLA that are made from the
+contamination rate of 94%,tap water in the United sugars in corn or other plant such as cassava etc.
+States was the most polluted, followed by Lebanon research showed that 99% of plastics come from
+and India. European countries such as the United fossil fuels. The extraction of oil and gas, especially
+Kingdom, Germany and France had the lowest hydraulic fracturing for natural gas, releases an array
+contamination rate, through still as high as 72%. This of toxic substances into the air and water, often in
+means that people may be ingesting between 3,000 large volumes. These toxins have direct and
+and 4,000 microparticles of plastic from tap water per documented impact/effects on eyes, skin, and other
+year. The analysis found particles of more than 2.5 sensory organs, the nervous, respiratory, and
+microns in size, which is 2500 times bigger than a gastrointestinal systems, brain, and liver of humans.
+nanometer. Currently, it is not clear if this When converting fossil fuel into plastic resins and
+contamination is affecting human health, but if the additives, carcinogenic and other highly toxic
+water is also found to contain non-particle pollutants, substances are releases into the air. The effects of
+there could be adverse effects on human well-being, exposure to these substances include reproductive
+according to scientists associated with the study. and developmental problem, impairment of the
+nervous system, leukemia, cancer, and genetic
+Plastic is known to disrupting hormonal impacts such as low birth weight. The industry
+growth and carcinogens. The chemicals that are used workers and communities that are neighours to
+in the production of the main feedstocks for plastics refining facilities are at a greatest risk and face both
+have some known human health impacts/effects chronic and acute exposures during uncontrolled
+which include neurological, cancer, reproductive, and releases and emergencies.
+developmental toxicity, impairment of the immune
+system, birth defects etc. research showed that the In the environment, the microplastics enter
+human health impacts/effects of plastic production the body of humans through direct exposures
+have made us to know that complex, important, resulting into ingestion or inhalation which can lead
+intersecting and dangerous human health to an array of health impacts/effects which include
+impacts/effects occur at every stages of the plastic oxidative stress, inflammation, genotoxicity,
+lifecycle which ranges from wellhead to refinery, apoptosis, necrosis, dizziness and unconsciousness,
+from store shelves to human bodies, and from waste which are linked to an array of negative health
+management to the current impacts as water, air, and outcomes which include cancer, cardiovascular
+soil pollution. It is unhygienic for human body to be diseases, diabetes, chronic inflammation,
+exposed to the toxins released from plastics. In the inflammatory bowel disease, rheumatoid arthritis,
+manufacturing of plastics, the health concerns/issues auto- immune conditions, neuro-degenerative
+is of great consideration which has much focus on diseases, and stroke.
+additives (such as bisphenol A (BPA) and a class of
+chemicals called phthalates) that go into plastics VI. PREVENTION OF PLASTIC
+during the manufacturing process, which make them POLLUTION
+to be more flexible, durable, and transparent. The
+utilisation of plastic products normally leads to The rate at which plastic waste grows in the
+inhalation and/or ingestion of large amount of both world today is discouraging and uncalled for. A
+microplastic particles and hundreds of toxic global plastic wastes disaster is being faced by people
+substances with known or suspected developmental, which is suffocating our environment and causing
+carcinogenic, or endocrine disrupting impacts/effects. damage to the ecosystems. These ecosystems need to
+The use of plastic can also be connected with public be protected from future damage and actions need to
+hygiene and prevention of bacterial contamination. be taken to establish a world with free-plastic wastes.
+For instance, the people in Taiwan, normally use The industrialists are in possession of the ability to
+plastic straws to drink everything in liquid form from change the various ways the world utilises/uses and
+beer to milk out of fear of a contaminated supply wastes plastic. So, the ecosystems, wildlife and
+91International Journal of Engineering Applied Sciences and Technology, 2020
+Vol. 4, Issue 12, ISSN No. 2455-2143, Pages 85-95
+Published Online April 2020 in IJEAST (http://www.ijeast.com)
+oceans need to be restored to a healthy state and being reduced. Plastic is a useful material, but it
+change the world into one with no plastic waste. is very important that plastic waste is properly
+Some of the measures reducing plastic wastes are: recycled and does not end up in the environment.
+A great job needs to be done on recycling
+ Reuse: Reusability refers to the use of materials because findings show that less than 14 percent
+more than once in their original form instead of of plastic packaging is recycled. So people need
+throwing away after each use. This does not to avoid plastic packing and do not buy water in
+only ensure the maximum use of the material life plastic bottles.
+span but also reduces waste. Reuse has  Educate Businesses: Education is an important
+increasingly been accepted as playing a vital part solution in order to increase awareness and
+in addressing a wide range of social challenges behavioural/attitudinal change. People need to be
+related to poverty, health and well-being. It guided and advised on plastic disposal so as to
+should be made known to the public that, reuse is prevent the occurrence of plastic pollution. There
+not specifically a waste issue. It is an opportunity is need to speak to operators/owners of local
+for goods to have a second life. Never the less, to restaurants and businesses about that the
+some extent, it allowed reduction in the amount alternatives that they can divert to for stokinr,
+of non-biodegradable plastic bags used [6]. packaging items. Many companies are springing
+Plastic items can be reused or used for different up with excellent low-cost replacements, such as
+purposes such as the bottled soft drinks after use, bamboo utensils in place of plastic ones. The
+instead of8 throwing it away, it is used to bottle operators of restaurants, events centres, and
+the processed product of maize, guinea corn, businesses need to be guided to refuse straws
+millet etc in Nigeria and other parts of the world. when requested by their customers to drink
+Poor management of the plastic can cause beverages, beers and soft drinks such as Coca-
+pollution, although it has some advantages also. cola etc. They should not allow their customers
+It is important for humans to put into to use any plastic drinking straws. Rather, they
+consideration how plastic can be reused. People can use glasses at the bar; restaurant or events
+should bring their own reusable shopping and centres and bring their own drinking straws made
+produce bags to markets, and avoid using single - of glass, steel or bamboo.
+use plastic bags. Use a shopping bag and do not According to [5], National Environmental
+use the available plastic bags. Findings showed Standard, and Regulation Enforcement Agent,
+that many companies are presently selling (NESRER A) has aligned with the Food
+reusable water bottles as a substitute, thereby Beverage Recycling Alliance (FBRA) and other
+reducing plastic waste and exposure to leaking manufacturers to fight the plastic menace.
+bottles. Pioneer members of the alliance are Coca-cola
+ Reduce: In order to reduce plastic pollution, Nigeria Ltd., Nigerian Bottling Company Ltd
+there is need to reduce our usage of plastic. This (NBC), Nigerian Breweries PLC, Seven-up
+translates to changing our daily attitudes and Bottling Company Limited and Nestle Nigeria
+avoiding the use of plastic when there is a better Limited. FBRA is a global framework of action
+alternative to it and only using plastic when it is for a collaborative and partnership approach
+seriously needed. Plastic packaging need to be between government, business and the larger
+avoided. Today, shops are seen offering products society towards achieving a zero-waste society.
+such as cereals, nuts, beans and pasta without The alliance is committed to ensuring through its
+packaging. Instead, reusable bags or jars are educative and communication change awareness
+used. programmes, proper waste disposal, collection
+ Recycle: Recycling of plastic involves collection and recycling of packaging waste. the
+of plastic waste and reprocessing it into new chairperson of the alliance, Mrs. Sade Morgan
+products, in order to reduce the amount of plastic told the guardian that FBRA is an industry –
+in the waste stream. It is known that plastic does driven producers’ Responsibility Organization
+not break down easily, so to recycle plastic mean that is committed to achieving a cost-effective
+it is still plastic, but it can be used for another and efficient post-consumer polyethylene
+purpose entirely. Recycling does not cut down on terephthalate (PET) bottles collection scheme
+plastic, it is still the existing plastic that are used through recognise collectors and recyclers in
+for recycling processes but are transformed to a Nigeria. She explained that the alliance has
+new one. Therefore, recycling process does not structured its implementation programmes into
+mean that the amount of plastic or exposure is three categories. First: Communication and
+92International Journal of Engineering Applied Sciences and Technology, 2020
+Vol. 4, Issue 12, ISSN No. 2455-2143, Pages 85-95
+Published Online April 2020 in IJEAST (http://www.ijeast.com)
+advocacy intervention to educate the populace on proper waste disposal. This would culminate in
+proper waste disposal of PET. Second: developing effective collection systems and then
+Collection of post-consumer waste PET from the recycling of packaging wastes. This must be in
+environment through designated collectors and partnership with federal and state governments,
+placement of bins in strategic locations. Third: regulatory agencies, private collectors, recyclers
+Partnership with recyclers or off – takers to and other relevant stakeholders as added by
+convert the collected PET to other uses like Morgan.
+energy, fiber and textiles. The Nigerian Bottling Company Ltd (NBC)
+ Government Intervention: The lawmakers and which is one of the leading manufacturers of
+government need to arise and get involved in the plastic bottled products, revealed that the country
+prevention of plastic pollution so as to create fear has a Post-Consumer Packaging Waste
+in public and allow strict adherence to preventive Management Policy Statement, which support
+measures to take place. Presently, awareness and the collection and recycling of all packaging
+sensitization is on-going all over the globe on wastes, including PET and guide its activities.
+plastic pollution. Various governments are NBC is taking measures to engage in public
+planning different measures to reduce the volume awareness campaigns, selective waste collection
+of plastic waste. For instance, the Government of education and anti-littering campaigns. Littering
+Belgium has concluded and agreed with Detic, of our environment is the major culprit in
+which is an association for producers and environmental pollution and once this is
+distributors of cosmetics, cleaning and addressed; our streets, drainages and waterways
+maintenance products, adhesives and sealants. will be free from plastic [5].
+Here, the Government focuses on how to fully  Use of Oxo-Biodegradable Additive:
+replace plastic microbeads in cosmetics and Scientists are making collaborative efforts
+rinse-off products for oral care by the end of the around the world to find lasting and
+year 2019. contributory solution to the negative impact
+Based on the United Nation (UN) of plastics materials (which cause litter,
+conference on oceans in the year 2019, the choking of drainage system and marine life)
+member states made agreement to reduce the use on the environment through on-going
+of plastics and microplastics in the long term. research.
+The European Union (EU) has planned to restrict
+the one-off use of plastic and during the World According to [10], a lot of technologies are
+Environment Day in the year 2018, plastic waste being developed for recycling of plastics while
+was put in the spotlight by the UN to be other efforts are being made on other areas
+discussed and deliberated upon. including how to make plastics to be bio-
+According to [6], the ban on non- degradable. The contributory solution, based on
+biodegradable plastic shopping bags has taken a the recent discovery, using just 1% Oxo-
+heavy toll on the subsistence economy of biodegradable (OBD) additive in the
+Cameroon. Sellers and consumers of non- manufacture of plastics materials. This additive
+biodegradable plastic shopping bags are expected (OBD) is said to make any various plastic
+to comply with the new regulation materials biodegrade after a short period of time.
+prohibiting/stopping the use of non- A number of countries in Europe, Latin America,
+biodegradable plastic shopping bags and South Asia, Middle East and Africa are already
+encouraging the use of thicker, more durable using OBD in tackling the menace of plastics
+recyclable bags. that have escaped collection and therefore
+According to [5], Mrs. Shade Morgan said pollutions the environment. The need for Oxo-
+that FBRA and Lagos State Government will biodegradable (OBD) plastics is indeed obvious.
+jointly found public awareness campaigns and Thousands of tons of plastic waste is escaping
+advocacy on appropriate packaging waste collection, getting into the world’s environment
+disposal systems. Besides this, the alliance has a every day, and unless treated with just a 1%
+plan of activities, which includes collection of inclusion of Oxo- biodegradable additive will
+PET in partnership with identified collectors to remain there for decades. Oxo-biodegradable
+retrieve and clear PET from streets, landfills and plastics have been independently tested and
+waterways. The alliance is fully committed to found ultimately biodegradable on land or in the
+driving through its educative and communication sea. The best and most pragmatic option remains
+change awareness programmes that there is to increase the infrastructure for the collection
+93International Journal of Engineering Applied Sciences and Technology, 2020
+Vol. 4, Issue 12, ISSN No. 2455-2143, Pages 85-95
+Published Online April 2020 in IJEAST (http://www.ijeast.com)
+and recycling of plastics and at the same time Humans drinks a lot of water everyday so as
+make it mandatory for the use of Oxo- to keep the body system hydrated throughout the day.
+biodegradable additives, which will then help to This is mainly achieved by taking plastic water
+mitigate the menace of plastic waste that escapes bottles, due to its portability. Most of these are only
+collection and ends up polluting the country. recommended for single use, signifying that
+whenever a bottle is finished by someone, it goes into
+VII. FINDING AND SUGGESTIONS the trash. Also, it is unfortunate today that commuters
+and motorists plying our highways have littered our
+ Plastic bags and garbage that are thrown into roads with plastic bottled water and soft drinks.
+the ocean have devastating effect on sea Plastic bottles are found at the both sides of the road
+animals. being discarded recklessly by the commuters after
+ Over 60% of the trash that ends in dustbin being used neglecting the consequence. So there is
+could be recycled. need to get rid of this menace.
+ Plastic bags that are thrown into the ocean
+kill over a million sea creatures a year. The resin based plastic producers need to
+ Plastic pollution threatens food safety and change their practices and mode of operations. This is
+quality, human health, coastal tourism, and because the consumers do not want the world to be
+contributes to climate change. destroyed by plastic waste. So there is need to switch
+to recycled plastics.
+ Americans normally use over two and a half
+million plastic bottles every thirty minutes,
+and most of them are simply thrown away People are enjoined/advised to avoid bring
+plastic bags to their various homes and purchasing
+rather than recycled.
+items with too much packaging. This way you can
+ Findings show that bodies of 90% of
+help in contributing towards the environment in the
+Seabirds contain plastic debris.
+form of reducing plastic pollution whose ill effects
+ Plastics contribute to approximately 10% of
+are not reversible. Plastic bags can be replaced by
+discarded waste
+reusable bags. This paper urges everyone to shift to
+ Research suggested that by 2050, there
+using recycled plastic, and contribute to a fund to
+could be more plastic than fish in the oceans
+help clean up our world.
+by weight.
+ Findings show that there are ten (10) largest IX. REFERENCES
+emitters of oceanic plastic pollution
+worldwide which are from the most to the 1. https://en.m.Wikipedia.org/wiki/plastic
+least: China, Indonesia, Philippines, pollution Accessed 4th November, 2019.
+Vietnam, Sri Lanka, Thailand, Egypt, 2. Starr, C. and McMillan, B. (2007). Human
+Malaysia, Nigeria, and Bangladesh. Biology, Seventh Edition, Thomson
+Brooks/Cole, Belmont, California,
+VIII. CONCLUSION pp.464,466,481-482
+3. Fellman, J.D.; BJelland, M.D.; Montello,
+Plastic is non-biodegradable. It is nearly D.R.; Gettis, A. and Gettis, J. (2013).
+impossible for it to break down. It sticks around for a Human Geography: Landscapes of Human
+long number of years longer (e.g up to 1,000 years Activities, Twelfth Edition, McGraw-Hill
+longer) than other forms of trash. Plastic is basically Companies, New York, pp.431.
+everywhere. Negligence is the main cause of plastic 4. Miller Tyler, JR. G. and Spoolman, S.E.
+pollution. The estimation shows that 80% of marine (2010). Environmental Science, Thirteenth
+litter emanates/originate from land. This plastic Edition, International Edition, Brook/Cole,
+pollution comes mainly from household waste, which Belmont, California, pp.370, 412.
+is poorly recycled, dumped in landfills or abandoned 5. Uwaegbulam, C.; Nwannekanma, B. and
+in nature. These wastes are carried by the winds, Gbonegun, V. (2018). Producers’
+pushed by the rains into sewers, streams, rivers, and Responsibility and Plastic Pollution Crisis,
+finally in the oceans. Natural disasters such as floods The Guardian Newspaper, (Vol. 35 No.
+must be put into consideration as other causes of 14350, pp.32-33).
+pollution as well. 6. Njomo, L.M (2019). The Ban on Plastic
+Shopping Bags in Cameroon: An
+Exploratory Study of Resilience Strategies
+94International Journal of Engineering Applied Sciences and Technology, 2020
+Vol. 4, Issue 12, ISSN No. 2455-2143, Pages 85-95
+Published Online April 2020 in IJEAST (http://www.ijeast.com)
+of Subsistence Marketplaces. International
+Journal of Innovative Science and Research
+Technology. (Vol. 4 No. 4, pp. 475-493).
+7. McConnel, D.; Steer D.; Knight, C. and
+Owens, B. (2010). The Good Earth:
+Introduction to Earth Science, Second
+Edition, McGraw-Hill Companies, New
+York, pp. 316.
+8. Plummer, C.C.; Carlson, D.H. and
+Hammersley, L. (2010). Physical Geology,
+Thirteenth Edition, McGraw-Hill
+Companies, New York, pp.292.
+9. Fellman, J.D.; Gettis, A.; Gettis, J. and
+Malinowski, J.C. (2005). Human
+Geography: Landscapes of Human
+Activities, Eight Edition, McGraw-Hill
+Companies, New York, pp.509-510.
+10. Phillips, A. (2019). Plastics and use of Oxo-
+biodegradable, The Guardian Newspaper,
+(Vol.48 No. 56, pp.44).
+95

@@ -1,0 +1,1337 @@
+JOURNAL OF ADVANCED VETERINARY AND ANIMAL RESEARCH
+ISSN 2311-7710 (Electronic)
+http://doi.org/10.5455/javar.2025.l893 March 2025
+A periodical of the Network for the Veterinarians of Bangladesh (BDvetNET) VOL 12, NO. 1, PAGES 260–279
+REVIEW ARTICLE
+Microplastic pollution in the marine environment: Sources, impacts, and degradation
+Osamah A. Ahmad1 , Mamdoh T. Jamal1 , Hamdah S. Almalki2 , Abeer H. Alzahrani2 , Amirah S. Alatawi2 ,
+Md Fazlul Haque3
+1Department of Marine Biology, Faculty of Marine Sciences, King Abdulaziz University, Jeddah, Saudi Arabia
+2Department of Animal Biology, Faculty of Sciences, King Abdulaziz University, Jeddah, Saudi Arabia
+3Department of Zoology, Faculty of Biological Sciences, University of Rajshahi, Rajshahi, Bangladesh
+ARTICLE HISTORY
+ABSTRACT
+Received November 26, 2024
+Microplastics (MPs) are tiny particles derived from plastic, and their high fragmentation poses Revised January 05, 2025
+a significant threat to the marine environment. MPs can originate from various sources, such as Accepted January 15, 2025
+Published March 25, 2025
+primary or secondary sources as well as internal or external sources. However, in marine envi-
+ronments, MPs mainly enter from external sources, such as plastic waste, debris from land-based
+KEYWORDS
+activities, tourism, shipping, and atmospheric deposition. MP accumulation in marine ecosystems
+is also influenced by the use of plastic equipment, aquaculture feed, health products, and par- Degradation; ecotoxicity; marine
+organisms; pollution; microplastics
+ticular environmental conditions. Understanding the ecotoxicological effects of environmentally
+relevant concentrations of MPs on the health of marine organisms is crucial. The effects of MPs
+on the health of marine organisms are well reported by different studies, highlighting their inter-
+actions with a wide range of marine life, including plankton, invertebrates, crustaceans, corals,
+© The authors. This is an Open Access
+seagrass, fish, and even humans. Thus, MPs have been reported as a notorious pollutant because
+article distributed under the terms of
+of their deleterious impacts on the morphology, physiology, immunology, behavior, reproduction,
+the Creative Commons Attribution 4.0
+and heredity of marine organisms. Moreover, most MPs are slowly degradable, and degradation
+License (http://creativecommons.org/
+is dependent on various biotic and abiotic factors, resulting in continuous accumulation in the licenses/by/4.0)
+marine environment. This review provides an in-depth explanation of the sources of MPs, along
+with their impacts on marine organisms, ecosystems, aquaculture, and human health. In addition,
+it will discuss the degradation of MPs in the marine environment to explore the potential strate-
+gies for reducing the harmful impacts of MPs.
+Introduction United States with 37.83 million tons and Germany with
+14.48 million tons. Other countries such as Brazil, Japan,
+Plastics are materials made from various synthetic and
+Pakistan, and Nigeria are also major contributors to global
+semisynthetic organic ingredients that are initially soft and
+plastic production, with India ranked 15th [5]. Moreover,
+eventually become hard or slightly flexible [1]. Plastics find
+various other pollutants, including petroleum hydrocar-
+widespread use in everyday life due to their lightweight,
+bons, textile dyes, and industrial effluents, can be degraded
+durability, low cost, and excellent ductility [2]. Over the
+by microorganisms [6–12]. In contrast, plastics are highly
+past 70 years, plastic production has skyrocketed, reach-
+resistant to microbial biodegradation, leading to their pro-
+ing 368 million tons in 2019, marking the era as a plas-
+longed persistence in the environment and posing a sig-
+tic world [3]. The global production of plastics has surged
+from 1.0 million tons in the 1950s to 7.0 billion tons annu- nificant environmental challenge [13,14]. Improper waste
+ally by 2020, with an annual increase of 10%. By 2025, management and disposal lead to large quantities of plas-
+production is expected to rise to 15.7 billion tons [4]. tic waste entering the environment, contributing to severe
+In comparison to other regions, plastic consumption pollution. Once in the environment, plastics gradually
+in Asian countries is relatively lower. China is the largest break down into smaller particles, known as microplastics,
+producer, contributing 59.08 million tons, followed by the which have become a global environmental issue [15].
+Contact Md Fazlul Haque drfazlul@ru.ac.bd Department of Zoology, Faculty of Biological Sciences, University of Rajshahi, Rajshahi, Bangladesh.
+How to cite this article: Ahmad OA, Jamal MT, Almalki HS, Alzahrani AH, Alatawi AS, Haque MF. Microplastic pollution in the marine environment: Sources, impacts,
+and degradation. J Adv Vet Anim Res 2025; 12(1):260–279.
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 260Although plastic materials are relatively new mate- fish species collected from the North Sea at different loca-
+rials, they cover almost all aquatic environments, result- tions [30].
+ing in the reduction of sources for safe and pollutant-free MPs have been shown to have a range of harmful effects
+water [16,17]. On the other hand, the global water demand on marine organisms, including genotoxicity, neurotoxic-
+nearly doubles every 20 years due to population growth ity, reduced feeding activity, growth delays, and decreased
+and industrial expansion [18]. This study highlights the reproductive fitness [31–35] (Table 1). Marine species
+critical role of plastic as a pollutant carrier, impacting both are also at risk of eating more pollutants and dangerous
+human and marine life. Microplastics (MPs) often contain substances when MPs get into the food chain. For exam-
+synthetic polymers that do not break down, such as poly- ple, toxic heavy metals that stick to the surface of MPs or
+ethylene (PE), polypropylene (PP), polyamide (PA), polyvi- are built into their structure [36]. These contaminated
+MPs pose significant risks to both human and marine ani-
+nyl chloride (PVC), polystyrene (PS), and PE terephthalate
+mal health. Hydrophobic pollutants in seawater tend to
+(PET) [19,20]. These polymers are frequently present as
+attach to plastic debris under typical environmental con-
+the main ingredients in MPs, which come in varying sizes,
+ditions [37]. The impacts of these pollutants are especially
+such as 10, 5, 2, and 1 mm in diameter [5,19–21].
+concerning because they are toxic, bioaccumulative, and
+Besides packaging, fishing equipment such as fish nets,
+persistent. Plastics transport harmful compounds and
+ropes, and fishing lines are often made from polyolefins.
+enhance their longevity in the environment [38].
+These plastics absorb toxic pollutants such as polychlo-
+Plastic waste has been widely reported in marine
+rinated biphenyls (PCBs) and dichlorodiphenyltrichlo-
+environments, including remote locations like the Pacific
+roethane (DDT) more readily [22]. Moreover, MPs also act
+islands [1,39]. Key sources of plastic waste entering the
+as carriers for heavy metals in the environment, facilitating
+ocean include urban, industrial, boating, shipping, fishing,
+their transport [23]. MPs interact with heavy metals such
+and aquaculture activities [1]. Studies worldwide have
+as cadmium (Cd), lead (Pb), and arsenic (As), which are
+shown that plastic debris is prevalent in benthic, pelagic,
+released into the environment in vast quantities through
+and coastal areas of virtually all marine ecosystems [40].
+industrial activities [24]. These interactions can lead to
+Because plastic trash is found in large amounts in marine
+synergistic or antagonistic effects on plants (Table 1).
+ecosystems and has unique chemical and structural prop-
+Exposure to both MPs and heavy metals together increases
+erties, it can get into a wide range of invertebrate and ver-
+the likelihood of plants becoming toxic, according to recent
+tebrate species and have several harmful effects (Table 1).
+research [23,24]. This is because MPs and heavy metals
+Moreover, plastics have the potential to transport both
+can disrupt various biological and physiological processes.
+organic and inorganic hazardous chemicals from land to
+Furthermore, experts declare MPs to be among the world’s marine environments and ultimately to humans via the
+most pervasive and dangerous marine pollutants. Hence, food chain, raising significant global concerns [13].
+Goal 14 of the United Nations Sustainable Development
+Goals, which aims to conserve and sustainably use the Microplastics
+oceans, seas, and marine resources for sustainable devel-
+MPs are small plastic particles, such as pieces, fibers, or
+opment, is mainly focused on protecting and conserving
+beads, that measure smaller than 5 mm in their longest
+the marine environment from MPs [25]. Hence, research dimension. These particles can be classified into two types:
+on plastic pollution, especially on pollution of aquatic primary and secondary MPs [5,41]. They also vary in terms
+environments with microplastics and nanoplastics, has of size, shape, polymer type, and color [42,43]. Primary
+become a popular topic for scientists to ensure a safe and MPs are tiny or microscopic in structure and are directly or
+inexpensive water supply as well as for the preservation of indirectly released into the environment through sources
+aquatic environments. such as sewage discharges, household and industrial efflu-
+The marine environment encompassing seafloor sed- ents, spills, and wastewater [44]. Common forms of pri-
+iment, deep waters, shorelines, and oceans is a primary mary MPs include pellets, films, fragments, and spheres.
+location for microplastic accumulation [26]. Coral reef On the other hand, secondary MPs are made when larger
+areas, in particular, are prone to microplastic buildup pieces of plastic are broken down by ultraviolet (UV)
+[27,28]. Due to their ultrasmall size, MPs and nanoplas- photo-oxidation, mechanical degradation, and microbial
+tics (Nps) are easily ingested by marine organisms. When degradation [5].
+smaller marine species, such as zooplankton, ingest these
+Sources of microplastics
+MPs, they are transferred to secondary consumers, like
+large fish, and ultimately to tertiary consumers. This pro- MPs have been detected in diverse environments across
+cedure disrupts the food chain and food web [29]. Studies the globe, including terrestrial ecosystems (such as land,
+have also assessed the levels of ingested plastic in various islands, cities, and beaches), aquatic ecosystems (including
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 261marine, river, lake, reservoir, and pond environments), and chemical, and biological processes such as wave action
+the atmosphere [13,21,40,45,46]. Due to improper dis- and UV exposure [56]. Thus, these plastics may travel with
+posal, an estimated 4.8–12 million tons of plastic waste ocean currents and contribute to the global microplastic
+enter the ocean annually [40]. Hazardous pieces of plastic problem [40,56].
+can be found in both land and water ecosystems because of Fishing and aquaculture activities are inherently linked
+human activities, such as those that happen in homes, fac- to plastic use. Many fishing tools, such as nets, lines, buck-
+tories, and along the coast [47,48]. In aquatic ecosystems, ets, and other equipment, are made from or contain plas-
+MPs primarily originate from domestic runoffs, which con- tic. Over time, as these materials are used and discarded,
+tain microbeads and fragments from consumer products they release MPs into surrounding environments [40].
+like cosmetics, as well as from the breakdown of larger Additionally, MPs in the atmosphere are deposited on land
+plastic waste [42]. Key contributors to microplastic pollu- and in aquatic environments due to gravity and weather
+tion in marine environments include general littering, plas- conditions [40].
+tic waste mismanagement, tires, synthetic textiles, marine These microscopic plastics are ingested by various
+coatings, road markings, personal care products, plas- marine organisms, including corals, plankton, marine
+tic pellets, city dust, and the release of wastewater from invertebrates, fish, and whales, and they can travel up the
+sewage treatment plants [29,49–51]. Marine litter largely food chain. The ingestion of biodegradable plastics poses
+arises from the improper disposal of refuse, which is trans- a direct threat to marine species and indirectly interacts
+ferred either directly or indirectly to seas and oceans [52]. with other marine pollutants in complex ways that can
+In aquaculture environments, MPs primarily origi- amplify or alter their environmental impact [52]. These
+nate from land-based plastic waste, including waste dis- interactions primarily occur through physical, chemical,
+carded from tourism, shipping, transportation, fisheries, and biological processes, influencing the overall toxicity
+and atmospheric deposition [40,45,53–55]. Land-based and bioavailability of pollutants in the marine ecosystem
+plastic litter is the primary source of MPs in the aquatic [52].
+environment, contributing to 80% of marine plastic pol-
+Primary sources of microplastics
+lution. This category includes primary MPs found in cos-
+metics and air-blasting materials, improperly disposed The primary sources of MPs are synthetic polymeric mate-
+plastics, and leachates from waste sites. Nearly half of the rials such as PVC, PET, polymethyl methacrylate (PMMA),
+global population resides within 50 miles (ca. 80 km) of and acrylic, which are used in various residential and
+the coast, making it highly likely for these plastics to enter industrial applications [57]. These materials give rise to
+the marine ecosystem through rivers, wastewater systems, MPs with diverse shapes, sizes, and chemical composi-
+or wind-driven transport [52]. tions, depending on their intended uses. For example, MPs
+Shipping transportation also plays a significant role in in personal care products typically have sizes smaller than
+marine microplastic pollution, with plastic waste discarded 0.5 mm, while PS spheres are usually smaller than 2 mm,
+from ships contributing to the problem. The incomplete and PE and PP granules are generally smaller than 5 mm
+burning of plastic materials during shipping processes [58]. One of the main sources of MPs is plastic pellets, also
+releases plastic particles into the atmosphere and water known as nibs, which are pelletized resins with a length of
+[40,56]. This phenomenon occurs when plastic materi- 2–5 mm. These pellets serve as precursors in the produc-
+als (e.g., waste or packaging) are improperly incinerated tion of various plastic-based materials [59].
+or burned at low temperatures during shipping activities, Additional primary sources of MPs include microbe-
+either on ships or at ports. Incomplete combustion leads to ads used in personal care products, where they func-
+the release of small plastic particles and toxic by-products tion as exfoliating agents or abrasives in cosmetics such
+into air and water [56]. This process primarily disperses as face wash, toothpaste, nail polish, hair products, and
+microplastics and airborne pollutants, which can settle deodorants [60,61]. Glitter, another example, is a type
+into marine environments or spread over long distances, of microplastic used in fabrics and personal care prod-
+affecting ecosystems far from the source [40]. ucts. Additionally, MPs from primary sources are used in
+On the other hand, shipping accidents such as container air-blasting equipment [62]. While microbeads in personal
+spills, shipwrecks, or collisions can release large quantities care products are a direct source of primary MPs, second-
+of plastic products or raw plastic materials directly into the ary MPs result from the degradation of larger plastic items,
+ocean [40,56]. Thus, the spilled materials enter the marine such as macroplastics, which break down when exposed
+environment as large pieces of plastic, leading to localized to environmental factors such as high temperatures, sun-
+and immediate pollution, with concentrated impacts in light, and strong winds [61]. These environmental factors
+the vicinity of the spill. However, the large pieces of plastic often act together in a synergistic manner. For instance,
+may fragment into microplastics over time due to physical, plastics exposed to sunlight in seawater may undergo
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 262photodegradation, oxidation, and physical fragmentation Plastic dust also enters the environment through activ-
+simultaneously, leading to accelerated production of sec- ities such as plastic production, plastic waste incineration,
+ondary MPs [61]. traffic emissions, road deterioration, and urban mining
+operations [71]. The wind transports airborne plastic
+Secondary sources of microplastics
+dust, which can settle indoors, particularly in homes and
+Secondary sources of MPs are generated in the environ- schools. Common household items made from plastic, such
+ment as larger plastic materials (macroplastics) break as food packaging, clothing, and furniture, are primary
+down into tiny fragments through various degradation sources of airborne MPs in residential environments.
+processes. These processes include photodegradation, Landfills, which hold approximately 50% of all plastics
+thermal degradation, chemical degradation, biodegra- produced globally, are another key source of secondary
+dation, weathering, corrosion, and mechanical erosion MPs. Macroplastics disposed of in landfills undergo com-
+caused by external forces such as wind and water [63]. plex biochemical processes and physical alterations that
+Wastewater treatment plants (WWTPs) also contribute result in the formation of MPs [72]. These MPs are often
+significantly to microplastic pollution, as wastewater con- irregular and jagged in shape, indicating that plastic deg-
+tains numerous polymers from sources such as cosmetics, radation is a major source of secondary MPs in landfills
+facial scrubs, and textiles that are inadequately filtered [73]. Furthermore, landfills receive primary MPs through
+during treatment [64,65]. However, the development of various channels, such as influent sludge streams. The
+some advanced technologies and the optimization of the presence of MPs in sludge ranges from 6.44 × 108 to 1.67
+existing processes of WWTPs can adequately filter MPs × 1012 MPs per 1,000 t sludge [74]. Leachate from landfills
+from wastewater [64,65]. For example, ultrafiltration, can also release MPs, which may ultimately be transported
+nanofiltration, or reverse osmosis membranes can capture to nearby water bodies, sediments, and the aquatic food
+MPs based on size exclusion [64]. Similarly, adding coag- chain [73]. A study reveals that minute MPs (<50 µm) can
+ulants (e.g., aluminum or iron salts) and flocculants pro- account for over 50% in landfill leachate at the following
+motes the aggregation of MPs into larger particles, making concentrations: 235.4 ± 17.1 item/l and 11.4 ± 0.8 µg/l
+them easier to remove in sedimentation or filtration stages [75].
+[65]. Additionally, MPs from food waste, landfill leachate, In the food industry, microplastic contamination may
+and personal protective equipment (PPE) used extensively arise from the extensive use of plastics in food manufac-
+during the COVID-19 pandemic serve as other secondary turing, processing, and packaging. Studies have shown that
+sources of MPs [63]. During the COVID-19 pandemic, man- fresh fruits tend to have higher levels of MPs than vegeta-
+datory face masks, often made from nonwoven polyester, bles, primarily due to their exposed surfaces and growth
+PP, PS, and PE materials, were the sources of MPs in the patterns [76]. For example, smooth or waxy outer surfaces
+environment [66,67]. of fruits often can facilitate the adherence of MPs, which
+Effluents from WWTPs are among the most significant are challenging to remove completely, even with thorough
+secondary sources of MPs entering marine environments washing [77]. Improper waste management may lead to
+[53]. MPs can be released during the early stages of water the release of MPs from contaminated food or food waste
+treatment. Due to their small size, they can pass through into the marine environment [78]. MPs can also move up
+porous filters and reach secondary treatment units, such the food chain through trophic transfer, potentially end-
+as biological treatment units. Typically, influents contain ing up in food or food waste [79]. For example, MPs are
+between 1 and 10,000 microplastic particles per liter, often mistakenly ingested by plankton as food particles,
+whereas treated effluents may contain anywhere from 0 and then, these plankton are consumed by small fishes,
+to 450 particles per liter, depending on the treatment’s such as anchovies or sardines, and marine mammals, such
+effectiveness [68]. Furthermore, microfibers from polyes- as baleen whales [79]. Similarly, larger predators such as
+ter, acrylic, and PA materials have been detected in WWTP mackerel, tuna, or seabirds prey on smaller fish that have
+effluents [69], highlighting the limitations of these treat- already ingested microplastics, accumulating these parti-
+ment plants in removing microplastic contamination [63]. cles in their digestive systems (Fig. 1) [79]. However, fur-
+A prominent example of this secondary source is micro- ther research is needed to better understand the role of
+plastic particles released into the environment through food waste in contributing to secondary MPs in marine
+the washing of fabrics and textiles [70]. It is estimated that environments, as knowledge in this area is still limited
+laundering clothes contributes nearly 500,000 tons of MPs [78].
+to marine environments annually [51]. In addition to fabric
+Microplastics transport routes in the marine environment
+erosion, household items such as toys, plastic goods, sin-
+gle-use plastics, fishing nets, ropes, and automobile tires MPs enter the marine environment through four primary
+also degrade over time, releasing MPs [63]. routes [55]. One major pathway is through the deposition
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 263Figure 1. Sources and trophic transfer of microplastics in the marine environment.
+of plastic litter onto terrestrial areas, from where it can plastic cups, litter, and commercial fishing gear like nets
+migrate via surface runoff caused by rainfall. Notably, most [81].
+of the MPs entering the marine environment are trans- The density of MP polymers relative to seawater (typ-
+ported by surface runoff, with wind also playing a key role ically ~1.02–1.03 gm/cm³) determines whether it floats,
+by carrying plastic waste from land to the sea through remains suspended, or sinks, significantly influencing
+its transport and accumulation in marine environments
+atmospheric currents [55,80]. Other main sources of MP
+[54,82]. MP polymers with densities lower than seawater,
+transportation into marine ecosystems are wastewater
+such as PE (0.91–0.96 gm/cm³) and PP (0.85–0.92 gm/
+streams and the direct disposal of plastic waste into the
+cm³), float on the surface of water [54,82]. These plastics
+oceans [55,80]. One notable activity contributing to the
+can be transported over long distances by ocean currents
+direct discharge of plastic waste is washing clothes in riv-
+and wind, contributing to the formation of garbage patches
+ers, particularly in rural areas [63]. Once these particles
+in the open ocean. MPs with densities close to seawater,
+enter rivers, they are subject to transport processes simi-
+such as nylon or some blends of PET, may become neu-
+lar to other sediments, such as sand and silt. The faster the
+trally buoyant, remaining suspended in the water column
+river flows, the greater the energy available to entrain and [54,82]. They can be carried by currents to distant loca-
+transport a larger volume of particles [54]. Additionally, tions or ingested by marine organisms. However, MPs
+coastal tourism activities, such as fishing and recreational denser than seawater, such as PVC (1.16–1.58 gm/cm³)
+pursuits, contribute to MP pollution through single-use and PS (1.05–1.07 gm/cm³), tend to sink, accumulating in
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 264Table 1. Deleterious effects of microplastics on diverse types of marine animals.
+Effects Mechanisms Marine animals affected: example with reference
+Physical ingestion: Blockage MPs accumulate in the Zooplankton: Copepod (Neocalanus cristatus) [87,88]; Crustacean: Norway lobster
+and damage of digestive digestive tract, creating (Nephrops norvegicus) [126]; Fish: salmon-bass (Argyrosomus regius) [127]; Seabird:
+systems, leading to starvation blockages or damaging internal Little-black cormorant (Phalacrocorax sulcirostris) [128]; Sea turtle: Loggerhead turtles
+and reduced growth tissues (Caretta caretta) [129])
+Organisms sense “fullness” Coral: Stony cup coral (Astroides calycularis) [102]; Crustacean: Crab (Carcinus maenas)
+Energy depletion: Reduced
+after ingesting indigestible [130]; Mollusk: Pearl Oyster (Pinctada margaritifera) [131], Thick shell mussel (Mytilus
+energy stores due to false
+MPs, leading to a lack of coruscus) [132]; Fish: Zebrafish (Danio rerio) [133], California Grunion (Leuresthes
+satiation
+appetite tenuis) [134]; Sea turtle: Green turtles (Chelonia mydas) [135];
+MPs release harmful additives Coral: Button Polyps (Protopalythoa sp.) [136]; Mollusk: Mussel [137], Webfoot
+Toxicity: Chemical toxicity from or adsorbed pollutants like octopus (Amphioctopus fangsiao) [138]; Echinoderm: Sea cucumber (Apostichopus
+additives (e.g., phthalates, heavy metals and PAHs, japonicus) [139], Sea urchins [137]; Fish: European seabass (Dicentrarchus labrax)
+bisphenols, and dyes) disrupting various physiological [140], Atlantic cod (Gadus morhua) [141]; Spotted sea bass (Lateolabrax maculatus)
+processes [142].
+Bioaccumulation: MPs adsorb persistent organic Crustacean: Predatory marine crab (Charybdis japonica) [143]; Fish: Zebrafish (Danio
+Bioaccumulation of toxins pollutants, transferring toxins rerio) [144], Yellowfin tuna (Thunnus albacares) [145]; Seabird: Galápagos penguin
+through the food chain through trophic levels [146].
+Habitat disruption: Smothering MPs settle on seabed and
+Coral: Branching coral (Pocillopora acuta) [147], Benthic invertebrates: Tubeworm
+of benthic habitats and coral reefs, physically blocking light
+(Spirobranchus triqueter) [148].
+reefs and oxygen flow
+Reproductive effects: Impaired MPs interfere with gamete Crustacean: Marine copepod (Tigriopus japonicus) [149]; Mollusk: Pacific oyster
+reproduction, reduced fertility, quality, embryo development, (Crassostrea gigas) [150], Mediterranean mussel (Mytilus galloprovincialis) [151]; Fish:
+and abnormal development and larval growth Marine medaka (Oryzias melastigma) [152], Zebrafish (Danio rerio) [32,153]
+Microplastic-induced
+Immune suppression: Crustacean: Pacific White Shrimp (Litopenaeus vannamei) [154]; Mollusk: Blood clam
+stress lowers the ability to
+Oxidative stress leading to (Tegillarca granosa) [155,156]; Fish: Barramundi (Lates calcarifer) [157], Spotted sea
+fight infections, increasing
+reduced immune responses bass (Lateolabrax maculatus) [142], Largemouth bass (Micropterus salmoides) [158]
+susceptibility to disease
+Behavioral changes: Altered Neurotoxic chemicals disrupt Crustacean: Mysid shrimp (Neomysis japonica) [159]; Fish: Zebrafish (Danio rerio) [32],
+feeding, movement, or sensory and motor functions, Yellowtail kingfish (Seriola lalandi)[160]; Sea turtle: Loggerhead sea turtle (Caretta
+predator avoidance affecting natural behaviors caretta) [161]
+Growth inhibition: Reduced Energy is diverted from growth Crustacean: Marine copepod (Tigriopus japonicus) [149]; Echinoderm: Sea urchin
+growth and developmental to counteract stress caused (Paracentrotus lividus) [162], Sea cucumber (Apostichopus japonicus) [139]; Fish:
+delays by MPs Marine medaka (Oryzias melastigma) [163]
+Mortality: Increased mortality Severe blockages, toxic Crustacean: Marine copepod (Acartia tonsa) [164], Fish: Salmonid fish [165]; Sea turtle:
+due to ingestion, starvation, or overload, or nutritional Sea turtles [166]; Seabird: Albatross (Diomedea) [167,168]; Aquatic mammal: Common
+toxicity deficiencies lead to death bottlenose dolphin [169]
+Oxidative stress from MPs or Mollusk: Mediterranean mussel (Mytilus galloprovincialis) [170]; Echinoderm: Sand
+Genotoxicity: DNA damage and
+associated toxins causes DNA Dollar (Scaphechinus mirabilis) [171], Sea urchins (Paracentrotus lividus) [172]; Fish:
+genetic mutations
+fragmentation and mutations Zebrafish (Danio rerio) [35], Common marine fishes [173]
+Endocrine disruption: Additives like bisphenol A (BPA) Mollusk: Blood clam (Tegillarca granosa) [156]; Echinoderm: Sea cucumber
+Hormonal imbalances affecting mimic hormones, disrupting (Apostichopus japonicus) [174]; Fish: Atlantic Cod (Gadus morhua) [175], Coral reef fish
+reproduction and growth signaling pathways [176]
+MPs act as floating carriers for Crustacean: Pacific white shrimp (Litopenaeus vannamei) [177,178]; Mollusk: Clams
+Pathogen transport: Vectors for
+harmful bacteria, increasing (Ruditapes spp) [177–179]; Echinoderm: Sea cucumber (Apostichopus japonicus)
+pathogens like Vibrio spp.
+infection risks [177,178]; Fish: Red sea bream (Pargus major) [177,178]
+MPs serve as rafts for invasive Coral: Sun coral (Tubastraea spp.) [180]; Mollusk: Charru mussel (Mytella strigata)
+Invasive species: Spread of
+species, enabling them to [181], Girdled horn snail (Pirenella cingulata) [181]; Tunicate: Marine vomit (Didemnum
+invasive species
+colonize new areas vexillum) [182]
+Trophic transfer: Transfer of Predators consume prey Zooplankton: Chameleon shrimp (Praunus flexuosus) and rockpool prawn (Palaemon
+MPs and associated toxins containing MPs, magnifying elegans) [183]; Aquatic mammal: Spotted seal (Phoca largha) [184], Fish-eating killer
+through food webs effects across trophic levels whales [185]
+Respiratory stress: Impaired MPs clog respiratory surfaces Sponge: Mediterranean sponge (Petrosia ficiformis) [186]; Fish: Dorab wolf-herring
+respiratory functions like gills, reducing oxygen (Chirocentrus dorab) [186], Butterfish (Drepane punctata) [186]
+uptake
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 265sediments and on the seabed [54,82]. These plastics can oxidative stress, altered metabolic parameters, reduced
+persist in deep marine environments, impacting benthic enzyme activity, and cellular necrosis [91] (Table 1).
+ecosystems [54,82]. Long-term exposure to MPs has been shown to com-
+promise growth, reproduction, and population survival
+Impact of microplastics on the marine environment and
+[92]. Additionally, ingestion of MPs causes physical harm
+organisms
+to smaller organisms by blockage of the digestive system,
+Plastic pollution is one of the most pervasive and persistent gills, and other organs [93]. Hence, plastic debris, now rec-
+threats to the global environment, particularly to marine ognized as an emerging pollutant, represents a significant
+ecosystems that cover over 70% of the Earth’s surface and threat to marine biodiversity globally [94]. Various marine
+support rich biodiversity [43]. Previous studies have doc- organisms, including phytoplankton, zooplankton, inverte-
+umented the adverse effects of MPs and NPs on freshwa- brates, mollusks, corals, crustaceans, and fish, are affected
+ter and marine organisms [83]. It is estimated that at least by the ingestion of MPs, disrupting marine life and ecosys-
+10% of plastic waste enters the marine environment, caus- tems [5,94].
+ing severe global plastic pollution, especially from MPs
+Plankton
+[43]. MPs can also enter organisms through drinking water,
+posing risks to all forms of life. These particles act as car- Phytoplankton are essential primary producers in aquatic
+riers for toxic substances, including industrial and urban ecosystems, but they are vulnerable to microplastic con-
+contaminants [84]. Microplastic-contaminated effluents tamination, which can have cascading effects on aquatic
+are ultimately transferred into aquatic systems, where food webs [87,88]. MPs negatively impact biological
+they are directly ingested by organisms. Furthermore, MPs parameters such as growth, chlorophyll content, photo-
+indirectly threaten aquatic ecosystems by adsorbing other synthesis, and oxygen production [5,95]. Zooplankton, as
+water pollutants [43]. secondary producers, play a crucial role in marine food
+The excessive discharge of billions of tons of plastic webs and biogeochemical cycling. Among zooplankton,
+waste annually, from domestic to industrial sources, con- copepods are highly valued as live feed for marine fish
+tributes to the accumulation of degraded MPs in aquatic and shellfish larvae [5,88,96]. Research indicates that fil-
+systems. These contaminants not only pollute ecosystems ter-feeding copepods, bivalves, and decapod larvae can
+but also infiltrate food chains [21]. Marine ecosystems, ingest MPs [87,88,96]. Algal feeding by copepods has been
+which harbor the largest biological diversity on Earth, rely shown to significantly reduce microplastic levels but can
+on this biodiversity to maintain essential ecosystem func- lead to smaller eggs with decreased hatching and survival
+tions such as biological production, habitat creation, nutri- rates [5,88,96].
+ent cycling, oxygen production, carbon sequestration, and
+Crustaceans
+other vital services that support human well-being [85].
+MPs and NPs can be absorbed by phytoplankton, consumed Aquatic crustaceans such as shrimps, prawns, crabs, lob-
+by animals, and accumulated within their bodies. Once sters, and crayfish play dual roles as predators and prey
+these particles enter the food chain, they are transferred in the food web, contributing to energy transfer [97]. They
+to higher organisms, magnifying concentrations through feed on plants, algae, and smaller organisms while serv-
+trophic transfer [86–88]. The widespread presence of MPs, ing as food sources for other species. MPs and NPs can
+particularly in marine environments, and their small size enter shrimps, prawns, crabs, lobsters, crayfish, and other
+make them easily ingested by marine organisms, thereby crustaceans through their gills and mouths, accumulating
+increasing their entry into the food chain and impacting in internal organs. This accumulation negatively affects
+marine biota, such as phytoplankton [87–89]. innate immunity, survival rates, tissue integrity, gut micro-
+MPs pose a growing threat to marine ecosystems and biota, and oxidative stress levels [83].
+organisms. The risks associated with microplastic inges- MPs have adverse effects on the feeding, swimming,
+tion stem not only from the material itself but also from grazing, and defense behaviors of shrimps, prawns, crabs,
+its ability to absorb and concentrate environmental con- lobsters, and crayfish [97]. When coexisting with other con-
+taminants, which are subsequently transferred through taminants, these effects are exacerbated, particularly for
+food chains. MPs are now recognized as emerging pollut- primary MPs, which reduce feeding efficiency more than
+ants, capable of infiltrating even the most pristine areas of secondary MPs [98]. Additionally, microplastic exposure
+the planet, including the deep sea and polar regions [90]. impairs physiological functions such as oxidative stress
+Ingested MPs cause a range of toxic effects in aquatic organ- regulation, metabolism, respiration, fecundity, offspring
+isms, including physical and chemical damage. Chemical development, and enzyme activity [97]. Specific studies
+effects may lead to endocrine disruptions, hepatic stress, highlight the harm to shrimp gills, including structural
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 266damage, reduced oxygen intake, and increased infection accumulating MPs. Mollusks are a potential source of
+risk [99]. human microplastic intake [5]. MPs in mollusks often
+consist of fibers, fragments, films, and pellets, with fibers
+Corals
+accounting for more than 50% of microplastic types in
+The impacts of macroplastics, MPs, and NPs on corals and freshwater and coastal environments [71]. Higher micro-
+reef ecosystems have gained significant attention. MPs plastic concentrations in mollusks suggest trophic transfer
+pose a sustainability challenge with wide-ranging effects within the food web [107].
+on marine ecosystems [28,100]. Coral reefs, formed by
+Seagrass
+coral polyps within calcium carbonate skeletons, are bio-
+diversity hotspots that support fisheries, tourism, and Seagrass meadows offer numerous ecosystem services,
+coastal protection. They also regulate tidal effects, gener- including serving as spawning grounds for various fish
+ate oxygen, and absorb atmospheric carbon dioxide [101]. species, facilitating carbon uptake and storage, and pro-
+Microplastic ingestion can cause coral bleaching, necro- viding coastal protection. A key aspect of these services
+sis, and zooxanthellae release [27,100]. Laboratory exper- is their ability to create a three-dimensional habitat that
+iments have shown that microplastic ingestion inhibits reduces water velocity, promotes sedimentation, and traps
+food intake and reduces the growth rates of cold-water particles [108].
+corals such as Lophelia pertusa [90]. Corals exhibit various The issue of microplastic pollution in marine envi-
+responses to microplastic exposure, including attachment ronments has garnered increasing attention. Seagrasses,
+of particles to tentacles, ingestion, mucus production, and among the most productive shallow-water ecosystems,
+overgrowth [27,102]. Studies have found that 5.7% of support a diverse range of fish and invertebrates [109].
+ingested particles remain in the coral digestive system for However, there is a notable risk of MP accumulation in
+at least 24 hours, potentially affecting energy balance, pol- seagrass beds, potentially exceeding that in unvegetated
+lutant toxicity, and trophic transfer [103]. marine areas [110]. For instance, studies have shown that
+MPs adhere to the surfaces of suspended seaweeds, such
+Other invertebrates
+as Fucus vesiculosus, which are then ingested by grazing
+Microplastic ingestion in invertebrates diminishes both gastropods [111]. This provides the first evidence of sea-
+somatic and reproductive growth, likely due to the diver- weeds acting as an efficient pathway for transferring MPs
+sion of energy from growth and reproduction processes from water to marine benthic herbivores [5].
+to maintenance mechanisms of other physiological pro- Coastal environments located in intertidal and subtidal
+cesses [104]. For example, the antioxidant system, which zones that store carbon in the soil and sediments of plants
+counteracts oxidative damage and restores redox homeo- such as mangroves, salt marshes, and seagrasses, called
+stasis following pollution exposure, utilizes more energy blue carbon ecosystems, are significant sinks for MPs
+to repair oxidative damage, resulting in less energy avail- [112]. The friction caused by mangrove roots and seagrass
+able for growth and reproduction [104]. A significant envi- leaves slows water flow, extending the residence time of
+ronmental risk posed by MPs is their resemblance to food, external carbon sources and facilitating particle sedimen-
+which can obstruct the digestive systems of marine organ- tation [112]. These ecosystems trap MPs alongside partic-
+isms and impair functionality [105]. Deposit and detritus ulate organic carbon (POC) from sources such as drifting
+feeders, such as amphipods, are particularly susceptible to macroalgae, terrestrial organic debris, and plant material
+microplastic exposure as they may mistake them for nat- [112].
+ural food sources and become primary consumers of MPs Nevertheless, the accumulation of MPs in seagrass
+[106]. meadows and mangrove forests could harm vegetation
+Marine invertebrates with various feeding methods, growth and biodiversity in these sensitive ecosystems
+including mussels (filter feeders), lugworms (deposit feed- [113]. MPs in sediments and benthic organisms of seagrass
+ers), and sea cucumbers (detritivores), have been docu- beds may alter trophic interactions and ecosystem health.
+mented to ingest MPs due to their particle size similarity Ingested MPs can elicit biological responses through both
+to plankton [105]. Microplastic exposure has shown both physical and chemical mechanisms, providing potential
+lethal and sublethal effects, including physical damage, pathways for persistent organic pollutants (POPs) to enter
+toxicity, and behavioral disorders across diverse organ- the food web [109]. For example, MPs can act as vectors
+isms, from invertebrates to birds and mammals [106]. for POPs by absorbing these toxic chemicals onto their sur-
+Mollusks, highly nutritious and economically valuable, faces from the surrounding environment [109]. POPs, such
+are particularly vulnerable to microplastic contamination. as PCBs, dioxins, and pesticides, are hydrophobic and tend
+As typical filter feeders, bivalves constantly filter microbes to attach to plastic particles due to their chemical affinity
+and organic matter from their surroundings, potentially for nonpolar substances [114]. When marine organisms
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 267such as seagrass ingest MPs, the POPs can desorb into Moreover, studies have found microplastic particles
+their tissues, bioaccumulating and causing toxicity. This embedded in tissues surrounding the brain, affecting neu-
+dual threat of physical harm from the MPs themselves and rological functions [123]. Biomarker assessments reveal
+chemical harm from the attached POPs exacerbates the that MPs cause DNA damage, neurotoxicity, and oxidative
+environmental and health risks associated with plastic stress in fish, making them more susceptible to diseases
+pollution in marine ecosystems [109,114]. Moreover, MPs [124,125]. These findings stress the critical importance of
+could spread from seagrass through the food web via tro- addressing microplastic contamination, not only to protect
+phic transfer, exacerbating their ecological impacts [93]. aquatic ecosystems but also to mitigate risks to human
+health through the consumption of contaminated fish.
+Fishes
+The impact of microplastics on aquaculture
+MPs are widely recognized as accumulating in freshwa- Aquaculture plays a significant role in providing
+ter and marine ecosystems, posing toxicological risks to aquatic products and dietary protein for many households.
+aquatic organisms, particularly fish [115]. Exposure to However, like other food sectors, it faces considerable chal-
+environmentally relevant MPs has been linked to behav- lenges, including unfavorable climatic events, environmen-
+ioral and histological changes in fish due to coping mech- tal stressors, and contaminants. Among these, MPs have
+anisms [116]. Particles smaller than 500 nm can provoke emerged as critical pollutants in aquaculture, evidenced
+immune responses, disrupt metabolism, alter gut microbi- by their presence in cultured fish, fishmeal, and aquafeed
+ota, and even impair brain function [117]. Once ingested, [187]. The extensive use of plastic equipment in aquacul-
+MPs accumulate in fish tissues, as no mechanisms exist to ture contributes to high MP contamination levels in the
+excrete polymeric waste [115]. environment. MPs are readily ingested by aquatic organ-
+Studies combining electrophysiological and behavioral isms, transferring through the food web to higher trophic
+observations have revealed that microplastic fibers sig- levels, including humans [20]. Studies show that approx-
+nificantly impact fish, increasing coughing rates, reducing imately 60% of farmed aquaculture species and 80% of
+daily food intake, and stimulating excessive mucus secre- wild-caught marine species have demonstrated an ability
+tion during ventilation, feeding, and swimming [116]. to ingest MP debris [188].
+These changes highlight the pressing need to address Major sources of MPs in aquaculture include waste-
+microplastic contamination, particularly in fish, which water from treatment plants, aquaculture facilities, fish-
+serve as vital protein sources for humans. ing gear, PPE, fishmeal, and feedstuff [187]. Additionally,
+Microplastic exposure can cause oxidative stress, aquatic activities such as fisheries, shipping, and tourism
+immune dysfunction, and alterations in gene expression are potential contributors to MP pollution. Equipment
+and antioxidant status in fish, leading to neurotoxicity, used in aquaculture, such as cages, ropes, floats, and nets,
+growth retardation, and behavioral abnormalities [118]. often suffers damage from severe weather, releasing MPs
+For example, zebrafish exposed to Petit Bourg MPs exhib- into the environment. Cleaning activities to remove bio-
+ited decreased reproductive success [91]. Furthermore, fouling organisms also generate MP fibers [189]. Offshore
+microplastic-contaminated fish can act as vectors for aquaculture systems, particularly mariculture, are highly
+heavy metals, potentially causing diseases such as diabe- vulnerable to MPs due to the accumulation and availabil-
+tes, cancer, and Alzheimer’s in humans [119]. ity of these particles, posing significant threats to marine
+Ingested MPs may also block the digestive tract, sup- species [190].
+press appetite, and disrupt normal energy transfer, expos- MP contamination in aquaculture environments is clas-
+ing internal organs to these harmful particles [118,120]. sified into two categories: primary MPs (manufactured as
+Studies on Danio rerio have frequently reported oxidative micro-sized particles for commercial applications) and
+stress, reduced mobility, and reproductive organ dam- secondary MPs (formed from the degradation of larger
+age due to microplastic exposure [118]. Oxidative stress plastics due to environmental factors) [191]. Closed
+induced by MPs also disrupts fish metabolism, impact- and semi-closed freshwater systems exhibit particularly
+ing lipid and carbohydrate processes [120]. Additionally, high MP accumulation. For example, in Asian swamp eel
+microplastic uptake can trigger inflammatory responses in (Monopterus albus) aquaculture, MP concentrations in
+the fish intestine, evidenced by increased leukocyte infiltra- post-cultured water were significantly higher than in
+tion into damaged tissues [121]. Growth reductions in fish pre-cultured water [192]. Aquaculture products, including
+exposed to MPs have been observed, highlighting potential fish, shrimp, crabs, and mussels, accumulate MPs through
+long-term ecological consequences [122]. Alarmingly, it is their digestive systems, gills, and skin, often at higher lev-
+predicted that oceanic plastic mass will surpass fish bio- els than wild species. For instance, cultured mussels were
+mass by 2050, underscoring the urgent need for mitigation found to have 1.4–1.7 times more MPs than their wild
+strategies [122]. counterparts [117].
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 268The physical and chemical effects of MPs on aquatic cross biological barriers, such as the gastrointestinal epi-
+organisms vary based on their size, shape, and chemical thelium, placenta, and blood–brain barrier, underscores
+composition. MPs cause oxidative stress, disrupt growth their systemic impact [203]. Airborne MPs from agricul-
+and reproduction, and lead to economic losses in aquacul- tural practices, industrial emissions, and marine aerosols
+ture [117]. MPs also release additives and contaminants contribute to respiratory problems and autoimmune dis-
+such as heavy metals and antibacterial agents, potentially eases [204]. Long-term exposure to MPs disrupts cellular
+altering the ecological balance of aquaculture systems processes by increasing oxidative stress, ROS accumula-
+[193]. Exposure to MPs in organisms such as Oreochromis tion, and mitochondrial dysfunction, leading to cytotoxic-
+urolepis larvae causes severe damage to intestinal struc- ity [46]. Additionally, the endocrine-disrupting properties
+tures and cellular patterns, affecting overall health [194]. of MP additives can lead to hormonal imbalances, repro-
+MPs were also detected in the gastrointestinal tracts ductive issues, and an increased risk of certain cancers
+and gills of cultured common carp (Cyprinus carpio), with [205]. However, clinical data on the effects of MPs on
+plastic polymers such as PP and PS being the most com- human health are still inadequate. Tracking individuals
+mon [195]. Hence, plastic mitigation efforts in aquaculture with different exposure levels to MPs can provide critical
+are increasingly gaining attention as the industry seeks to insights into the potential links between MPs and adverse
+reduce its environmental impact. Key initiatives include health outcomes. These studies can help identify biomark-
+developing biodegradable and environmentally friendly ers of exposure and establish dose-response relationships,
+alternatives to traditional plastic gear, such as nets, ropes, which are essential for assessing risks and setting safety
+and buoys, which often degrade into harmful MPs [196]. thresholds. Furthermore, longitudinal research can reveal
+Many aquaculture operators are adopting closed-loop sys- the long-term effects of chronic exposure to MPs, which is
+tems to minimize plastic waste and prevent its release into particularly relevant given the pervasive presence of MPs
+marine environments [196]. Efforts also focus on recycling in food, water, and air. By filling these knowledge gaps,
+and repurposing old equipment to extend its lifecycle and human clinical studies can inform public health guidelines,
+reduce dependency on primary plastic [196]. regulatory policies, and strategies to mitigate exposure,
+ensuring better protection of human health in a plas-
+The impact of microplastics on human health
+tic-polluted world.
+Microplastic exposure poses potential risks to human
+Degradation of plastics
+health, including respiratory and digestive problems, dis-
+rupted endocrine functions, and increased risks of obe- Conventional plastics are highly resistant to degrada-
+sity and diabetes [197]. Studies reveal their presence in tion, with lifespans estimated to range from hundreds to
+various food and beverages, including drinking water, thousands of years depending on their properties and the
+honey, and canned goods, highlighting their ubiquity in surrounding environmental conditions [206]. Plastic deg-
+the human diet [198]. However, MPs can enter the human radation varies across environments. In marine ecosys-
+body primarily through ingestion of contaminated seafood, tems, photodegradation predominates in surface waters,
+drinking water, and food packaged in plastic [29,199]. while biodegradation by microorganisms becomes signif-
+Once ingested, MPs may accumulate in the digestive tract icant in the aphotic zone [20,55]. While plastics degrade
+and other organs, triggering inflammatory responses and slowly through biological and abiotic processes, environ-
+oxidative stress [199]. Chronic exposure to MPs has been mental weathering contributes to their breakdown over
+linked to toxicity, carcinogenicity, and disruptions to the time. Plastics buried in soil degrade more rapidly than
+intestinal microbiome, leading to gastrointestinal issues those in ocean sediments due to particle collisions and
+[199,200]. A study in a mouse model revealed that NPs other physical processes [45]. Comprehensive reviews
+released from PE bags caused hematological aberration, of the degradation mechanisms for various plastics have
+such as a significant reduction of RBC count and a remark- been conducted [15] (Table 2).
+able enhancement of WBC count, especially the percent-
+Biotic degradation of plastics
+age of monocytes [201]. In addition, it caused histological
+damage to the intestine, heart, lung, kidney, and liver by Biotic degradation occurs when organisms break down
+disruption of muscle layers, fibrosis, and infiltration with plastics either physically (e.g., biting, chewing, or diges-
+foam cells [201]. tive fragmentation) or biologically (e.g., biochemical pro-
+MPs can also enter the body via dermal exposure, cesses) [15,207]. Microorganisms such as bacteria, fungi,
+such as through synthetic textiles or open wounds [202]. and insects play a significant role in this process [208].
+These particles carry harmful additives and contaminants, Plastics can be classified as hydrolyzable or nonhydrolyz-
+including heavy metals and organic pollutants, which can able based on their chemical composition. Hydrolysable
+exacerbate their toxic effects. The potential for MPs to plastics, such as polyesters and PAs, are more susceptible
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 269Table 2. Microplastic degradation in the marine environment.
+Degradation rate Environmental factors in Degradation
+Plastic type Key microorganisms involved References
+(years) marine ecosystems methods
+PE 100–1,000+ Alcanivorax spp., Rhodococcus Low UV penetration, Photodegradation, [50,211–219]
+spp., Pseudomonas spp., oxygen scarcity, and biofilm microbial
+Pseudalkalibacillus sp., Vibrio formation degradation
+alginolyticus, Microbulbifer
+pacificus, Bacillus subtilis
+PP 20–30+ Vibrio spp., Bacillus Saltwater abrasion and UV Oxidative [215–220]
+amyloliquefaciens., Bacillus exposure at surface degradation and
+spp., Pseudomonas spp., microbial activity
+Pseudoalteromonas spp.
+PVC 50–100+ Halomonas spp., Bacillus subtilis Chlorine content resists Hydrolytic and [215–
+microbial action, limited UV oxidative processes 217,219,221,222]
+impact
+PS 500–1,000+ Pseudomonas spp., Achromobacter Slow biofilm colonization, Microbial [215–217,219,220]
+xylosoxidans, Pseudoalteromonas low microbial affinity degradation with
+spp. pre-treatment
+PET 450+ Vibrio alginolyticus, Stable in saline Enzymatic [50,215–217,219,223]
+Pseudoalteromonas caenipelagi, environments, susceptible hydrolysis and
+Microbulbifer pacificus, to enzymatic breakdown photodegradation
+Pseudomonas marincola, Bacillus
+subtilis, Ideonella sakaiensis,
+Halomonas spp.
+PLA Rare in marine Vibrio spp., Bacillus spp. Requires elevated Hydrolysis under [215,216,219,224,225]
+(depends on temperature and oxygen specific conditions
+conditions) not typical in oceans
+to degradation due to their ester or amide groups, which PE and PP degrade very slowly, while others, like polylac-
+can be targeted by extracellular hydrolases [15]. PET, tic acid (PLA), degrade more quickly under specific con-
+commonly used in beverage bottles, has been the focus of
+ditions [227,228]. However, abiotic and biotic processes
+research, with studies exploring its biodegradation mech-
+of degradation of MPs are deeply interconnected, shaping
+anisms [209]. Nonhydrolysable plastics, including PE, PP,
+ecosystems and influencing one another in dynamic ways
+PS, and PVC, are more resistant to degradation but may be
+[229]. Abiotic factors create the conditions that influence
+broken down by enzymes involved in lignin degradation
+[15,210]. the distribution, growth, and behavior of microorganisms
+involved in the biotic degradation of MPs [229]. Conversely,
+Abiotic degradation of plastics
+biotic processes, such as microbial growth, decomposition,
+Abiotic degradation refers to the changes in the physical and animal activities, actively modify abiotic factors [229].
+or chemical properties of plastics due to nonliving factors Therefore, understanding both biotic and abiotic degra-
+such as light, temperature, air, water, and mechanical forces
+dation processes is essential for developing strategies to
+[226]. This process is primarily driven by exposure to envi-
+mitigate plastic pollution and designing more environ-
+ronmental elements such as UV radiation, heat, moisture,
+mentally friendly plastic materials.
+and various chemical agents [227,228]. A few key mecha-
+nisms of abiotic degradation of plastics are photodegrada-
+Photodegradation of plastics
+tion, thermal degradation, oxidative degradation, chemical
+degradation, and mechanical degradation [227]. Photodegradation, primarily initiated by solar UV irradi-
+Unlike biotic gradation, abiotic degradation does not ation, is a key process for plastic degradation in the envi-
+fully eliminate plastic pollution. Instead, it transforms it
+ronment. UV radiation generates free radicals that initiate
+into smaller fragments that remain environmentally per-
+degradation reactions [230]. While PE is resistant to pho-
+sistent, worsening ecological and health concerns [227].
+todegradation due to a lack of chromophores, impurities
+Moreover, the rate and extent of abiotic degradation
+or defects can act as chromophores, facilitating degrada-
+depend on various factors, including the type of plastic,
+environmental conditions, and the presence of additives tion [231]. PVC, under certain conditions, can degrade into
+in the plastic material. For instance, certain plastics like smaller molecules, such as ketones and alcohols [46].
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 270Thermal degradation of plastics These interactions may amplify the ecological and toxico-
+logical impacts of MPs, posing compounded risks to marine
+Thermal degradation occurs when plastics are exposed to
+organisms and ecosystems. Looking into these combined
+elevated temperatures, leading to thermos-oxidative reac-
+effects will help us learn more about how complex pol-
+tions. This process generates radicals, which propagate
+lutants interact with each other, help us make better risk
+degradation until energy input ceases or stable products
+assessments, and inspire the creation of more all-encom-
+form [15]. Temperature and oxygen availability signifi-
+passing ways to reduce many problems caused by marine
+cantly influence thermal degradation [208].
+pollution.
+Oxidative degradation of plastics
+Conclusion
+Oxidative degradation plays a significant role in the abiotic
+breakdown of plastics. This process involves the reaction
+In conclusion, MPs represent a severe and persistent
+of oxygen in the atmosphere with the plastic material,
+threat to the marine environment due to their widespread
+resulting in the formation of weak spots within the poly-
+sources and detrimental impacts. Predominantly entering
+mer matrix [227,228]. Over time, this reaction leads to
+from external sources such as plastic waste and human
+structural weakening and fragmentation. While these
+activities, MPs accumulate in marine ecosystems, adversely
+processes contribute to the disintegration of plastics, the
+affecting marine organisms, ecosystems, aquaculture, and
+outcome is often the formation of MPs that persist in the
+even human health. Their interactions with marine life
+environment [227,228].
+result in significant physiological, behavioral, and repro-
+Chemical degradation of plastics ductive harm. Moreover, the slow degradation of MPs
+exacerbates their environmental persistence. Therefore,
+Chemical degradation arises from interactions with pollut-
+understanding their sources, effects, and degradation pro-
+ants like ozone (O₃), sulfur dioxide (SO₂), nitrogen diox-
+cesses is critical for developing effective strategies to miti-
+ide (NO₂), and volatile organic compounds (VOCs). These
+gate their harmful impacts and protect marine ecosystems.
+pollutants either directly attack plastics or catalyze radical
+formation through photochemical reactions, accelerating
+List of abbreviations
+degradation [208,232]. In aquatic environments, factors
+such as pH and salinity can also influence plastic degrada- As, arsenic; Cd, cadmium; DDTs, dichlorodiphenyltrichlo-
+tion and alter their interaction with other pollutants [230]. roethane; MPs, microplastics; NO₂, nitrogen dioxide; NPs,
+nanoplastics; O₃, ozone; PA, polyamide; Pb, lead; PCBs,
+Mechanical degradation of plastics
+polychlorinated biphenyls; PE, polyethylene; PET, poly-
+Mechanical degradation occurs due to external forces ethylene terephthalate; PLA, polylactic acid; PMMA, poly-
+such as wind, waves, or abrasion with rocks and sands. methyl methacrylate; POC, particulate organic carbon;
+Processes like freezing and thawing in aquatic environ-
+POPs, persistent organic pollutants; PP, polypropylene;
+ments also contribute to degradation. Domestic washing
+PPE, personal protective equipment; PS, polystyrene; PVC,
+and garment wear release microplastic fibers into the
+polyvinyl chloride; RBC, red blood cell; SO₂, sulfur dioxide;
+environment, posing additional challenges [233,234].
+UV, ultraviolet; VOCs, volatile organic compounds; WBC,
+white blood cell; WWTPs, wastewater treatment plants.
+Recommendations
+Further research is necessary to understand the health Acknowledgment
+impacts of microplastic consumption on marine organisms
+Nothing to disclose.
+and their transfer through the food chain. Quantitative
+studies are needed to explore how MPs facilitate the trans-
+Conflict of interest
+fer of toxic chemicals to marine life and, subsequently, to
+humans. To encourage innovations that reduce plastic use The authors declare that they have no conflict of interest.
+and develop alternatives, we must raise public awareness.
+Effective waste management policies, including recycling
+Authors’ contributions
+and biodegradation strategies, are essential to minimize
+the entry of plastics into ecosystems and prevent future Osamah A. Ahmad, Mamdoh T. Jamal, Hamdah S. Almalki,
+threats. In addition, future research should be focused on Abeer H. Alzahrani, and Amirah S. Alatawi wrote the first
+the synergistic effects of MPs with other pollutants, such draft of the manuscript. Md Fazlul Haque edited and final-
+as heavy metals and pesticides, in marine environments. ized the manuscript.
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 271References [17] Rezania S, Park J, Din MFM, Taib SM, Talaiekhozani A, Yadav KK,
+[1] Hedayati A, Gholizadeh M, Bagheri T, Abarghouei S, Zamani W. et al. Microplastics pollution in different aquatic environments and
+Microplastics in marine ecosystems. Sustain Aquat Res 2022; biota: a review of recent studies. Mar Pollut Bull 2018; 133:191–
+1(2):63–73; https://doi.org/10.5281/zenodo.7038554 208; https://doi.org/10.1016/j.marpolbul.2018.05.022
+[2] Yang H, Chen G, Wang J. Microplastics in the marine environment: [18] Omorogie MO, Babalola JO, Olatunde AM, Alimi T, John KI,
+sources, fates, impacts and microbial degradation. Toxics 2021; Adegboyega SA, et al. Microwave-synthesized and Fenton-
+9(2):41; https://doi.org/10.3390/toxics9020041 functionalized Pinus sylvestris bark activated carbon/metal
+[3] Li X, Chen Y, Zhang S, Dong Y, Pang Q, Lynch I, et al. From marine to oxides for the effective uptake of tetracycline and congo red
+dye. Biomass Conv Bioref 2020; 10(4):959–75; https://doi.
+freshwater environment: a review of the ecotoxicological effects
+org/10.1007/s13399-019-00460-y
+of microplastics. Ecotoxicol Environ Saf 2023; 251:114564;
+[19] Pitt JA, Kozal JS, Jayasundara N, Massarsky A, Trevisan R,
+https://doi.org/10.1016/j.ecoenv.2023.114564
+Geitner N, et al. Uptake, tissue distribution, and toxicity of poly-
+[4] Geyer R, Jambeck JR, Law KL. Production, use, and fate of all
+styrene nanoparticles in developing zebrafish (Danio rerio).
+plastics ever made. Sci Adv 2017; 3(7):e1700782; https://doi.
+Aquat Toxicol 2018; 194:185–94; https://doi.org/10.1016/j.
+org/10.1126/sciadv.1700782
+aquatox.2017.11.017
+[5] Devi KN, Raju P, Santhanam P, Perumal P. Impacts of microplastics
+[20] Du H, Wang Q, Chen G. Photo/electro-catalytic degradation of
+on marine organisms: present perspectives and the way forward.
+micro-and nano-plastics by nanomaterials and correspond-
+Egypt J Aquat Res 2022; 48(3):205–9; https://doi.org/10.1016/j.
+ing degradation mechanism. TrAC Trends Anal Chem 2022;
+ejar.2022.03.001
+157:116815; https://doi.org/10.1016/j.trac.2022.116815
+[6] Amran RH, Jamal MT, Pugazhendi A, Al-Harbi M, Ghandourah M,
+[21] Katare Y, Singh P, Sankhla MS, Singhal M, Jadhav EB, Parihar K,
+Al-Otaibi A, et al. Biodegradation and bioremediation of petro-
+et al. Microplastics in aquatic environments: sources, ecotoxic-
+leum hydrocarbons in marine ecosystems by microorganisms:
+ity, detection & remediation. Biointerface Res Appl Chem 2021;
+a review. Nat Environ Pollut Technol 2022; 21(3):1149–57;
+12:3407–28; https://doi.org/10.33263/BRIAC123.34073428
+https://doi.org/10.46488/NEPT.2022.v21i03.019
+[22] Mato Y, Isobe T, Takada H, Kanehiro H, Ohtake C, Kaminuma T.
+[7] Rahman SMA, Saha AK, Ruhi RA, Haque MF, Mohanta MK.
+Plastic resin pellets as a transport medium for toxic chemicals in
+Decolourization of textile azo dye direct Red 81 by bacteria
+the marine environment. Environ Sci Technol 2001; 35(2):318–
+from textile industry effluent. Int J Curr Microbiol Appl Sci 2019;
+24; https://doi.org/10.1021/es0010498
+8(4):1742–54; https://doi.org/10.20546/ijcmas.2019.804.203
+[23] Kutralam-Muniasamy G, Pérez-Guevara F, Martínez IE, Shruti V.
+[8] Saha AK, Sultana N, Mohanta MK, Mandal A, Haque F. Identification
+Overview of microplastics pollution with heavy metals: analytical
+and characterization of azo dye decolourizing bacterial strains,
+methods, occurrence, transfer risks and call for standardization.
+Alcaligenes faecalis E5. Cd and A. faecalis Fal. 3 isolated from tex-
+J Hazard Mater 2021; 415:125755; https://doi.org/10.1016/j.
+tile effluents. Am Sci Res J Eng Tech Sci 2017; 31(1):163–75.
+jhazmat.2021.125755
+[9] Nasrin T, Saha A, Mohanta M, Chaity A, Rahman S, Ruhi R, et al.
+[24] Kajal S, Thakur S. Coexistence of microplastics and heavy metals in
+Decolourization of azo dye by indigenous bacteria and its impact
+soil: occurrence, transport, key interactions and effect on plants.
+on seed germination. Int J Biosci 2019; 14:197–210; http://dx.
+Environ Res 2024; 262:119960; https://doi.org/10.1016/j.
+doi.org/10.12692/ijb/14.6.197-210
+envres.2024.119960
+[10] Haque MF, Shawon MMH, Alam MJ, Chaity AS, Mohanta MK, Saha
+[25] Henderson K, Loreau M. A model of Sustainable Development
+AK, et al. Reduction of toxic effects of textile dye, basic red-18
+Goals: challenges and opportunities in promoting human
+on Tilapia fish by bioremediation with a novel bacterium, man-
+well-being and environmental sustainability. Ecol Model 2023;
+grovibacter yixingensis strain AKS2 isolated from textile waste-
+475:110164; https://doi.org/10.1016/j.ecolmodel.2022.110164
+water. Annu Res Rev Biol 2022; 37(11):12–29; https://doi. [26] Sarma H, Hazarika RP, Kumar V, Roy A, Pandit S, Prasad R.
+org/10.9734/arrb/2022/v37i1130544 Microplastics in marine and aquatic habitats: sources, impact,
+[11] Ruhi RA, Saha AK, Rahman SMA, Mohanta MK, Sarker SR, Nasrin and sustainable remediation approaches. Environ Sustain 2022;
+T, et al. Decolourization of synthetic melanoidin by bacteria iso- 5(1):39–49; https://doi.org/10.1007/s42398-022-00219-8
+lated from sugar mill effluent. Univ J Zool Rajshahi Univ 2017; 36: [27] Huang W, Chen M, Song B, Deng J, Shen M, Chen Q, et al.
+12–21. Microplastics in the coral reefs and their potential impacts on cor-
+[12] Nasrin T, Saha AK, Mohanta MK, Chaity AS, Alam MJ, Haque MF. als: a mini-review. Sci Total Environ 2021; 762:143112; https://
+Decolourization and detoxification of azo dye, malachite green doi.org/10.1016/j.scitotenv.2020.143112
+by Pseudomonas monteilii Strain RZT1, a bacterium isolated [28] Zhou Z, Tang J, Cao X, Wu C, Cai W, Lin S. High heterotrophic plas-
+from textile wastewater. Annu Res Rev Biol 2022; 37(12):1–16; ticity of massive coral porites pukoensis contributes to its toler-
+https://doi.org/10.9734/arrb/2022/v37i1230552 ance to bioaccumulated microplastics. Environ Sci Technol 2023;
+[13] Alimba CG, Faggio C. Microplastics in the marine environment: 57(8):3391–401; https://doi.org/10.1021/acs.est.2c08188
+current trends in environmental pollution and mechanisms of [29] Al Mamun A, Prasetya TAE, Dewi IR, Ahmad M. Microplastics in
+toxicological profile. Environ Toxicol Pharmacol 2019; 68:61–74; human food chains: food becoming a threat to health safety. Sci
+https://doi.org/10.1016/j.etap.2019.03.001 Total Environ 2023; 858:159834; https://doi.org/10.1016/j.
+[14] Alahi M, Islam M, Haque M, Mohanto M. Biodegradation of scitotenv.2022.159834
+polythenes by microbial isolates derived from soil samples in [30] Foekema EM, De Gruijter C, Mergia MT, van Franeker JA, Murk AJ,
+Rajshahi, Bangladesh. J Res Environ Earth Sci 2023; 9(7):24–32. Koelmans AA. Plastic in north sea fish. Environ Sci Technol 2013;
+[15] Zhang K, Hamidian AH, Tubić A, Zhang Y, Fang JK, Wu C, et al. 47(15):8818–24; https://doi.org/10.1021/es400931b
+Understanding plastic degradation and microplastic formation [31] Li R, Zhang L, Xue B, Wang Y. Abundance and characteristics of
+in the environment: a review. Environ Pollut 2021; 274:116554; microplastics in the mangrove sediment of the semi-enclosed
+https://doi.org/10.1016/j.envpol.2021.116554 Maowei Sea of the south China sea: new implications for location,
+[16] Gündoğdu S, Çevik C. Micro-and mesoplastics in Northeast rhizosphere, and sediment compositions. Environ Pollut 2019;
+Levantine coast of Turkey: the preliminary results from surface 244:685–92; https://doi.org/10.1016/j.envpol.2018.10.089
+samples. Mar Pollut Bull 2017; 118(1–2):341–7; https://doi. [32] Sarasamma S, Audira G, Siregar P, Malhotra N, Lai Y-H, Liang
+org/10.1016/j.marpolbul.2017.03.002 S-T, et al. Nanoplastics cause neurobehavioral impairments,
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 272reproductive and oxidative damages, and biomarker responses in Total Environ 2020; 713:136586; https://doi.org/10.1016/j.
+zebrafish: throwing up alarms of wide spread health risk of expo- scitotenv.2020.136586
+sure. Int J Mol Sci 2020; 21(4):1410; https://doi.org/10.3390/ [49] Long Z, Pan Z, Wang W, Ren J, Yu X, Lin L, et al. Microplastic abun-
+ijms21041410 dance, characteristics, and removal in wastewater treatment
+[33] Wu B, Yu H, Yi J, Lei P, He J, Ruan J, et al. Behavioral studies of plants in a coastal city of China. Water Res 2019; 155:255–65;
+Zebrafish reveal a new perspective on the reproductive toxicity https://doi.org/10.1016/j.watres.2019.02.028
+of micro-and nanoplastics. Toxics 2024; 12(3):178; https://doi. [50] Azizi A, Fairus S, Sari DAP. Isolation and characterization of
+org/10.3390/toxics12030178 polyethylene and polyethylene terephthalate-degrading bac-
+[34] Miranda T, Vieira LR, Guilhermino L. Neurotoxicity, behavior, teria from Jakarta Bay, Indonesia. Open Biotechnol J 2024;
+and lethal effects of cadmium, microplastics, and their mix- 18(1):e18740707280343; https://doi.org/10.2174/011874070
+tures on Pomatoschistus microps juveniles from two wild pop- 7280343231208102253
+ulations exposed under laboratory conditions―implications to [51] Chatziparaskeva G, Papamichael I, Zorpas AA. Microplastics in the
+environmental and human risk assessment. Int J Environ Res coastal environment of Mediterranean and the impact on sustain-
+Public Health 2019; 16(16):2857; https://doi.org/10.3390/ ability level. Sustain Chem Pharm 2022; 29:100768; https://doi.
+ijerph16162857 org/10.1016/j.scp.2022.100768
+[35] Santos D, Luzio A, Bellas J, Monteiro SM. Microplastics-and cop- [52] Agbekpornu P, Kevudo I. The risks of microplastic pollution in
+per-induced changes in neurogenesis and DNA methyltransfer- the aquatic ecosystem. Salama E (ed.,) Advances and challenges
+ases in the early life stages of Zebrafish. Chem Biol Interact 2022; in microplastics. IntechOpen, London, UK, pp 242, 2023; https://
+363:110021; https://doi.org/10.1016/j.cbi.2022.110021 doi.org/10.5772/intechopen.108717
+[36] He S, Jia M, Xiang Y, Song B, Xiong W, Cao J, et al. Biofilm on micro- [53] Montecinos S, Gil M, Tognana S, Salgueiro W, Amalvy J. Distribution
+plastics in aqueous environment: physicochemical properties and of microplastics present in a stream that receives discharge from
+environmental implications. J Hazard Mater 2022; 424:127286;
+wastewater treatment plants. Environ Pollut 2022; 314:120299;
+https://doi.org/10.1016/j.jhazmat.2021.127286
+https://doi.org/10.1016/j.envpol.2022.120299
+[37] Prajapati A, Vaidya AN, Kumar AR. Microplastic properties and
+[54] Horton AA, Dixon SJ. Microplastics: an introduction to environ-
+their interaction with hydrophobic organic contaminants: a
+mental transport processes. Wiley Interdiscip Rev Water 2018;
+review. Environ Sci Pollut Res Int 2022; 29(33):49490–512;
+5(2):e1268; https://doi.org/10.1002/wat2.1268
+https://doi.org/10.1007/s11356-022-20723-y
+[55] Priya K, Renjith K, Joseph CJ, Indu M, Srinivas R, Haddout S.
+[38] Ren Z, Gui X, Xu X, Zhao L, Qiu H, Cao X. Microplastics in the
+Fate, transport and degradation pathway of microplastics in
+soil-groundwater environment: aging, migration, and co-trans-
+aquatic environment—a critical review. Reg Stud Mar Sci 2022;
+port of contaminants–a critical review. J Hazard Mater 2021;
+56:102647; https://doi.org/10.1016/j.rsma.2022.102647
+419:126455; https://doi.org/10.1016/j.jhazmat.2021.126455
+[56] Hong SH, Shim WJ, Jang M. Chemicals associated with marine
+[39] Filho WL, Havea PH, Balogun AL, Boenecke J, Maharaj AA, Ha’apio
+plastic debris and microplastics: analyses and contaminant lev-
+M, et al. Plastic debris on Pacific Islands: ecological and health
+els. In: Zeng EY (ed.). Microplastic contamination in aquatic envi-
+implications. Sci Total Environ 2019; 670:181–7; https://doi.
+ronments, Elsevier, Cambridge, Massachusetts, pp 141–79, 2024;
+org/10.1016/j.scitotenv.2019.03.181
+https://doi.org/10.1016/B978-0-443-15332-7.00015-6
+[40] Chen G, Li Y, Wang J. Occurrence and ecological impact of microplas-
+[57] Hanun JN, Hassan F, Jiang J-J. Occurrence, fate, and sorption behav-
+tics in aquaculture ecosystems. Chemosphere 2021; 274:129989;
+ior of contaminants of emerging concern to microplastics: influ-
+https://doi.org/10.1016/j.chemosphere.2021.129989
+ence of the weathering/aging process. J Environ Chem Eng 2021;
+[41] Kacprzak S, Tijing LD. Microplastics in indoor environment:
+9(5):106290; https://doi.org/10.1016/j.jece.2021.106290
+sources, mitigation and fate. J Environ Chem Eng 2022;
+[58] Rakesh S, Davamani V, Murugaragavan R, Ramesh P, Shrirangasami
+10(2):107359; https://doi.org/10.1016/j.jece.2022.107359
+S. Microplastics contamination in the environment. Pharma Innov
+[42] Chatterjee S, Sharma S. Microplastics in our oceans and marine
+J 2021; 10(8):1412–7.
+health. Field Actions Sci Rep 2019; 12:54–61; Available via
+[59] Calero M, Godoy V, Quesada L, Martín-Lara MÁ. Green strategies
+http://journals.openedition.org/factsreports/5257
+for microplastics reduction. Curr Opin Green Sustain Chem 2021;
+[43] Yu R-S, Singh S. Microplastic pollution: threats and impacts on
+28:100442; https://doi.org/10.1016/j.cogsc.2020.100442
+global marine ecosystems. Sustainability 2023; 15(17):13252;
+https://doi.org/10.3390/su151713252 [60] Mdlalose L, Chimuka L. Mitigation approaches to prevent
+[44] Lai Y, Dong L, Li Q, Li P, Liu J. Sampling of micro-and nano-plas- microplastics effects in the aquatic environment: explora-
+tics in environmental matrixes. TrAC Trends Analyt Chem 2021; tion of microbeads from personal care and cosmetic products.
+145:116461;. https://doi.org/10.1016/j.trac.2021.116461 Intern J Environ Res 2022; 16(5):84; https://doi.org/10.1007/
+[45] Ajith N, Arumugam S, Parthasarathy S, Manupoori S, Janakiraman s41742-022-00464-z
+S. Global distribution of microplastics and its impact on marine [61] Reddy AS, Nair AT. The fate of microplastics in wastewater
+environment—a review. Environ Sci Pollut Res 2020; 27:25970– treatment plants: an overview of source and remediation tech-
+86; https://doi.org/10.1007/s11356-020-09015-5 nologies. Environ Technol Innov 2022; 28:102815; https://doi.
+[46] Wang F, Wang B, Duan L, Zhang Y, Zhou Y, Sui Q, et al. Occurrence org/10.1016/j.eti.2022.102815
+and distribution of microplastics in domestic, industrial, agri- [62] Wan J-K, Chu W-L, Kok Y-Y, Lee C-S. Influence of polystyrene
+cultural and aquacultural wastewater sources: a case study in microplastic and nanoplastic on copper toxicity in two fresh-
+Changzhou, China. Water Res 2020; 182:115956; https://doi. water microalgae. Environ Sci Pollut Res 2021; 28:33649–68;
+org/10.1016/j.watres.2020.115956 https://doi.org/10.1007/s11356-021-12983-x
+[47] De Souza Machado AA, Kloas W, Zarfl C, Hempel S, Rillig MC. [63] Pourebrahimi S, Pirooz M. Microplastic pollution in the marine
+Microplastics as an emerging threat to terrestrial ecosystems. environment: a review. J Hazard Mater Adv 2023; 10:100327;
+Glob Chang Biol 2018; 24(4):1405–16; https://doi.org/10.1111/ https://doi.org/10.1016/j.hazadv.2023.100327
+gcb.14020 [64] Dey TK, Fan L, Bhuiyan M, Pramanik BK. Evaluating the perfor-
+[48] Häder D-P, Banaszak AT, Villafañe VE, Narvarte MA, González mance of the metal organic framework-based ultrafiltration
+RA, Helbling EW. Anthropogenic pollution of aquatic eco- membrane for nanoplastics removal. Sep Purif Technol 2025;
+systems: emerging problems with global implications. Sci 353:128658; https://doi.org/10.1016/j.seppur.2024.128658
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 273[65] Tang W, Li H, Fei L, Wei B, Zhou T, Zhang H. The removal of micro- [80] Wang C, O’Connor D, Wang L, Wu WM, Luo J, Hou D. Microplastics
+plastics from water by coagulation: a comprehensive review. Sci in urban runoff: hlobal occurrence and fate. Water Res 2022;
+Total Environ 2022; 851:158224; https://doi.org/10.1016/j. 225:119129; https://doi.org/10.1016/j.watres.2022.119129
+scitotenv.2022.158224 [81] Navarro CKP, Arcadio CGLA, Similatan KM, Inocente SAT, Banda
+[66] Pourebrahimi S. Upcycling face mask wastes generated during MHT, Capangpangan RY, et al. Unraveling microplastic pollution
+COVID-19 into value-added engineering materials: a review. Sci in mangrove sediments of Butuan Bay, Philippines. Sustainability
+Total Environ 2022; 851:158396; https://doi.org/10.1016/j. 2022; 14(21):14469; https://doi.org/10.3390/su142114469
+scitotenv.2022.158396 [82] Li J, Shan E, Zhao J, Teng J, Wang Q. The factors influencing the ver-
+[67] Idowu GA, Olalemi AO, Aiyesanmi AF. Environmental impacts of tical transport of microplastics in marine environment: a review.
+covid-19 pandemic: release of microplastics, organic contami- Sci Total Environ 2023; 870:161893; https://doi.org/10.1016/j.
+nants and trace metals from face masks under ambient environ- scitotenv.2023.161893
+[83] Timilsina A, Adhikari K, Yadav AK, Joshi P, Ramena G, Bohara K.
+mental conditions. Environ Res 2023; 217:114956; https://doi.
+Effects of microplastics and nanoplastics in shrimp: mechanisms
+org/10.1016/j.envres.2022.114956
+of plastic particle and contaminant distribution and subsequent
+[68] Sun J, Dai X, Wang Q, Van Loosdrecht MC, Ni B-J. Microplastics
+effects after uptake. Sci Total Environ 2023; 894:164999; https://
+in wastewater treatment plants: detection, occurrence and
+doi.org/10.1016/j.scitotenv.2023.164999
+removal. Water Res 2019; 152:21–37; https://doi.org/10.1016/j.
+[84] Okoye CO, Addey CI, Oderinde O, Okoro JO, Uwamungu JY,
+watres.2018.12.050
+Ikechukwu CK, et al. Toxic chemicals and persistent organic
+[69] Ramasamy R, Aragaw TA, Subramanian RB. Wastewater treatment
+pollutants associated with micro-and nanoplastics pollution.
+plant effluent and microfiber pollution: focus on industry-spe-
+Chem Eng J Adv 2022; 11:100310; https://doi.org/10.1016/j.
+cific wastewater. Environ Sci Pollut Res 2022; 29(34):51211–33;
+ceja.2022.100310
+https://doi.org/10.1007/s11356-022-20930-7
+[85] Dolbeth M, Arenas F. Marine ecosystems: types, their impor-
+[70] Arias AH, Alfonso MB, Girones L, Piccolo MC, Marcovecchio JE.
+tance, and main impacts. In: Leal Filho W, Azul AM, Brandli
+Synthetic microfibers and tyre wear particles pollution in aquatic
+L, Lange Salvia A, Wall T. (eds.). Life below water, Springer,
+systems: relevance and mitigation strategies. Environ Pollut 2022; Cham, Switzerland, pp. 591–607, 2022; https://doi.
+295:118607; https://doi.org/10.1016/j.envpol.2021.118607 org/10.1007/978-3-319-98536-7_38
+[71] Wang Y, Huang J, Zhu F, Zhou S. Airborne microplastics: a review [86] Yee MS-L, Hii L-W, Looi CK, Lim W-M, Wong S-F, Kok Y-Y, et al.
+on the occurrence, migration and risks to humans. Bull Environ Impact of microplastics and nanoplastics on human health.
+Contam Toxicol 2021; 107(4):657–64; https://doi.org/10.1007/ Nanomaterials 2021; 11(2):496; https://doi.org/10.3390/
+s00128-021-03180-0 nano11020496
+[72] Golwala H, Zhang X, Iskander SM, Smith AL. Solid waste: an [87] Desforges J-PW, Galbraith M, Ross PS. Ingestion of microplastics
+overlooked source of microplastics to the environment. Sci by zooplankton in the Northeast Pacific Ocean. Arch Environ
+Total Environ 2021; 769:144581; https://doi.org/10.1016/j. Contam Toxicol 2015; 69:320–30; https://doi.org/10.1007/
+scitotenv.2020.144581 s00244-015-0172-5
+[73] Wan Y, Chen X, Liu Q, Hu H, Wu C, Xue Q. Informal landfill con- [88] He M, Yan M, Chen X, Wang X, Gong H, Wang W, et al. Bioavailability
+tributes to the pollution of microplastics in the surrounding and toxicity of microplastics to zooplankton. Gondwana Res
+environment. Environ Pollut 2022; 293:118586; https://doi. 2022; 108:120–6; https://doi.org/10.1016/j.gr.2021.07.021
+org/10.1016/j.envpol.2021.118586 [89] Pirsaheb M, Hossini H, Makhdoumi P. Review of microplastic
+[74] Harley-Nyang D, Memon FA, Baquero AO, Galloway T. Variation occurrence and toxicological effects in marine environment:
+in microplastic concentration, characteristics and distri- experimental evidence of inflammation. Process Saf Environ Prot
+bution in sewage sludge & biosolids around the world. Sci 2020; 142:1–14; https://doi.org/10.1016/j.psep.2020.05.050
+Total Environ 2023; 891:164068; https://doi.org/10.1016/j. [90] Tan F, Yang H, Xu X, Fang Z, Xu H, Shi Q, et al. Microplastic pol-
+scitotenv.2023.164068 lution around remote uninhabited coral reefs of Nansha Islands,
+South China Sea. Sci Total Environ 2020; 725:138383; https://
+[75] Sun J, Zhu Z-R, Li W-H, Yan X, Wang L-K, Zhang L, et al. Revisiting
+doi.org/10.1016/j.scitotenv.2020.138383
+microplastics in landfill leachate: unnoticed tiny microplastics
+[91] Cormier B, Cachot J, Blanc M, Cabar M, Clérandeau C, Dubocq F,
+and their fate in treatment works. Water Res 2021; 190:116784;
+et al. Environmental microplastics disrupt swimming activity
+https://doi.org/10.1016/j.watres.2020.116784
+in acute exposure in Danio rerio larvae and reduce growth and
+[76] Conti GO, Ferrante M, Banni M, Favara C, Nicolosi I, Cristaldi
+reproduction success in chronic exposure in D. rerio and Oryzias
+A, et al. Micro-and nano-plastics in edible fruit and vegeta-
+melastigma. Environ Pollut 2022; 308:119721; https://doi.
+bles. The first diet risks assessment for the general population.
+org/10.1016/j.envpol.2022.119721
+Environ Res 2020; 187:109677; https://doi.org/10.1016/j.
+[92] Cormier B, Le Bihanic F, Cabar M, Crebassa J-C, Blanc M, Larsson
+envres.2020.109677
+M, et al. Chronic feeding exposure to virgin and spiked micro-
+[77] Liu Y, Ben Y, Che R, Peng C, Li J, Wang F. Uptake, transport and
+plastics disrupts essential biological functions in teleost fish. J
+accumulation of micro-and nano-plastics in terrestrial plants
+Hazard Mater 2021; 415:125626; https://doi.org/10.1016/j.
+and health risk associated with their transfer to food chain-A
+jhazmat.2021.125626
+mini review. Sci Total Environ 2023; 902:166045; https://doi. [93] Hermsen E, Mintenig SM, Besseling E, Koelmans AA. Quality cri-
+org/10.1016/j.scitotenv.2023.166045 teria for the analysis of microplastic in biota samples: a critical
+[78] Cverenkárová K, Valachovičová M, Mackuľak T, Žemlička L, review. Environ Sci Technol 2018; 52(18):10230–40; https://doi.
+Bírošová L. Microplastics in the food chain. Life 2021;11(12):1349; org/10.1021/acs.est.8b01611
+https://doi.org/10.3390/life11121349 [94] Guzzetti E, Sureda A, Tejada S, Faggio C. Microplastic in marine
+[79] Singh R. Microplastic contamination in the marine food web: its organism: environmental and toxicological effects. Environ
+impact on human health. In: Ahamad A, Singh P, Tiwary D (eds). Toxicol Pharmacol 2018; 64:164–71; https://doi.org/10.1016/j.
+Plastic and microplastic in the environment: management and etap.2018.10.009
+health risks, ‎Wiley, Hoboken, New Jersey, pp 34–48, 2022; [95] Prata JC, Da Costa JP, Lopes I, Duarte AC, Rocha-Santos T. Effects
+https://doi.org/10.1002/9781119800897.ch3 of microplastics on microalgae populations: a critical review.
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 274Sci Total Environ 2019; 665:400–5; https://doi.org/10.1016/j. evidence from seagrass meadows and mangrove forests in
+scitotenv.2019.02.132 coastal South China Sea. Environ Sci Technol 2021; 55(8):4804–
+[96] Cole M, Lindeque P, Fileman E, Halsband C, Galloway TS. The 12; https://doi.org/10.1021/acs.est.0c07289
+impact of polystyrene microplastics on feeding, function and [113] Li R, Yu L, Chai M, Wu H, Zhu X. The distribution, characteris-
+fecundity in the marine copepod Calanus helgolandicus. Environ tics and ecological risks of microplastics in the mangroves of
+Sci Technol 2015; 49(2):1130–7; https://doi.org/10.1021/ Southern China. Sci Total Environ 2020; 708:135025; https://doi.
+es504525u org/10.1016/j.scitotenv.2019.135025
+[97] Zhang S, Wu H, Hou J. Progress on the effects of microplastics on [114] Nagar N, Saxena H, Pathak A, Mishra A, Poluri KM. A review on
+aquatic crustaceans: a review. Int J Mol Sci 2023; 24(6):5523; structural mechanisms of protein-persistent organic pollutant
+https://doi.org/10.3390/ijms24065523 (POP) interactions. Chemosphere 2023; 332:138877; https://
+[98] Li Z, Junaid M, Chen G, Wang J. Interactions and associated resis- doi.org/10.1016/j.chemosphere.2023.138877
+tance development mechanisms between microplastics, antibiot- [115] Pradit S, Noppradit P, Jitkaew P, Sengloyluan K, Yucharoen M,
+ics and heavy metals in the aquaculture environment. Rev Aquac Suwanno P, et al. Microplastic accumulation in catfish and its
+2022; 14(2):1028–45; https://doi.org/10.1111/raq.12639 effects on fish eggs from Songkhla Lagoon, Thailand. J Mar Sci Eng
+[99] Hsieh S-L, Wu Y-C, Xu R-Q, Chen Y-T, Chen C-W, Singhania RR, et al. 2023; 11(4):723; https://doi.org/10.3390/jmse11040723
+Effect of polyethylene microplastics on oxidative stress and histo- [116] Liang W, Li B, Jong M-C, Ma C, Zuo C, Chen Q, et al. Process-oriented
+pathology damages in Litopenaeus vannamei. Environ Pollut 2021; impacts of microplastic fibers on behavior and histology of fish.
+288:117800; https://doi.org/10.1016/j.envpol.2021.117800 J Hazard Mater 2023; 448:130856; https://doi.org/10.1016/j.
+[100] Zhang W, Ok YS, Bank MS, Sonne C. Macro-and microplastics jhazmat.2023.130856
+as complex threats to coral reef ecosystems. Environ Int 2023; [117] Wu H, Hou J, Wang X. A review of microplastic pollution in
+174:107914; https://doi.org/10.1016/j.envint.2023.107914 aquaculture: sources, effects, removal strategies and pros-
+[101] John J, Nandhini A, Velayudhaperumal Chellam P, Sillanpää pects. Ecotoxicol Environ Saf 2023; 252:114567; https://doi.
+M. Microplastics in mangroves and coral reef ecosystems: a org/10.1016/j.ecoenv.2023.114567
+review. Environ Chem Lett 2022; 20(1):397–416; https://doi. [118] Bhuyan MS. Effects of microplastics on fish and in human health.
+org/10.1007/s10311-021-01326-4 Front Environ Sci 2022; 10:827289; https://doi.org/10.3389/
+[102] Savinelli B, Fernández TV, Galasso NM, D’Anna G, Pipitone C, fenvs.2022.827289
+Prada F, et al. Microplastics impair the feeding performance of [119] Mahamud ASU, Anu MS, Baroi A, Datta A, Khan MSU, Rahman M,
+a Mediterranean habitat-forming coral. Mar Environ Res 2020; et al. Microplastics in fishmeal: a threatening issue for sustain-
+155:104887; https://doi.org/10.1016/j.marenvres.2020.104887 able aquaculture and human health. Aqua Rep 2022; 25:101205;
+[103] Reichert J, Schellenberg J, Schubert P, Wilke T. Responses of reef https://doi.org/10.1016/j.aqrep.2022.101205
+building corals to microplastic exposure. Environ Pollut 2018; [120] Jacob H, Besson M, Swarzenski PW, Lecchini D, Metian M. Effects
+237:955–60; https://doi.org/10.1016/j.envpol.2017.11.006 of virgin micro-and nanoplastics on fish: trends, meta-analysis,
+[104] Trestrail C, Nugegoda D, Shimeta J. Invertebrate responses and perspectives. Environ Sci Technol 2020; 54(8):4733–45;
+to microplastic ingestion: reviewing the role of the antioxi- https://doi.org/10.1021/acs.est.9b05995
+dant system. Sci Total Environ 2020; 734:138559; https://doi. [121] Galban-Malagón C, Ahrendt C, Pérez-Venegas D, Urbina M,
+org/10.1016/j.scitotenv.2020.138559 González C, Echeveste P, et al. Microplastic ingestion cause
+[105] Sfriso AA, Tomio Y, Rosso B, Gambaro A, Sfriso A, Corami F, et al. intestinal lesions in the intertidal fish Girella laevifrons. Mar
+Microplastic accumulation in benthic invertebrates in Terra Pollut Bull 2020; 151:110795; https://doi.org/10.1016/j.
+Nova bay (Ross Sea, Antarctica). Environ Int 2020; 137:105587; marpolbul.2019.110795
+https://doi.org/10.1016/j.envint.2020.105587 [122] Naidoo T, Glassom D. Decreased growth and survival in small
+[106] Wright SL, Thompson RC, Galloway TS. The physical impacts of juvenile fish, after chronic exposure to environmentally relevant
+microplastics on marine organisms: a review. Environ Pollut 2013; concentrations of microplastic. Mar Pollut Bull 2019; 145:254–9;
+178:483–92; https://doi.org/10.1016/j.envpol.2013.02.031 https://doi.org/10.1016/j.marpolbul.2019.02.037
+[107] Naji A, Nuri M, Amiri P, Niyogi S. Small microplastic particles [123] Schür C, Rist S, Baun A, Mayer P, Hartmann NB, Wagner M. When
+(S-MPPs) in sediments of mangrove ecosystem on the northern fluorescence is not a particle: the tissue translocation of micro-
+coast of the Persian Gulf. Mar Pollut Bull 2019; 146:305–11; plastics in Daphnia magna seems an artifact. Environ Toxicol
+https://doi.org/10.1016/j.marpolbul.2019.06.033 Chem 2019; 38(7):1495–503; https://doi.org/10.1002/etc.4436
+[108] Unsworth RK, Higgs A, Walter B, Cullen-Unsworth LC, Inman I, [124] Lu Y, Zhang Y, Deng Y, Jiang W, Zhao Y, Geng J, et al. Uptake and
+Jones BL. Canopy accumulation: are seagrass meadows a sink of accumulation of polystyrene microplastics in zebrafish (Danio
+microplastics? Oceans 2021; 2(1):162–78. rerio) and toxic effects in liver. Environ Sci Technol 2016;
+[109] Tahir A, Samawi M, Sari K, Hidayat R, Nimzet R, Wicaksono 50(7):4054–60; https://doi.org/10.1021/acs.est.6b00183
+E, et al. Studies on microplastic contamination in sea- [125] Ribeiro F, Garcia AR, Pereira BP, Fonseca M, Mestre NC, Fonseca
+grass beds at Spermonde Archipelago of Makassar Strait, TG, et al. Microplastics effects in Scrobicularia plana. Mar
+Indonesia. J Phys Conf Ser 2019; 1341(2):022008; https://doi. Pollut Bull 2017; 122(1-2):379–91; https://doi.org/10.1016/j.
+org/10.1088/1742-6596/1341/2/022008 marpolbul.2017.06.078
+[110] Kreitsberg R, Raudna-Kristoffersen M, Heinlaan M, Ward R, [126] Welden NA, Cowie PR. Long-term microplastic retention causes
+Visnapuu M, Kisand V, et al. Seagrass beds reveal high abun- reduced body condition in the langoustine, Nephrops norvegicus.
+dance of microplastic in sediments: a case study in the Baltic Sea. Environ Pollut 2016; 218:895–900; https://doi.org/10.1016/j.
+Mar Pollut Bull 2021; 168:112417; https://doi.org/10.1016/j. envpol.2016.08.020
+marpolbul.2021.112417 [127] Campos D, Rodrigues AC, Rocha RJ, Martins R, Candeias-Mendes
+[111] Rodrigues CC, Salla RF, Rocha TL. Distribution, fate and trophic A, Castanho S, et al. Are microplastics impairing marine fish lar-
+transfer of micro (nano) plastics in aquatic and land snails. Malafaia viculture?—Preliminary results with Argyrosomus regius. Water
+G (ed.,) Advances in chemical pollution, environmental management 2021; 13(1):104; https://doi.org/10.3390/w13010104
+and protection. Elsevier, Amsterdam, Netherlands. pp 301–19, 2024. [128] Susanti N, Mardiastuti A, Hariyadi S. Microplastics in diges-
+[112] Huang Y, Xiao X, Effiong K, Xu C, Su Z, Hu J, et al. New insights tive system of little-black cormorant (Phalacrocorax sul-
+into the microplastic enrichment in the blue carbon ecosystem: cirostris) in Pulau Rambut Sanctuary. IOP Conf Ser
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 275Earth Environ Sci 2022; 950(1):012003; https://doi. [143] Wang T, Hu M, Xu G, Shi H, Leung JY, Wang Y. Microplastic accu-
+org/10.1088/1755-1315/950/1/012003 mulation via trophic transfer: can a predatory crab counter
+[129] Di Renzo L, Mascilongo G, Berti M, Bogdanović T, Listeš E, Brkljača the adverse effects of microplastics by body defence? Sci
+M, et al. Potential impact of microplastics and additives on the Total Environ 2021; 754:142099; https://doi.org/10.1016/j.
+health status of loggerhead turtles (Caretta caretta) stranded scitotenv.2020.142099
+along the Central Adriatic Coast. Water Air Soil Pollut 2021; [144] Da Costa Araújo AP, De Andrade Vieira JE, Malafaia G. Toxicity
+232:1–20; https://doi.org/10.1007/s11270-021-04994-8 and trophic transfer of polyethylene microplastics from Poecilia
+[130] Watts AJ, Urbina MA, Corr S, Lewis C, Galloway TS. Ingestion of reticulata to Danio rerio. Sci Total Environ 2020; 742:140217;
+plastic microfibers by the crab Carcinus maenas and its effect on https://doi.org/10.1016/j.scitotenv.2020.140217
+food consumption and energy balance. Environ Sci Technol 2015; [145] Justino AK, Ferreira GV, Fauvelle V, Schmidt N, Lenoble V, Pelage
+49(24):14597–604; https://doi.org/10.1021/acs.est.5b04026 L, et al. From prey to predators: evidence of microplastic trophic
+[131] Gardon T, Reisser C, Soyez C, Quillien V, Le Moullac G. Microplastics transfer in tuna and large pelagic species in the southwestern
+affect energy balance and gametogenesis in the pearl oyster Tropical Atlantic. Environ Pollut 2023; 327:121532; https://doi.
+Pinctada margaritifera. Environ Sci Technol 2018; 52(9):5277– org/10.1016/j.envpol.2023.121532
+86; https://doi.org/10.1021/acs.est.8b00168 [146] McMullen K, Vargas FH, Calle P, Alavarado-Cadena O, Pakhomov
+[132] Sui Y, Xue Z, Chen S, Jiang H, Zhou Y, Nguyen H, et al. EA, Alava JJ. Modelling microplastic bioaccumulation and bio-
+Investigation of physiological energetic response of the thick magnification potential in the Galápagos penguin ecosystem
+shell mussel, Mytilus coruscus, to microplastics and low salin- using Ecopath and Ecosim (EwE) with Ecotracer. PLoS One
+ity: potential countermeasures to multi-environmental changes. 2024; 19(1):e0296788; https://doi.org/10.1371/journal.
+Aquaculture 2023; 569:739382; https://doi.org/10.1016/j. pone.0296788
+[147] Yen LP, Yong CLX, Todd PA. The effect of coral colony morphology,
+aquaculture.2023.739382
+coral surface condition, particle size, and seeding point on the
+[133] Duan Z, Chen Y, Dou Y, Fan H, Wang J, Cong J, et al. Plastic food?
+trapping and deposition of microplastics. Sci Total Environ 2024;
+Energy compensation of zebrafish (Danio rerio) after long-term
+921:171077; https://doi.org/10.1016/j.scitotenv.2024.171077
+exposure to polylactic acid biomicroplastics. J Hazard Mater 2024;
+[148] Subías-Baratau A, Sanchez-Vidal A, Di Martino E, Figuerola B.
+466:133604; https://doi.org/10.1016/j.jhazmat.2024.133604
+Marine biofouling organisms on beached, buoyant and ben-
+[134] Chhor JT. Effects of microplastic exposure on the growth and
+thic plastic debris in the Catalan Sea. Mar Pollut Bull 2022;
+development of larval California Grunion((Leuresthes tenuis):
+175:113405; https://doi.org/10.1016/j.marpolbul.2022.113405
+California State University, Long Beach; 2021.
+[149] Kim K, Yoon H, Choi JS, Jung Y-J, Park J-W. Chronic effects of nano
+[135] Santos RG, Andrades R, Demetrio GR, Kuwai GM, Sobral MF, De
+and microplastics on reproduction and development of marine
+Souza Vieira J, et al. Exploring plastic-induced satiety in forag-
+copepod Tigriopus japonicus. Ecotoxicol Environ Saf 2022;
+ing green turtles. Environ Pollut 2020; 265:114918; https://doi.
+243:113962; https://doi.org/10.1016/j.ecoenv.2022.113962
+org/10.1016/j.envpol.2020.114918
+[150] Dong M, Song H, Xie C, Zhang Y, Huang H, Zhang H, et al.
+[136] Jiang S, Zhang Y, Feng L, He L, Zhou C, Hong P, et al. Comparison
+Polystyrene microplastics photo-aged under simulated sun-
+of short-and long-term toxicity of microplastics with different
+light influences gonadal development in the Pacific oyster. Mar
+chemical constituents on button polyps.(Protopalythoa sp.). ACS
+Environ Res 2024; 195:106367; https://doi.org/10.1016/j.
+Earth Space Chem 2020; 5(1):12–22; https://doi.org/10.1021/
+marenvres.2024.106367
+acsearthspacechem.0c00213
+[151] Romdhani I, Venditti M, Gallo A, Abelouah MR, Gaaied S, Boni R,
+[137] Rial D, Bellas J, Vidal-Liñán L, Santos-Echeandía J, Campillo JA,
+et al. Environmental microplastics compromise reproduction
+León VM, et al. Microplastics increase the toxicity of mercury,
+of the marine invertebrate Mytilus galloprovincialis: a holis-
+chlorpyrifos and fluoranthene to mussel and sea urchin embryos.
+tic approach. J Hazard Mater 2024; 480:136219; https://doi.
+Environ Pollut 2023; 336:122410; https://doi.org/10.1016/j.
+org/10.1016/j.jhazmat.2024.136219
+envpol.2023.122410
+[152] Li Y, Yang G, Wang J, Lu L, Li X, Zheng Y, et al. Microplastics increase
+[138] Zheng J, Li C, Zheng X. Toxic effects of polystyrene micro-
+the accumulation of phenanthrene in the ovaries of Marine
+plastics on the intestine of Amphioctopus fangsiao (Mollusca:
+medaka (Oryzias melastigma) and its transgenerational toxicity.
+Cephalopoda): from physiological responses to underlying molec- J Hazard Mater 2022; 424:127754; https://doi.org/10.1016/j.
+ular mechanisms. Chemosphere 2022; 308:136362; https://doi. jhazmat.2021.127754
+org/10.1016/j.chemosphere.2022.136362 [153] Lin W, Luo H, Wu J, Liu X, Cao B, Liu Y, et al. Polystyrene micro-
+[139] Wang H, Liu H, Zhang Y, Zhang L, Wang Q, Zhao Y. The toxic- plastics enhance the microcystin-LR-induced gonadal dam-
+ity of microplastics and their leachates to embryonic devel- age and reproductive endocrine disruption in Zebrafish. Sci
+opment of the sea cucumber Apostichopus japonicus. Mar Total Environ 2023; 876:162664;https://doi.org/10.1016/j.
+Environ Res 2023; 190:106114; https://doi.org/10.1016/j. scitotenv.2023.162664
+marenvres.2023.106114 [154] Niemcharoen S, Haetrakul T, Palić D, Chansue N. Microplastic-
+[140] Herrera A, Acosta-Dacal A, Luzardo OP, Martínez I, Rapp J, Reinold contaminated feed interferes with antioxidant enzyme and
+S, et al. Bioaccumulation of additives and chemical contami- lysozyme gene expression of Pacific white shrimp (Litopenaeus
+nants from environmental microplastics in European seabass vannamei) leading to hepatopancreas damage and increased
+(Dicentrarchus labrax). Sci Total Environ 2022; 822:153396; mortality. Animals 2022; 12(23):3308; https://doi.org/10.3390/
+https://doi.org/10.1016/j.scitotenv.2022.153396 ani12233308
+[141] Falkenhaug TN. Effects of microplastic mixture on hatching, [155] Tang Y, Zhou W, Sun S, Du X, Han Y, Shi W, et al. Immunotoxicity
+mortality and morphometry in early life-stages of Atlantic cod. and neurotoxicity of Bisphenol A and microplastics alone
+Master’s thesis in Environmental Toxicology and Chemistry, or in combination to a bivalve species, Tegillarca granosa.
+NTNU, Trondheim, Norway. 2024. Environ Pollut 2020; 265:115115; https://doi.org/10.1016/j.
+[142] Yan L, Yao X, Wang P, Zhao C, Zhang B, Qiu L. Effect of polypro- envpol.2020.115115
+pylene microplastics on virus resistance in spotted sea bass [156] Tang Y, Han Y, Zhang W, Yu Y, Huang L, Zhou W, et al. Bisphenol
+(Lateolabrax maculatus). Environ Pollut 2024; 342:123054; A and microplastics weaken the antimicrobial ability of blood
+https://doi.org/10.1016/j.envpol.2023.123054 clams by disrupting humoral immune responses and suppressing
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 276hemocyte chemotactic activity. Environ Pollut 2022; 307:119497; mirabilis (Agassiz, 1864) (Echinodermata, Echinoidea). J Mar Sci
+https://doi.org/10.1016/j.envpol.2022.119497 Eng 2021; 9(10):1088; https://doi.org/10.3390/jmse9101088
+[157] Vazirzadeh A, Ergun S, Mossafa H, Farhadi A, Keshavarzifard M, [172] Mottola F, Carannante M, Barretta A, Palmieri I, Rocco L.
+Yigit M, et al. Microplastics contamination suppressed immune Reproductive cytotoxic and genotoxic impact of polysty-
+and health status in cage cultured Barramundi: an investigation on rene microplastic on Paracentrotus lividus spermatozoa.
+pollution sources, ecotoxicological impacts, and transcription of Curr Res Toxicol 2024; 6:100173; https://doi.org/10.1016/j.
+genes involved in detoxification. Aquaculture 2025; 594:741370; crtox.2024.100173
+https://doi.org/10.1016/j.aquaculture.2024.741370 [173] Das A. The emerging role of microplastics in systemic toxic-
+[158] Yue Y, Guo X, Wang Z, Gan L, Dong X, Zhang M, et al. Alleviating ity: involvement of reactive oxygen species (ROS). Sci Total
+effect of EMs on oxidative stress and inflammation of Micropterus Environ 2023; 895:165076; https://doi.org/10.1016/j.
+salmoides after microplastics exposure. Aquac Int 2024; scitotenv.2023.165076
+32(3):3719–32; https://doi.org/10.1007/s10499-023-01347-6 [174] Yuan J, Yang J, Xu X, Wang Z, Jiang Z, Ye Z, et al. Bisphenol A (BPA)
+[159] Wang X, Liu L, Zheng H, Wang M, Fu Y, Luo X, et al. Polystyrene directly activates the G Protein-coupled Estrogen receptor 1
+microplastics impaired the feeding and swimming behav- and triggers the metabolic disruption in the Gonadal tissue of
+ior of mysid shrimp Neomysis japonica. Mar Pollut Bull 2020; Apostichopus japonicus. Biology 2023; 12(6):798; https://doi.
+150:110660; https://doi.org/10.1016/j.marpolbul.2019.110660 org/10.3390/biology12060798
+[160] Kelly ERM. Testing the olfactory attraction and physiological [175] GoksØyr SØ, Yadetie F, Johansen CT, Jacobsen RG, Lille-Lango‎y
+impact of biofilm-coated microplastics on juvenile Seriola lalandi R, GoksØyr A, et al. Interaction of bisphenol A and its analogs
+(Yellowtail kingfish).Doctoral dissertation, University of Otago, with estrogen and androgen receptor from Atlantic Cod (Gadus
+Dunedin, New Zealand, 2022. morhua). Environ Sci Technol 2024; 58(32):14098–109; https://
+doi.org/10.1021/acs.est.4c01500
+[161] Anastasopoulou A, Fortibuoni T. Impact of plastic pollution on
+[176] Gonzalez JA, Histed AR, Nowak E, Lange D, Craig SE, Parker CG,
+marine life in the Mediterranean Sea. In: Stock F, Reifferscheid
+et al. Impact of bisphenol-A and synthetic estradiol on brain,
+G, Brennholt N, Kostianaia E (eds.). Plastics in the aquatic envi-
+behavior, gonads and sex hormones in a sexually labile Coral reef
+ronment-part I: current status and challenges, Springer, Cham,
+fish. Horm Behav 2021; 136:105043; https://doi.org/10.1016/j.
+Switzerland, pp 135–96, 2019.
+yhbeh.2021.105043
+[162] Bertucci JI, Bellas J. Combined effect of microplastics and
+[177] Cholewińska P, Moniuszko H, Wojnarowski K, Pokorny P,
+global warming factors on early growth and development of
+Szeligowska N, Dobicki W, et al. The occurrence of microplastics
+the sea urchin (Paracentrotus lividus). Sci Total Environ 2021;
+and the formation of biofilms by pathogenic and opportunistic
+782:146888; https://doi.org/10.1016/j.scitotenv.2021.146888
+bacteria as threats in aquaculture. Int J Environ Res Public Health
+[163] Li Y, Wang J, Yang G, Lu L, Zheng Y, Zhang Q, et al. Low level of
+2022; 19(13):8137; https://doi.org/10.3390/ijerph19138137
+polystyrene microplastics decreases early developmental toxic-
+[178] Bowley J, Baker-Austin C, Porter A, Hartnell R, Lewis C. Oceanic
+ity of phenanthrene on marine medaka (Oryzias melastigma). J
+hitchhikers–assessing pathogen risks from marine micro-
+Hazard Mater 2020; 385:121586; https://doi.org/10.1016/j.
+plastic. Trends Microbiol 2021; 29(2):107–16; https://doi.
+jhazmat.2019.121586
+org/10.1016/j.tim.2020.06.011
+[164] Shore EA, DeMayo JA, Pespeni MH. Microplastics reduce net pop-
+[179] Stenger K, Wikmark O, Bezuidenhout C, Molale-Tom L.
+ulation growth and fecal pellet sinking rates for the marine cope-
+Microplastics pollution in the ocean: potential carrier of resistant
+pod, Acartia tonsa. Environ Pollut 2021; 284:117379; https://doi.
+bacteria and resistance genes. Environ Pollut 2021; 291:118130;
+org/10.1016/j.envpol.2021.117379
+https://doi.org/10.1016/j.envpol.2021.118130
+[165] Seeley ME, Hale RC, Zwollo P, Vogelbein W, Verry G, Wargo AR.
+[180] Soares MO, Garcia TM, Giarrizzo T, Martinelli Filho JE, Tavares TC,
+Microplastics exacerbate virus-mediated mortality in fish. Sci
+Ziveri P, et al. Marine debris provide long-distance pathways for
+Total Environ 2023; 866:161191; https://doi.org/10.1016/j.
+spreading invasive corals. Sci Total Environ 2023; 900:165637;
+scitotenv.2022.161191
+https://doi.org/10.1016/j.scitotenv.2023.165637
+[166] Wilcox C, Puckridge M, Schuyler QA, Townsend K, Hardesty BD.
+[181] Kannan G, Mghili B, Di Martino E, Sanchez-Vidal A, Figuerola B.
+A quantitative analysis linking Sea Turtle mortality and plas-
+Increasing risk of invasions by organisms on marine debris in
+tic debris ingestion. Sci Rep 2018; 8(1):12536; https://doi. the Southeast coast of India. Marine Pollution Bulletin 2023;
+org/10.1038/s41598-018-30038-z 195:115469; https://doi.org/10.1016/j.marpolbul.2023.115469
+[167] Roman L, Hardesty BD, Hindell MA, Wilcox C. Disentangling the [182] González-Ortegón E, Demmer J, Robins P, Jenkins S. Floating
+influence of taxa, behaviour and debris ingestion on Seabird plastics as a potential dispersal vector for rafting marine non-na-
+mortality. Environ Res Lett 2020; 15(12):124071; https://doi. tive species. Mar Pollut Bull 2024; 207:116919; https://doi.
+org/10.1088/1748-9326/abcc8e org/10.1016/j.marpolbul.2024.116919
+[168] Roman L, Hardesty BD, Hindell MA, Wilcox C. A quantitative analy- [183] Kangas A, Setälä O, Kauppi L, Lehtiniemi M. Trophic transfer
+sis linking seabird mortality and marine debris ingestion. Sci Rep increases the exposure to microplastics in littoral predators.
+2019; 9(1):1–7; https://doi.org/10.1038/s41598-018-36585-9 Mar Pollut Bull 2023; 196:115553; https://doi.org/10.1016/j.
+[169] Roman L, Schuyler Q, Wilcox C, Hardesty BD. Plastic pollution is marpolbul.2023.115553
+killing marine megafauna, but how do we prioritize policies to [184] Sletten A, Bryan A, Iken K, Olnes J, Horstmann L. Microplastics in
+reduce mortality? Conserv Lett 2021; 14(2):e12781; https://doi. spotted seal stomachs from the Bering and Chukchi seas in 2012
+org/10.1111/conl.12781 and 2020. Mar Pollut Bull. 2025;214:117770.
+[170] Romdhani I, De Marco G, Cappello T, Ibala S, Zitouni N, Boughattas [185] Harlacher JM, Emmons C, Hanson B, Olsen D, Matkin C, Phan S,
+I, et al. Impact of environmental microplastics alone and mixed et al. Evidence of microplastics in marine top predators: micro-
+with Benzo [a] pyrene on cellular and molecular responses of plastic particles isolated from the feces of fish-eating Killer
+Mytilus galloprovincialis. J Hazard Mater 2022; 435:128952; Whales. Available at SSRN 4364184. Available via https://dx.doi.
+https://doi.org/10.1016/j.jhazmat.2022.128952 org/10.2139/ssrn.4364184
+[171] Mazur AA, Chelomin VP, Zhuravel EV, Kukla SP, Slobodskova VV, [186] De Marchi L, Renzi M, Anselmi S, Pretti C, Guazzelli E, Martinelli
+Dovzhenko NV. Genotoxicity of polystyrene (PS) microspheres in E, et al. Polyethylene microplastics reduce filtration and res-
+short-term exposure to gametes of the sand dollar Scaphechinus piration rates in the Mediterranean sponge Petrosia ficiformis.
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 277Environ Res 2022; 211:113094; https://doi.org/10.1016/j. [202] Dzierżyński E, Gawlik PJ, Puźniak D, Flieger W, Jóźwik K, Teresiński
+envres.2022.113094 G, et al. Microplastics in the human body: exposure, detection,
+[187] Iheanacho S, Ogbu M, Bhuyan MS, Ogunji J. Microplastic pollu- and risk of carcinogenesis: a state-of-the-art review. Cancers
+tion: an emerging contaminant in aquaculture. Aquac Fish 2023; 2024; 16(21):3703; https://doi.org/10.3390/cancers16213703
+8(6):603–16; https://doi.org/10.1016/j.aaf.2023.01.007 [203] Barboza LGA, Vethaak AD, Lavorante BR, Lundebye A-K,
+[188] Walkinshaw C, Lindeque PK, Thompson R, Tolhurst T, Cole M. Guilhermino L. Marine microplastic debris: an emerging issue for
+Microplastics and seafood: lower trophic organisms at highest food security, food safety and human health. Mar Pollut Bull 2018;
+risk of contamination. Ecotoxicol Environ Saf 2020; 190:110066; 133:336–48; https://doi.org/10.1016/j.marpolbul.2018.05.047
+https://doi.org/10.1016/j.ecoenv.2019.110066 [204] Prata JC. Airborne microplastics: consequences to human health?
+[189] Vázquez-Rowe I, Ita-Nagy D, Kahhat R. Microplastics in fisheries Environ Pollut 2018; 234:115–26; https://doi.org/10.1016/j.
+and aquaculture: implications to food sustainability and safety. envpol.2017.11.043
+Curr Opin Green Sustain Chem 2021; 29:100464; https://doi. [205] Lee Y, Cho J, Sohn J, Kim C. Health effects of microplastic expo-
+org/10.1016/j.cogsc.2021.100464 sures: current issues and perspectives in South Korea. Yonsei Med
+[190] Zhou A, Zhang Y, Xie S, Chen Y, Li X, Wang J, et al. Microplastics J, 2023; 64(5):301; https://doi.org/10.3349/ymj.2023.0048
+and their potential effects on the aquaculture systems: a crit- [206] Real LEP. Plastics statistics: production, recycling, and market
+ical review. Rev Aquac 2021; 13(1):719–33; https://doi. data. Recycled materials for construction applications: plastic
+org/10.1111/raq.12496 products and composites, Springer, Switzerland, pp 103–13,
+[191] Dong H, Chen Y, Wang J, Zhang Y, Zhang P, Li X, et al. Interactions 2022.
+of microplastics and antibiotic resistance genes and their [207] Danso D, Chow J, Streit WR. Plastics: environmental and biotech-
+effects on the aquaculture environments. J Hazard Mater 2021; nological perspectives on microbial degradation. Appl Environ
+403:123961; https://doi.org/10.1016/j.jhazmat.2020.123961 Microbiol 2019; 85(19):e01095–19; https://doi.org/10.1128/
+[192] Lv W, Yuan Q, He D, Lv W, Zhou W. Microplastic contamina- AEM.01095-19
+tion caused by different rearing modes of Asian swamp eel [208] Crawford CB, Quinn B. Microplastic pollutants. Elsevier Limited,
+(Monopterus albus). Aquac Res 2020; 51(12):5084–95; https:// London, United Kingdom, 2016.
+doi.org/10.1111/are.14847 [209] Peng Y, Prabhu A, Rinke C. Facing our plastic waste crisis: biore-
+[193] Zhang W, Sun S, Du X, Han Y, Tang Y, Zhou W, et al. Toxic impacts cycling as a promising solution. Microbiol Aust 2023; 44(1):52–6;
+of microplastics and tetrabromobisphenol A on the motil- https://doi.org/10.1071/MA23013
+ity of marine microalgae and potential mechanisms of action. [210] Sánchez C. Fungal potential for the degradation of petro-
+Gondwana Res 2022; 108:158–70; https://doi.org/10.1016/j. leum-based polymers: an overview of macro-and microplastics
+gr.2021.08.011 biodegradation. Biotechnol Adv 2020; 40:107501; https://doi.
+[194] Mbugani JJ, Machiwa JF, Shilla DA, Kimaro W, Joseph D, Khan FR. org/10.1016/j.biotechadv.2019.107501
+Histomorphological damage in the small intestine of Wami Tilapia [211] Zadjelovic V, Erni-Cassola G, Obrador-Viel T, Lester D, Eley
+(Oreochromis urolepis)(Norman, 1922) exposed to microplastics Y, Gibson MI, et al. A mechanistic understanding of polyeth-
+remain long after depuration. Microplastics 2022; 1(2):240–53; ylene biodegradation by the marine bacterium Alcanivorax. J
+https://doi.org/10.3390/microplastics1020017 Hazard Mater 2022; 436:129278; https://doi.org/10.1016/j.
+[195] Hanachi P, Karbalaei S, Walker TR, Cole M, Hosseini SV. jhazmat.2022.129278
+Abundance and properties of microplastics found in commercial [212] Putcha JP, Kitagawa W. Polyethylene biodegradation by an arti-
+fish meal and cultured common carp (Cyprinus carpio). Environ ficial bacterial consortium: Rhodococcus as a competitive plas-
+Sci Pollut Res 2019; 26:23777–87; https://doi.org/10.1007/ tisphere species. Microbes Environ 2024; 39(3):ME24031;
+s11356-019-05637-6 https://doi.org/10.1264/jsme2.ME24031
+[196] Sharma D, Dhanker R, Bhawna, Tomar A, Raza S, Sharma A. [213] Meng Q, Yi X, Zhou H, Song H, Liu Y, Zhan J, et al. Isolation of
+Fishing gears and nets as a source of microplastic. In: Shahnawaz marine polyethylene (PE)-degrading bacteria and its potential
+M, Adetunji CO, Dar MA, Zhu D (eds.). Microplastic pollution, degradation mechanisms. Mar Pollut Bull 2024; 207:116875;
+Springer Singapore, Singapore, pp 127–40, 2024. https://doi.org/10.1016/j.marpolbul.2024.116875
+[197] Ghosh S, Sinha JK, Ghosh S, Vashisth K, Han S, Bhaskar R. [214] Peng G, Pu Z, Chen F, Xu H, Cao X, Chen CC, et al. Metal leaching
+Microplastics as an emerging threat to the global environment from plastics in the marine environment: an ignored role of bio-
+and human health. Sustainability 2023; 15(14):10821; https:// film. Environ Int 2023; 177:107988 https://doi.org/10.1016/j.
+doi.org/10.3390/su151410821 envint.2023.107988
+[198] Campanale C, Massarelli C, Savino I, Locaputo V, Uricchio VF. [215] Vaksmaa A, Hernando-Morales V, Zeghal E, Niemann H. Microbial
+A detailed review study on potential effects of microplastics degradation of marine plastics: current state and future pros-
+and additives of concern on human health. Int J Environ Res pects. In: Joshi SJ, Deshmukh A, Sarma H (eds.). Biotechnology
+Public Health 2020; 17(4):1212; https://doi.org/10.3390/ for sustainable environment, Springer Singapore, Singapore, pp
+ijerph17041212 111–54, 2021. https://doi.org/10.1007/978-981-16-1955-7_5
+[199] Caputi S, Diomede F, Lanuti P, Marconi GD, Di Carlo P, Sinjari B, [216] Bhaumik S, Chakraborty P. Interactions between microplas-
+et al. Microplastics affect the inflammation pathway in human tics (MPs) and trace/toxic metals in marine environments:
+gingival fibroblasts: a study in the Adriatic Sea. Int J Environ Res implications and insights—a comprehensive review. Environ
+Public Health 2022; 19(13):7782; https://doi.org/10.3390/ Sci Pollut Res 2024; 31:59681–99; https://doi.org/10.1007/
+ijerph19137782 s11356-024-34960-w
+[200] De-la-Torre GE. Microplastics: an emerging threat to food secu- [217] Chandra P, Singh DP. Microplastic degradation by bacteria
+rity and human health. J Food Sci Technol 2020; 57(5):1601–8; in aquatic ecosystem. Chowdhary P, Raj A, Akhter Y (eds.,)
+https://doi.org/10.1007/s13197-019-04138-1 Microorganisms for sustainable environment and health: Elsevier,
+[201] Reya SI, Uddin MS, Tasnim MN, Anisuzzaman M, Titly SI, Mohanta Cambridge, Massachusetts, New York, pp 431–67.
+MK, et al. Haematological and histological effects of nanoplas- [218] Wróbel M, Szymańska S, Kowalkowski T, Hrynkiewicz K. Selection
+tics released from nonfood-grade nonwoven polyethene bags on of microorganisms capable of polyethylene (PE) and polypropyl-
+mice. Asian J Biol, 2024; 22(10):22–33; https://doi.org/10.9734/ ene (PP) degradation. Microbiol Res 2023; 267:127251; https://
+ajob/2024/v20i10440 doi.org/10.1016/j.micres.2022.127251
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 278[219] Zhou J, Chen M, Li Y, Wang J, Chen G, Wang J. Microbial biore- impacts. Sci Total Environ 2022; 806:151312; https://doi.
+mediation techniques of microplastics and nanoplastics in the org/10.1016/j.scitotenv.2021.151312
+marine environment. TrAC Trends Anal Chem 2024; 180:117971; [228] Blesa Marco ZE, Sáez JA, Andreu-Rodríguez FJ, Penalver R,
+https://doi.org/10.1016/j.trac.2024.117971 Rodríguez M, Eissenberger K, et al. Effect of abiotic treatments
+[220] Jeyavani J, Al-Ghanim KA, Govindarajan M, Nicoletti M, Malafaia on agricultural plastic waste: efficiency of the degradation pro-
+G, Vaseeharan B. Bacterial screening in Indian coastal regions cesses. Polymers 2024; 16(3):359; https://doi.org/10.3390/
+for efficient polypropylene microplastics biodegradation. Sci polym16030359
+Total Environ 2024; 918:170499; https://doi.org/10.1016/j. [229] Huang D, Chen H, Shen M, Tao J, Chen S, Yin L, et al. Recent
+scitotenv.2024.170499 advances on the transport of microplastics/nanoplastics in abi-
+[221] Chattopadhyay I. Role of microbiome and biofilm in environ- otic and biotic compartments. J Hazard Mater 2022; 438:129515;
+mental plastic degradation. Biocatal Agric Biotechnol 2022; https://doi.org/10.1016/j.jhazmat.2022.129515
+39:102263; https://doi.org/10.1016/j.bcab.2021.102263 [230] Liu K, Wang X, Wei N, Song Z, Li D. Accurate quantification and
+[222] Lv S, Cui K, Zhao S, Li Y, Liu R, Hu R, et al. Continuous genera- transport estimation of suspended atmospheric microplastics
+tion and release of microplastics and nanoplastics from polysty- in megacities: implications for human health. Environ Int 2019;
+rene by plastic-degrading marine bacteria. J Hazard Mater 2024; 132:105127; https://doi.org/10.1016/j.envint.2019.105127
+465:133339; https://doi.org/10.1016/j.jhazmat.2023.133339 [231] Fairbrother A, Hsueh H-C, Kim JH, Jacobs D, Perry L, Goodwin D,
+[223] Denaro R, Aulenta F, Crisafi F, Di Pippo F, Viggi CC, Matturro B, et al. et al. Temperature and light intensity effects on photodegradation
+Marine hydrocarbon-degrading bacteria breakdown poly (eth- of high-density polyethylene. Polym Degrad Stab 2019; 165:153–
+ylene terephthalate)(PET). Sci Total Environ 2020; 749:141608; 60; https://doi.org/10.1016/j.polymdegradstab.2019.05.002
+https://doi.org/10.1016/j.scitotenv.2020.141608 [232] Mansourmoghaddam M, Rousta I, Olafsson H, Tkaczyk P, Chmiel S,
+[224] Upadhyay RK, Mishra AK, Kumar A. Mechanical degrada- Baranowski P, et al. Monitoring of carbon monoxide (CO) changes
+tion of 3D printed PLA in simulated marine environment. in the atmosphere and urban environmental indices extracted
+Surf Interfaces 2020; 21:100778; https://doi.org/10.1016/j. from remote sensing images for 932 Iran cities from 2019 to
+surfin.2020.100778 2021. Int J Digit Earth 2023; 16(1):1205–23; https://doi.org/10.
+[225] Xu H, Wang Y, Ni C, He G, Li X, Jiang X, et al. Degradable polylactic 1080/17538947.2023.2196445
+acid-reinforced acrylate polymer coating for marine antifouling. [233] Cesa FS, Turra A, Checon HH, Leonardi B, Baruque-Ramos J.
+Prog Org Coat 2024; 197:108824; https://doi.org/10.1016/j. Laundering and textile parameters influence fibers release in
+porgcoat.2024.108824 household washings. Environ Pollut 2020; 257:113553; https://
+[226] Kida M, Ziembowicz S, Koszelnik P. Decomposition of microplas- doi.org/10.1016/j.envpol.2019.113553
+tics: emission of harmful substances and greenhouse gases in the [234] De Falco F, Cocca M, Avella M, Thompson RC. Microfiber release
+environment. J Environ Chem Eng 2023; 11(1):109047; https:// to water, via laundering, and to air, via everyday use: a compar-
+doi.org/10.1016/j.jece.2022.109047 ison between polyester clothing with differing textile param-
+[227] Liu L, Xu M, Ye Y, Zhang B. On the degradation of (micro) plas- eters. Environ Sci Technol 2020; 54(6):3288–96; https://doi.
+tics: degradation methods, influencing factors, environmental org/10.1021/acs.est.9b06892
+http://bdvets.org/javar/ Ahm ad et al. / J. Adv. Vet. Anim. Res., 12(1): 260–279, March 2025 279

@@ -1,0 +1,2215 @@
+COMBATTING PLASTIC POLLUTION
+FOR SUSTAINABLE DEVELOPMENT:
+A snapshot of UNDP’s work in 12 countries
+Combatting plastic pollution for sustainable development 1COORDINATING AUTHORS:
+Sulan Chen, Mirja Neumann, Murat Okumah, Christine Gerlier
+COUNTRY SNAPSHOT AUTHORS:
+Cambodia: Nac Mi
+China: Yun Hong, Jingjing Wang, Jingyi Wang, Yi Liu, Meijia Lu, Ke Zhang
+Costa Rica: Juancarlos Pinar, Natalia Gamboa Alpizar, Elena Vargas
+Dominican Republic: Julissa Lopez, Victor Rodriguez, Alberto Sanchez
+Ecuador: Gabriela Jarrin, Mario Rodas
+India: Pratibha Sharma
+Indonesia: Ahmad Bahri Rambe, Aryo Sahid Sujiwo
+Jordan: Murad AlShishani, Lina Alnsour, Rula Kattan, Botros Hijazeen, Ghadir Almajali
+Philippines: Floradema Eleazar, Moeko Saito Jensen, Charlene Erica Balaan, Joel Bienne
+Valderrama
+Thailand: Kwanjai Satchatham, Muslim Dokho, Panupong Plansumrit, Khan Ram-indra
+Trinidad and Tobago: Sharda Mahabir, Darion Fraser, Alan Cooper
+Viet Nam: Hoang Thanh Vinh, Morgane Rivoal, Hoang Thi Dieu Linh
+REVIEWERS: Monica Gaba Kapadia, Hilda van der Veen, Patricia Purcell
+EDITOR: Chris Dickson
+DESIGN: Marketing Services Hub, BERA, UNDP
+ACKNOWLEDGMENTS
+This publication was made possible through the collective efforts of numerous individuals
+and organizations. We extend our deepest gratitude to our implementing partners, national
+and local governments, civil society organizations, and private sector collaborators who
+have tirelessly supported and contributed to our initiatives on the ground. Their commitment
+to sustainable development and environmental conservation is truly inspiring. Special thanks
+also go to the national and global technical teams of the UN Development Programme
+(UNDP), whose expertise, dedication, and hard work were instrumental in shaping the
+insights presented in this publication.
+DISCLAIMER
+The views expressed in this publication are those of the authors and do not necessarily
+represent those of the United Nations, including UNDP, or the UN Member States.
+CITATION
+United Nations Development Programme. 2024. Combatting plastic pollution for sustainable
+development: A snapshot of UNDP’s work in 12 countries. New York: UNDP
+Copyright © UNDP 2024. All rights reserved. One United Nations Plaza, New York, NY10017,
+USA - All rights reserved.
+Combatting plastic pollution for sustainable development 2CONTENTS
+Acronyms ................................................................................................................................4
+Introduction ............................................................................................................................5
+How plastic pollution undermines sustainable development ...............................6
+Key strategies to combatting plastic pollution ...........................................................12
+Breaking down barriers: six lessons from UNDP’s portfolio ................................23
+Portfolio snapshots in 12 countries ...............................................................................30
+SNAPSHOT 1: Cambodia ..........................................................................................31
+SNAPSHOT 2: China ..................................................................................................34
+SNAPSHOT 3: Costa Rica.........................................................................................37
+SNAPSHOT 4: Dominican Republic .....................................................................40
+SNAPSHOT 5: Ecuador .............................................................................................43
+SNAPSHOT 6: India....................................................................................................46
+SNAPSHOT 7: Indonesia ..........................................................................................49
+SNAPSHOT 8: Jordan ................................................................................................52
+SNAPSHOT 9: Philippines ........................................................................................55
+SNAPSHOT 10: Thailand ............................................................................................58
+SNAPSHOT 11: Trinidad and Tobago ......................................................................61
+SNAPSHOT 12: Viet Nam ..........................................................................................64
+Looking ahead ....................................................................................................................68
+Endnotes ...............................................................................................................................69
+List of donors .......................................................................................................................72
+Combatting plastic pollution for sustainable development 3ACRONYMS
+CSR Corporate Social Responsibility
+EPR Extended Producer Responsibility
+EPPIC Ending Plastic Pollution Innovation Challenge
+ESG Environmental, Social, and Governance
+EU-GEPP EU-funded Green Economy Programme in the Philippines
+GEF Global Environment Facility
+GIZ German International Development Agency
+(Gesellschaft für Internationale Zusammenarbeit)
+GRADASI Indonesia Waste Charity Movement
+GSB Government Savings Bank
+MRF Material Recovery Facility
+NGO Non-Governmental Organization
+OECD Organisation for Economic Co-operation and Development
+PET Polyethylene Terephthalate
+SGP Small Grants Programme
+SRU Surat Thani Rajabhat University
+STEM Science, Technology, Engineering, and Mathematics
+UNDP United Nations Development Programme
+UNEP United Nations Environment Programme
+Combatting plastic pollution for sustainable development 4INTRODUCTION
+Addressing plastic pollution is critical to achieving the SDGs,
+and to safeguarding the future of our planet.
+Plastics play a crucial role in today’s economy, helping meet essential human needs. However, plastic
+pollution has rapidly become one of the most urgent environmental challenges. The Organisation for
+Economic Co-operation and Development (OECD) estimates that the world generated 353 million
+tonnes of plastic waste in 2019 alone. Almost 50 percent of this waste ended up in landfills, 19
+percent was incinerated, and 22 percent was disposed of in dumpsites, openly burned or leaked into
+the environment. Only 9 percent was recycled.1
+As plastic pollution grows, its harmful effects are felt worldwide, from clogged waterways to
+degraded marine ecosystems, impacting both the environment and human health. But this challenge
+also brings an opportunity to transform how we produce, use, and manage plastics to build a circular
+economy for a sustainable future. Addressing plastic pollution is critical to achieving the Sustainable
+Development Goals (SDGs) of the UN Agenda 2030, and to safeguarding the future of our planet.
+The urgency to tackle plastic pollution has never been clearer. Governments are stepping up by
+advancing negotiations for a historic global instrument to end plastic pollution facilitated by an
+Intergovernmental Negotiating Committee (INC) with support from the UN Environment Programme
+(UNEP). This anticipated global instrument aims to address plastic pollution using a lifecycle approach
+to plastics, covering sustainable production and consumption, product design, reuse, recycling and
+sound management of chemicals and waste. As nations seek solutions addressing the root causes of
+plastic pollution, not just treating its symptoms, sharing hands-on experiences and lessons learned is
+critical to inform the discourse.
+UNDP is assisting countries worldwide in developing targeted solutions to combat plastic pollution.
+Across a portfolio of more than 200 projects and over 1,000 community initiatives related
+to plastics and waste management in 132 countries, UNDP supports governments in crafting
+and enforcing policies and regulation, piloting and scaling up innovative circular solutions and
+environmentally sound alternatives, including reuse, refill and eco-design and improving waste
+management systems, as well as integrating the informal sector and boosting capacities and
+behaviour change. Interventions are financed by more than 50 partners including the Global
+Environment Facility (GEF), bilateral government donors and private-sector entities.
+This document provides a snapshot of UNDP’s portfolio in 12 countries and outlines six overall
+key lessons learned on tackling plastic pollution. The following pages may offer useful insights for
+countries, communities, and stakeholders combatting plastic pollution while advancing the SDGs.
+Combatting plastic pollution for sustainable development 5How plastic pollution
+undermines sustainable
+development
+From jeopardizing human health and degrading vital ecosystems
+to exacerbating social injustices, plastic pollution undermines the
+foundations of a sustainable future. Understanding these impacts
+is essential for developing effective strategies to tackle plastic
+pollution and create a healthier, more equitable world.
+How plastic pollution undermines sustainable development 6
+nesneJ
+tlotreB
+ajaN
+-
+hsalpsnU
+:otohPJEOPARDIZING HUMAN HEALTH
+Plastic pollution poses significant risks to human bisphenols, per- and polyfluoroalkyls and
+health. Plastic is in the water we drink, the food many others. Only a fraction of the chemicals
+we eat, and the air we breathe. The average associated with plastics are regulated by
+person ingests microplastics equivalent to up to existing international multilateral environmental
+50 plastic bags a year.2 As a result, micro- and agreements. Many are considered harmful to
+nano-plastics are commonly found in human human health and are thought to potentially
+bodies. Recent studies have found plastic disrupt hormonal systems, contribute to
+particles in the placentas of pregnant women,3 respiratory issues, and lead to long-term health
+in human breast milk4, and in human blood problems such as cancer and developmental
+samples5, raising concerns about the potential disorders in children. In addition, unsound
+long-term health effects on human well-being. practices such as the open burning of plastics
+contribute to air pollution and release harmful
+Plastics and plastic manufacturing are associated
+chemicals such as dioxins and furans into the
+with more than 13,000 identified chemicals to
+atmosphere.7 Breathing in these toxic chemicals
+lend materials specific properties including
+exacerbates respiratory illnesses among other
+flexibility, colour, or water repellence.6 These
+health impacts.
+include substances such as phthalates,
+How plastic pollution undermines sustainable development 7
+areviR
+semreH
+-
+hsalpsnU
+:otohPDEGRADING VITAL ECOSYSTEMS
+Plastic pollution harms biodiversity by oceans are deeply affected. Plastic pollution
+contaminating natural habitats, posing a variety also has a profound impact on land ecosystems
+of threats to many species. From elephants to with terrestrial microplastic pollution estimated at
+sea turtles, wildlife often ingests plastic debris, four to 23 times higher than marine microplastic
+mistaking it for food, which can lead to internal pollution, depending on the environment.9
+injuries, starvation and even death. Additionally, Research estimates that the annual cost of
+the presence of plastics in ecosystems disrupts reduced marine natural capital due to plastic
+food chains and alters behaviours, impacting pollution ranges from $3,300 to $33,000 per
+species reproduction and survival. tonne of plastic10. While these figures offer some
+insight, they only scratch the surface of the
+Every year, millions of tonnes of plastic leak into
+extensive costs incurred, as they largely overlook
+nature harming wildlife and disrupting critical
+the broader implications of lost biodiversity and
+ecosystem services. With more than
+ecosystem functionality.
+14 million metric tonnes of plastics entering
+aquatic ecosystems annually,8 the world’s
+How plastic pollution undermines sustainable development 8
+esuohdooW
+-
+hsalpsnU
+:otohPFUELLING THE CLIMATE CRISIS
+The relationship between plastic pollution and Plastic pollution not only hampers climate action
+climate change is equally troubling. Almost all but also hinders climate change adaptation as it
+plastics we use today are derived from fossil fuels. damages critical ecosystems such as coral reefs
+In 2019, plastics generated 3.4 percent of global and mangroves that serve as buffers from storm
+greenhouse gas emissions, with 90 percent of surges and rising sea levels. Plastic waste may
+those emissions stemming from plastic production also clog drainage systems and obstruct runoff,
+and the conversion of fossil fuels.11 Projections resulting in increased risk of flooding.13 In addition,
+suggest that by 2040, greenhouse-gas emissions the burning of plastic waste releases toxic gases
+associated with the lifecycle of plastics, including into the atmosphere, driving climate change and
+production, use and disposal, could account for air pollution.
+up to 19 percent of the world’s carbon allowance,
+under the target of restricting global warming to a
+maximum of 1.5°C.12
+How plastic pollution undermines sustainable development 9
+sekipS
+sukraM
+-
+hsalpsnU
+:otohPHARMING LOCAL ECONOMIES
+While plastic-related activities can contribute to $622 million, the fishing industry $364 million
+economic development, the degradation of nature and the transportation/shipping sector $279
+due to plastic pollution can lead to substantial million each year.14 These figures underscore
+revenue losses in key sectors, including tourism, the significant economic consequences tied to
+fishing and transport. In the Asia-Pacific region, the unsightly and harmful presence of plastics in
+marine debris directly costs the tourism industry natural environments.
+approximately
+How plastic pollution undermines sustainable development 10
+remlraP
+naitsirC
+-
+hsalpsnU
+:otohPEXACERBATING SOCIAL
+AND ENVIRONMENTAL INJUSTICE
+Plastic pollution represents not only an heightened exposure and health disparities
+environmental crisis but also a pressing due to their proximity to plastic production and
+social-justice issue. Marginalized communities disposal sites.
+bear the brunt of the burdens linked to plastic
+production, consumption, and disposal.15 Informal Achieving a just transition, where decarbonization,
+waste pickers and local populations are often at recycling and other sustainability measures do not
+the forefront of plastic pollution, enduring long- inadvertently increase a burden on those more
+term health risks without adequate protection. vulnerable, requires providing those groups with
+Wealthier, more industrialized nations frequently the necessary support to navigate the challenges
+export their waste to developing countries, posed by plastic pollution. Without these efforts,
+often compounding the challenges faced by the cycle of injustice will continue, further
+these communities. Women and young people exacerbating global inequalities.
+are disproportionately affected, experiencing
+How plastic pollution undermines sustainable development 11
+siobuD
+eriogerG
+-
+hsalpsnU
+:otohPKey strategies to
+combatting plastic
+pollution
+Key strategies to combatting plastic pollution 12
+dnaliahT
+PDNU
+:otohPSTRENGTHENING
+POLICIES AND
+REGULATIONS
+Effective policies and regulations must address the entire lifecycle
+of plastics and engage all sectors of society to drive systemic
+change across five key areas.
+\ Promote sustainable production and materials that can replace single-use plastics,
+consumption: Policies and regulations especially in sectors such as food service
+focusing on shifting production and and retail; and 3) encouraging innovation in
+consumption patterns toward sustainability local materials to stimulate economic growth
+could: 1) establish extended producer and create alternatives to plastics, such as
+responsibility (EPR) schemes that hold products made from agricultural waste or
+manufacturers accountable for the lifecycle natural fibres.
+of their products, including end-of-life
+\ Restrict harmful chemicals in plastics:
+disposal and recycling; 2) incentivize eco-
+Specific measures include: 1) developing
+friendly product design through tax breaks or
+strict chemical safety standards to ban
+subsidies for businesses or companies that
+or limit the use of hazardous substances
+adopt sustainable materials and packaging,
+in plastic manufacturing; 2) introducing
+or set clear standards that products must
+mandatory labelling requirements so
+meet to qualify as eco-friendly; and
+consumers are informed about the chemical
+3) introduce public awareness campaigns to
+content in plastic products; and 3) promoting
+educate consumers on reducing plastic use
+research into safer alternatives to hazardous
+and opting for sustainable alternatives.
+chemicals used in plastic production,
+\ Eliminate or phase out problematic non- coupled with regulations that incentivize
+essential single-use plastics: Policies industries to shift toward non-toxic materials.
+and regulations could include: 1) adopting
+\ Promote circular solutions through reuse,
+bans, taxes and fees to discourage the use
+refill, and eco-design: Policies can support
+of problematic non-essential single use
+the creation of systems or business models
+plastics; 2) supporting the development
+that extend product life, reduce waste, and
+and adoption of ecological alternatives,
+cut the need for virgin, or first-use, plastic.
+such as biodegradable and compostable
+Key strategies to combatting plastic pollution 13Examples of such policies may include: and, most critically, the financing to
+1) mandating eco-design principles for effectively manage plastic waste. Addressing
+plastic products, ensuring they are durable, this gap is essential. Policies to address
+reusable, and easier to disassemble and this issue include: 1) invest in modern waste
+recycle; 2) supporting the scaling of reuse management infrastructure, including
+and refill infrastructure, such as refill stations collection, sorting, and recycling facilities
+for household and personal care products, that can process complex plastic types;
+and promoting container-return schemes in 2) expand public-private partnerships to
+industries such as beverage packaging; and establish waste management systems,
+3) encouraging businesses to adopt zero- particularly in areas lacking adequate
+waste packaging strategies by providing facilities; and 3) enforce strict regulations on
+financial incentives or regulatory frameworks illegal dumping and open burning of plastics
+that reward circular business models. to prevent environmental contamination,
+while promoting safe and sustainable waste
+\ Improve waste management systems.
+disposal practices.
+Many countries, especially developing ones,
+lack the collection systems, infrastructure,
+ By focusing on these key areas, governments and societies can drive the systemic change
+needed to reduce plastic pollution, promote sustainability, and protect both the environment
+and public health.
+Key strategies to combatting plastic pollution 14
+nadroJ
+PDNU
+:otohPBOOSTING
+INNOVATIVE
+SOLUTIONS
+Innovation plays a crucial role in tackling plastic pollution. It can
+manifest in various ways, such as adopting new design rules,
+business models, materials, and technologies that minimize
+environmental impacts.
+\ Design innovation: Design choices, can greatly decrease plastic pollution. By
+including material composition and product adopting systems for reusable or refillable
+lifespan play a crucial role in determining products, we can eliminate the need for
+a product’s environmental impact and single-use plastic packaging. For example,
+plastic footprint across its entire lifecycle. refill stations for household products such as
+Implementing eco-design practices that detergent eliminate the need for individual
+prioritize simplicity in material composition, product packaging.
+durability, and options for reuse or repair
+\ Material innovation: Rethinking our current
+can significantly reduce waste and, in
+use of plastics and selecting alternative
+some cases, eliminate the need for plastics
+materials with minimal environmental and
+altogether (e.g., toothpaste tablets replace
+health impacts can make a difference.
+non-recyclable tubes with plastic-free
+Emerging material innovations include locally
+alternatives). Where packaging is used,
+sourced, minimally processed plant-based
+designing with end-of-life in mind is essential
+products, such as edible spoons and palm
+to minimizing environmental harm. It is
+leaf packaging, as well as various bio-based,
+equally important to assess the broader
+biodegradable materials. To avoid ineffective
+environmental impact of new innovations, as
+solutions or substitutions that bring their
+certain designs could inadvertently increase
+own problems, it is crucial to conduct
+greenhouse gas emissions.
+comprehensive lifecycle assessments.
+\ Business model innovation: Changing
+how products are delivered or shifting from
+product sales to service-based models
+Key strategies to combatting plastic pollution 15\ Technology innovation: Upgrading recycling which can be expensive to set up. Products
+systems and processes can enhance should be designed with recycling in mind
+material circulation and extend product and avoid complex material compositions to
+lifespans. However, these upgrades require facilitate easier processing at the end of their
+proper sorting and collection infrastructure, life.
+ Regulations are essential for fostering innovation and encouraging more sustainable practices.
+Measures that promote resource efficiency, durability, repairability, and recyclability are vital for
+advancing toward a circular economy.
+Key strategies to combatting plastic pollution 16
+senippilihP
+PDNU
+:otohPDRIVING BEHAVIOUR
+CHANGE
+Behaviour change along the value chain is crucial to addressing
+plastic pollution. Behaviour scientists have long noted that
+awareness of a problem itself does not result in behaviour change.
+A mix of six strategic levers can be tailored to local context to
+successfully shift behaviours over time.
+16
+\ Material incentives: Adjusting the cost, plastic waste and offer practical and clear
+time, and effort associated with a particular tips for reducing plastic use can empower
+action can influence behaviour. For instance, individuals and businesses to act.
+offering discounts for bringing reusable cups
+\ Choice architecture: The way choices are
+to coffee shops encourages customers to
+presented can significantly impact decisions.
+ditch single-use takeaway cups. Conversely,
+For instance, placing water refill stations in
+imposing a fee on plastic bags can
+convenient and visible locations at public
+discourage their use and promote more eco-
+events encourages attendees to choose
+friendly alternatives.
+reusable water bottles over disposable
+\ Rules and regulations: Implementing laws plastic ones. By making the sustainable
+and regulations can guide behaviour toward option more accessible, it becomes the
+desired outcomes. For example, a city may easier choice.
+enact a ban on single-use plastic straws in
+\ Emotional appeals: Messaging that
+restaurants, prompting businesses to switch
+connects with people’s feelings can drive
+to more sustainable alternatives. Similarly,
+action. Campaigns that showcase the
+regulations that require companies to meet
+devastating effects of plastic pollution on
+recycled content quotas can encourage
+marine life can inspire empathy and a sense
+better waste management practices.
+of responsibility. This emotional connection
+\ Information: Providing clear information can motivate individuals to adopt more
+about desired behaviours can motivate sustainable behaviours, such as reducing
+change. For example, public campaigns plastic consumption.
+that explain the environmental impact of
+Key strategies to combatting plastic pollution 17\ Social influence: Mobilizing communities commitment to protecting the environment.
+through awareness campaigns can create a This shared experience not only raises
+shared sense of responsibility. For example, awareness but also encourages participants
+organizing local clean-up events where to adopt more sustainable practices in their
+community members come together to everyday lives.
+pick up plastic waste can foster a collective
+Key strategies to combatting plastic pollution 18
+anihC
+PDNU
+:otohPDIVERSIFYING
+FINANCING
+Financing is a critical component in the battle against plastic
+pollution. Estimates indicate that resolving this crisis could require
+somewhere between hundreds of billions and more than a trillion
+dollars in global investment over the next few decades. These
+17
+funds are essential for developing the necessary infrastructure,
+fostering innovation, implementing effective policies, and providing
+economic incentives to support sustainable practices.
+A comprehensive approach that includes diverse sources of funding is vital, particularly for supporting
+initiatives in developing countries, where resources may be limited. Different types of financing to
+address plastic pollution are listed below.
+\ International public finance: Institutions waste, and explore alternative materials. This
+such as development banks support funding also enables knowledge exchange
+large-scale projects focused on waste and technology transfer, allowing countries
+management infrastructure and recycling to adopt best practices in plastic reduction
+programmes. Multilateral funds such and recycling.
+as the GEF and Green Climate Fund
+\ Domestic public finance: Allocations for
+support projects to address plastic waste
+waste management infrastructure, public
+management in connection with chemicals
+awareness campaigns, and research
+and waste management, international
+into sustainable alternatives come from
+waters, and climate change mitigation and
+government budgets. Imposing taxes on
+adaptation.
+plastic products or producers can help
+\ Bilateral donor funding: Bilateral donors are generate additional tax revenue that can be
+vital for financing plastic pollution initiatives directed towards pollution mitigation efforts.
+in resource-limited countries. They provide Financial support for businesses adopting
+grants, technical assistance, and capacity- environmentally friendly practices, such as
+building support to help countries implement using biodegradable materials or investing in
+sustainable waste systems, reduce plastic recycling technologies, is also crucial.
+Key strategies to combatting plastic pollution 19\ Private capital: Different forms of private \ Hybrid financing solutions: Blended finance
+capital are being directed at supporting mechanisms combining public, philanthropic,
+countries to tackle plastic waste, including and private capital are essential for scaling
+financing for innovative technologies solutions to plastic pollution by de-risking
+and solutions that help stop plastic waste investments. Innovative financing tools, such
+at source as well as to develop new as partial or full guarantees and insurance
+materials to replace plastics, ranging from instruments, attract private capital by
+packaging to clothing. Thanks in part to enhancing credit profiles and mitigating risks
+new regulations, individual companies are (e.g., currency, political). Impact funds apply
+also investing more in their own supply environmental, social and governance (ESG)
+chains, including sustainable packaging, guidelines to support companies with strong
+waste reduction technologies, and circular- sustainability practices, especially those
+economy initiatives. Corporate social reducing plastic waste, while impact bonds
+responsibility (CSR) funds are allocated by offer upfront private funding with repayment
+businesses to support sustainability projects. tied to environmental outcomes. Finally,
+and cooperation between the public and innovative insurance products incentivize
+private sectors is key to creating effective companies to adopt more sustainable
+waste management systems and pollution practices around plastic use, such as
+control measures. eliminating single-use plastics in their
+operations by offering reduce premiums or
+\ Innovative financial instruments: Green
+offering other benefits, such as rebates if
+bonds are issued by governments or
+they meet specific plastic reduction targets.
+municipalities to fund projects with
+positive environmental impacts, including \ Cross-sectoral financing mechanisms and
+waste management and pollution control. policy instruments: Policies such as EPR
+Environmental taxes and levies generate hold producers accountable for the entire
+revenue that is reinvested into pollution lifecycle of their products, encouraging
+reduction initiatives, while sovereign wealth waste reduction and recycling. Tax
+funds allocate capital towards sustainable incentives provide rebates for manufacturers
+projects targeting plastic pollution. using recycled plastic, while research and
+innovation funds from the public and private
+sectors aim to develop new materials and
+technologies for waste management.
+ There is no single solution to financing plastic pollution initiatives; instead, a combination
+of traditional public and private financing schemes, innovative financial mechanisms, and
+policy instruments is essential. These diverse funding sources work together to mobilize the
+necessary capital, de-risk investments, incentivize sustainable practices, and improve waste
+management efforts. By fostering collaboration among various stakeholders and leveraging
+innovative financial strategies, we can effectively address the pressing issue of plastic
+pollution and work towards a more sustainable future.
+Key strategies to combatting plastic pollution 20REALIZING A JUST
+TRANSITION
+About 20 million people work in the informal waste sector
+worldwide, including many women, children, elderly, and people
+with disabilities. In 2016 alone, informal waste workers collected
+27 million tonnes of plastic waste, keeping it out of landfills and
+oceans. This effort makes up about 59 percent of all plastic
+collected for recycling globally. As we seek sustainable solutions
+18
+for plastic pollution, it is essential to ensure that the transition
+benefits affected communities. A just transition considers the needs
+of vulnerable groups, such as waste pickers and local businesses,
+ensuring their voices are included in decision-making processes by
+a variety of measures.
+\ Formalizing the informal waste sector: \ Monitoring progress: establishing clear
+providing waste pickers with better working metrics and indicators to evaluate the
+conditions, fair wages, and social protection. success of initiatives can track progress and
+ensure inclusive participation throughout the
+\ Designing access to finance: developing
+process. Engaging marginalized groups, like
+innovative financing schemes to support
+waste pickers, in planning and implementing
+vulnerable stakeholders in the plastics
+waste management policies can help create
+sector, such as blended finance options with
+a fairer transition for all.
+low or zero interest.
+\ Raising awareness and capacity building:
+involving various stakeholders in decision-
+making and providing the knowledge and
+skills necessary for effective participation.
+Key strategies to combatting plastic pollution 21BUILDING
+MULTI-STAKEHOLDER
+PARTNERSHIPS
+Tackling plastic pollution requires collaboration among
+governments, the private sector, civil society, academia, and
+international organizations. By leveraging the unique strengths
+of each stakeholder, multi-stakeholder partnerships can create
+impactful solutions across the plastic lifecycle.
+\ Governments: National and local Through advocacy and local initiatives such
+authorities set policies and regulations to as innovative local alternatives and clean-
+drive sustainable plastics management up campaigns, these organizations foster
+practices. By implementing policies, behavioural changes and contribute diverse
+investing in infrastructure, aligning standards perspectives.
+and engaging people and businesses,
+\ Academia and research institutions:
+governments play a crucial role in reducing
+Research institutions develop alternative
+plastic pollution.
+materials, conduct lifecycle assessments,
+\ Private sector: Businesses can reduce and advance eco-friendly product designs,
+plastic use through eco-design, reusable providing critical scientific insights that
+packaging, and circular economy practices. support industry and policy innovations.
+As partners in financing waste systems and
+\ International organizations: Institutions
+creating demand for recycled materials,
+such as the UN system and development
+the private sector is essential for driving
+banks provide funding, technical expertise,
+sustainable market shifts.
+and forums for cooperation, helping align
+\ Civil society organizations: Civil society national efforts with global sustainability
+organizations raise awareness, educate, goals.
+and mobilize local people and communities.
+ Building multi-stakeholder partnerships amplifies the effectiveness of plastic pollution
+initiatives, supporting sustainable, scalable solutions with lasting environmental, health, and
+economic benefits. Such collaborations are essential for creating systemic change toward a
+cleaner, sustainable future.
+Key strategies to combatting plastic pollution 22Breaking down barriers:
+six lessons from UNDP’s
+portfolio
+With years of experience supporting countries in fighting plastic
+pollution across diverse regions and contexts, UNDP’s Country
+Offices have gathered valuable insights on how to address these
+key barriers. This chapter distils the gained knowledge into six key
+lessons learned, providing decision-makers with guidance on how
+to address plastic pollution more effectively.
+Breaking down barriers: six lessons from UNDP’s portfolio 23
+rodaucE
+PDNU
+:otohPKey barrier 1:
+Laws without teeth
+Many countries have introduced bold policies the mechanisms for enforcement, monitoring,
+to curb plastic pollution, reduce plastics use, and accountability, such as penalties for non-
+and improve waste management, including EPR compliance. Overlapping responsibilities
+schemes and bans on certain single-use plastics. between agencies further complicate
+However, without effective implementation and enforcement, while administrative bottlenecks
+sufficient resources, these measures are often can cause significant gaps between the approval
+applied inconsistently and fail to deliver real- of laws and their implementation. Inconsistent
+world results. and ambiguous guidelines and standards also
+create challenges for businesses and undermine
+Regulatory bodies and local authorities often lack
+compliance and accountability. As a result, many
+the resources and capacity needed to enforce
+well-intentioned policies fail to achieve their full
+policies effectively. This results in loopholes that
+impact.
+allow restrictions to be bypassed, and weakens
+Lesson 1:  AT A GLANCE:
+Effective policy Even well-crafted policies cannot drive meaningful
+change without proper enforcement. Strengthening
+enforcement is critical
+monitoring systems and dedicating resources to
+ensure that policies are upheld is critical.
+To turn policy into action, strong enforcement
+mechanisms, robust monitoring, and
+IN PRACTICE:
+accountability systems such as penalties for
+In Cambodia, UNDP supported the creation of key
+non-compliance, are crucial. Additionally,
+policies, including the National Circular Economy
+ensuring clear responsibilities, and providing
+Strategy and the draft Sub-Decree on Plastic
+adequate resources and guidance are key
+Management. Although policies are now in place,
+to achieving tangible outcomes and ensure
+enforcement was initially challenging. UNDP helped
+greater compliance. To ensure sustainability
+to address this by providing capacity-building
+after initial implementation, investing in
+programmes that trained local authorities and
+training programmes for local authorities and
+stakeholders, strengthening their ability to monitor
+stakeholders is critical.
+and enforce regulations such as single-use plastic
+bans.
+Breaking down barriers: six lessons from UNDP’s portfolio 24Key barrier 2:
+Data blind spots
+Reliable data is critical to inform policy decisions, patterns, plastic additives, waste collection
+allowing governments to understand the scale and recycling rates, health and environmental
+of the problem, identify high-impact intervention impacts. Without solid baselines, governments
+areas, allocate resources, and track progress. are feeling their way in the dark when designing
+Yet, many countries lack comprehensive data on interventions and are not able to set up effective
+plastics across their lifecycle, including insights tracking mechanisms to monitor the impacts of
+on plastic production, trade and consumption their policies.
+Lesson 2:  AT A GLANCE:
+A data-driven approach Improved data collection and transparency are
+necessary to understand the true scale of plastic
+results in better
+pollution and guide evidence-based policymaking.
+decision-making
+IN PRACTICE:
+Robust data collection and analysis underpin
+successful policy development and In China, UNDP supported a project assessing the
+implementation. Establishing baseline data types and quantities of abandoned fishing gear in
+allows policymakers to tailor interventions to coastal and fishing communities. This data helped
+specific local contexts, track the progress, identify hotspots of abandoned fishing gear and
+plan more realistically and ensure financial provided essential insights for the government
+sustainability. to implement targeted interventions boosting the
+collection and recycling of fishing nets and develop
+policies on marine plastic waste management. The
+robust data collection allowed authorities to better
+understand the scale of the problem and take.
+Breaking down barriers: six lessons from UNDP’s portfolio 25Key barrier 3:
+Poor coordination between stakeholders
+Plastic pollution cuts across multiple sectors, In many cases, local authorities lack the
+e.g., environment, industry, health, or waste autonomy or resources to effectively manage
+management, yet governance structures often do plastic pollution. In addition, the private sector
+not reflect this reality. Without clearly identified and civil society are frequently left out of policy
+responsibilities between national and local discussions leading to duplicated efforts,
+governments, policy implementation can be inefficient use of resources, and limited progress.
+inefficient and uncoordinated.
+Lesson 3:  AT A GLANCE:
+Integrated approaches A whole-of-society approach with clear, coordinated
+governance structures is essential to overcome
+maximize impact
+fragmentation and implement measures for plastic
+pollution reduction across all levels.
+Effectively tackling plastic pollution along the
+plastic lifecycle requires strong collaboration
+among diverse stakeholders. This involves IN PRACTICE:
+cross-sectoral coordination across different
+In the Dominican Republic, the Rescate Ozama
+municipal and national authorities, private-
+initiative (“Rescue the Ozama”) is a powerful
+sector entities along the value chain of plastics,
+example of a coordinated approach to tackling
+civil society, informal sector workers, and local
+plastic pollution. Formed through a partnership
+communities.
+between the Ministry of the Presidency, non-profit
+organization The Ocean Cleanup, the Embassy of
+For example, recognizing and integrating the
+the Netherlands, and UNDP, this initiative helped to
+informal sector as well as local communities
+introduce the Interceptor 004 system to the Ozama
+can boost innovation. Their deep knowledge of
+River,19 which has so far prevented 239 tonnes of
+local conditions and networks makes informal
+plastic waste from entering the Caribbean Sea.
+waste workers invaluable partners in informing
+Additionally, the platform has facilitated research
+policy development and can boost their roles as
+on riverine plastic pollution sources informing
+change- makers for a circular economy. Engaging
+the country’s EPR regulation, reached more
+communities from the start helps to ensure
+than 1 million people with awareness campaigns
+local ownership and long-term success and
+on reducing single-use plastics, held inclusive
+sustainability of initiatives.
+dialogues with local organizations, installed plastic
+Uniting these diverse resources and expertise bottle collection points in seven schools, and
+through formal collaboration mechanisms drives provided sustainability training for 30 businesses.
+innovation, closes knowledge gaps, and helps
+to develop integrated strategies that tackle
+plastic pollution from different entry points while
+avoiding duplication.
+Breaking down barriers: six lessons from UNDP’s portfolio 26Key barrier 4:
+Misaligned financial incentives
+In many countries, the market remains skewed alternatives less competitive. This incentivizes
+in favour of traditional, linear plastic production. behaviours that fuel plastic pollution and
+Subsidies and lower production costs keep virgin discourages businesses from embracing circular-
+plastics prices low and make recycled plastic and economy models and investing in innovation.
+Lesson 4:  AT A GLANCE:
+Financing mechanisms Creating financial incentives for the adoption of
+more sustainable practices is critical, such as
+must be diversified
+tax breaks, grants or subsidies for businesses
+adopting circular-economy principles, or penalties
+In the current system, externalities related to for virgin plastic use through taxes or levies.
+plastic use and disposal are often not factored
+into production costs. As a result, interventions
+tackling plastic pollution often compete for
+IN PRACTICE:
+limited public funding and many areas remain In Thailand, UNDP’s Biodiversity Finance (BIOFIN)
+underfunded. Addressing the plastic pollution initiative and Krungthai Bank worked with
+crisis requires tailored financial solutions across local government to mobilize capital for waste
+the value chain. Blended finance models, management and biodiversity conservation
+combining public and private investment, help through the Cash for Work scheme on the popular
+to de-risk projects and attract more tourist-destination island Koh Tao. Through this
+private-sector engagement. Pilot projects that initiative, small-scale fishers, tourist boat operators,
+introduce alternative materials or systems must and scuba divers received THB 3,000 ($100) per
+be backed by financial incentives and market month for working on waste management and
+development to scale effectively. biodiversity conservation. The programme raised
+close to $100,000to help 200 vulnerable families.
+Breaking down barriers: six lessons from UNDP’s portfolio 27Key barrier 5:
+The awareness-behaviour gap
+Behaviour changes along the plastics value In many societies, a culture of convenience
+chain, from regulators to producers to and throwaway habits has fostered a heavy
+consumers, is key to solving the plastic pollution reliance on plastics. Consumers often view
+crisis. However, in many countries, there is single-use plastics as safer and more convenient
+still a lack of awareness among policymakers, than reusable alternatives, while businesses
+businesses and citizens about the perils of plastic and policymakers may lack understanding of
+pollution and potential ways forward. Even in the benefits of circular economy practices.
+countries where awareness continues to grow, Additionally, affordable eco-friendly options for
+behavioural shifts lag behind. consumers are limited, and businesses face a
+lack of financial incentives and clear guidance to
+shift to more sustainable practices.
+Lesson 5:  AT A GLANCE:
+Behaviour change requires Shifting behaviours along the plastics value chain
+requires both awareness and structural change.
+sustained, targeted interventions
+Awareness campaigns are important and must be
+paired with other measures such as the availability
+While awareness-raising campaigns are still of affordable, sustainable alternatives to encourage
+needed to achieve a wider understanding of the widespread behaviour change.
+plastic pollution crisis, translating awareness into
+lasting behavioural change is challenging.
+IN PRACTICE:
+Human-centred design, behavioural science,
+and ongoing engagement are key to realizing In the Philippines, UNDP has led awareness
+long-term change. Many countries solely focus campaigns for local governments, businesses,
+on public awareness while overlooking other and consumers, emphasizing the health and
+key levers driving behaviour change, such as environmental risks of plastic pollution, and offering
+providing a better choice framework, offering reduction strategies. By framing plastic waste as
+material incentives, implementing rules and an environmental and health crisis and providing
+regulations, and leveraging social influence. capacity-building, these efforts boosted public
+engagement and institutional support, leading to
+Providing viable, affordable alternatives to
+sustainable practices such as green procurement
+plastic is critical to reducing plastic pollution.
+and reduced single-use plastics.
+Interventions that promote reusable materials and
+products, as well as circular-economy innovations
+such as recycling technologies or alternative
+business models (products-as-a-service), have a
+higher chance of sustaining long-term impact.
+Breaking down barriers: six lessons from UNDP’s portfolio 28Key barrier 6: Insufficient waste
+management infrastructure
+A major barrier to reducing plastic leakage to environmental contamination and health risks
+into the environment is the lack of systems, for nearby communities. Without proper systems
+infrastructure and technologies for collecting, for collecting, sorting, recycling, and disposing
+sorting, recycling, and disposing of plastic of plastic waste, even the most well-intentioned
+waste. In many countries collection systems are policies and behavioural change efforts fail
+underdeveloped, especially in rural and remote to achieve their full potential. Many local
+areas, and recycling facilities and sanitary landfills governments, especially in rural or underserved
+can be scarce. Local governments often have urban areas, lack both the technical expertise and
+inadequate budgets for waste management. financial resources to invest in effective waste
+As plastic waste generation increases globally, management systems, leading to leakages and
+many developing countries rely on open burning, harmful environmental impacts, including plastic
+dumping, or poorly managed landfills, which lead pollution in waterways, oceans, and ecosystems.
+Lesson 6:  AT A GLANCE:
+Significant investment Investment in waste management systems and
+infrastructure remains critical to tackle plastic pollution.
+in waste management
+systems is essential
+IN PRACTICE:
+In Viet Nam, UNDP is collaborating with partners to
+Countries need to focus on building and
+strengthen local waste management systems and
+upgrading their waste management systems
+address the root of the plastic pollution problem. With
+including basic infrastructures to combat plastic
+funding from the GEF and the governments of Norway
+pollution effectively. This includes developing
+and the Netherlands, UNDP has established collection
+efficient collection systems, modern recycling
+and recycling facilities, promoted reusable alternatives,
+facilities, and secure landfills. Additionally,
+and provided technical support to local authorities
+investments should prioritize integrating new
+to pilot waste sorting at the source, engaging over
+technologies for waste processing and recycling,
+8,000 households. A material recovery facility (MRF)
+as well as training local governments and
+has been inaugurated with a processing capacity of
+communities to maintain these systems.
+4 tonnes of plastic waste per day, creating green jobs
+for more than 15 workers and supporting an informal
+waste workers’ club consisting of nearly 200 women
+members. UNDP also partnered with the Department
+of Fisheries to implement the initiative titled Fishers
+Bring Back Waste to Shore, which involves more than
+150 fishing boats, encouraging them to return waste to
+shore, preventing it from polluting the ocean.
+Breaking down barriers: six lessons from UNDP’s portfolio 29Portfolio snapshots
+in 12 countries
+Portfolio snapshots in 12 countries 30SNAPSHOT 1:
+CAMBODIA
+OVERVIEW
+Number of plastics projects 3
+Number of people served 500,000
+Financing $6,633,433
+Co-financing $546,000
+Start date of projects 2019
+End date of projects 2024
+Plastic pollution in Cambodia
+In Cambodia, plastic pollution is a growing problem, largely driven by economic growth, urbanization,
+tourism, and changing lifestyles. In 2020, the country generated 4.78 million tonnes of solid waste.20
+Despite regulations aimed at managing waste, enforcement remains weak, with only about 2 million
+tonnes of waste collected in 2020. Uncollected waste often ends up in open dumps or waterways,
+contributing to environmental degradation.
+Plastic waste is a significant portion of Cambodia’s municipal solid waste, making up around 20
+percent in Phnom Penh.21 The widespread use of single-use plastics in the food and beverage sector
+exacerbates the issue. Mismanagement of plastic waste leads to pollution of waterways, with an
+estimated 4.6 million plastic bottles entering Cambodian water bodies annually. This plastic waste
+clogs drainage systems, increases flooding risks, and contributes to environmental and public health
+challenges.
+Portfolio snapshots in 12 countries 31
+aidobmaC
+PDNU
+:otohPKey initiatives addressing plastic pollution in Cambodia
+Collecting and analysing für Internationale Zusammenarbeit, or GIZ), and
+others were facilitated to share global best
+baseline data
+practices in reducing plastic waste.
+Several key assessments have been conducted
+to close Cambodia’s data gaps on plastic
+pollution, including studies on the volume, types, Piloting and scaling up innovative
+and sources of plastic waste, assessments of solutions
+global recycling practices, an overview of major
+plastic producers and importers, and a baseline UNDP launched several innovation challenges,
+assessment of waste management. The findings including the Beat Plastic Innovation Challenge,
+of these studies have informed the development to find the best ways to encourage people to
+of a draft regulation and the design of an EPR pilot reduce, reuse, recycle, and rethink their use of
+in Cambodia. materials, as well as the E-commerce Solution
+to Plastic Pollution to gather ideas for alternative
+products. A competition titled Ending Plastic
+Developing policy and regulation Pollution Innovation Challenge (EPPIC) focuses
+on reducing plastic pollution in coastal areas
+UNDP Cambodia is supporting the government
+of Cambodia and South-East Asia by bringing
+in drafting policies and regulations to encourage
+together citizens, governments, and businesses to
+people to adopt more sustainable practices,
+develop innovative solutions. In addition, a Hotel
+including reducing, reusing, and recycling
+Manual was created to help the hospitality sector
+materials. For example, by aiding the Ministry of
+reduce plastic use and promote the 4Rs: reduce,
+Environment in developing the National Circular
+reuse, recycle, and rethink.
+Economy Strategy and Action Plan (2021-2035),
+which aims to guide Cambodia’s transition to a
+circular economy by 2035 and encourages the Raising awareness and boosting
+private sector to adopt circular-economy practices
+advocacy
+for plastics. UNDP also helped draft rules to
+reduce plastic waste by focusing on single- The success of new regulations relies on
+use plastics, encouraging companies to take increasing awareness among all stakeholders.
+responsibility for their products, and promoting To support this, UNDP organized various
+recycling and alternatives. In addition, a policy awareness-raising efforts about the plastic crisis
+promoting plastic alternatives and supporting and its solutions, including through social-media
+recycling was developed and then approved by platforms and promotional videos, brochures, and
+the Prime Minister in 2022. A study tour to Viet posters. Influencers and celebrities helped share
+Nam was organized for government officials to videos and key messages, reaching more than
+learn about EPR and workshops with the UN 4 million people across Cambodia. Public events
+Environment Programme (UNEP), the German such as clean-ups, workshops, and forums were
+international development agency (Gesellschaft also held to encourage sustainable practices.
+Portfolio snapshots in 12 countries 32RESULTS
+UNDP’s support in Cambodia contributed to both environmental protection and
+socio-economic development. Installing water filtration systems in 97 schools
+provided students with clean water and eliminated the need for 30 tonnes of plastic
+bottles annually. Waste bins and traps collected more than 16.5 tonnes of plastic
+waste each year, while equipment in canals prevented plastic from reaching the
+ocean. Beach clean-ups and campaigns further reduced marine pollution, and cutting
+down plastic burning improved air quality.
+On the socio-economic side, 2,100 households were supported in testing plastic
+waste separation, while women and people with disabilities were trained to produce
+banana-fibre packaging as an alternative to plastic. Youth participated through
+campaigns and innovation challenges, and more than 300 videos on plastic pollution
+awareness reached more than 4 million viewers.
+Portfolio snapshots in 12 countries 33
+aidobmaC
+PDNU
+:otohPSNAPSHOT 2:
+CHINA
+OVERVIEW
+Number of plastics projects 4
+Number of people served N/A
+Financing $5,210,000
+Co-financing $50,148,808
+Start date of projects 2022
+End date of projects 2030
+Plastic pollution in China
+China is the world’s largest manufacturer, producer, and exporter of plastics, as well as a major player
+in the global plastic recycling system. In 2020, China produced 105.42 million tonnes of primary-form
+plastics, primarily used in the packaging, construction, electronics, and automotive sectors.22
+Plastic consumption in China has increased dramatically, with per capita use rising from 5 kg in 2000
+to 20 kg by 2020. In 2022, China generated about 63 million tonnes of plastic waste. Of this, 30
+percent was recycled, 32 percent went to landfills and 31 percent was incinerated.23
+The Chinese government has acknowledged the challenges of plastic pollution and committed to
+various initiatives to address it, including the Plastic Pollution Control Action Plan launched in 2020,
+which aims to significantly reduce the production and use of single-use plastics by 2025.
+Portfolio snapshots in 12 countries 34
+anihC
+PDNU
+:otohPKey initiatives addressing plastic pollution in China
+Collecting and analysing Piloting and scaling up innovative
+baseline data solutions
+A UNDP-supported project in China has produced UNDP promotes innovative solutions to enhance
+detailed reports on plastic production, consumption, waste management and reduce plastic pollution
+and recycling, providing a robust foundation for through projects focused on waste collection,
+informed policymaking and industry transformation. circular-economy practices, and technological
+Additionally, extensive surveys conducted in fishing advancements. A community-based project
+communities assessed the status of abandoned supported by the GEF Small Grants Programme
+fishing gear and public awareness of marine plastic (SGP) introduced a point-based monitoring system
+pollution, providing policy recommendations and in pilot communities to track plastic reduction,
+proposals to address these issues effectively. alongside advocacy campaigns that have boosted
+recycling rates and lowered plastic waste. By
+Developing policy and regulation emphasizing circular-economy principles, UNDP’s
+projects encourage the use of recycled materials
+UNDP has supported the Chinese government and and renewable product designs to improve
+civil society in advancing policies and regulations resource efficiency and cut waste. In the fishing
+to tackle plastic pollution. Key initiatives include the sector, innovations include solar-powered fishing
+development of policy recommendations, endorsed lanterns that remove the need for disposable
+by the Ministry of Ecology and Environment, batteries, and a community-driven model for
+focusing on enhancing separate waste collection, managing marine plastic waste.
+exploring EPR, and improving coordination
+between plastic pollution control and environmental Raising awareness and boosting
+supervision. Additionally, the Investigation Report
+advocacy
+on Abandoned Fishing Gear in Part of Zhoushan
+Fishing Ground, submitted to the National People’s Local publicity campaigns, including door-to-door
+Congress and Ministry of Agriculture and Rural outreach and community activities, have effectively
+Affairs, has influenced national policy on abandoned raised awareness within specific communities.
+fishing gear, prompting the Vice Premier to On a larger scale, the National Campaign on
+request local solutions and demonstration cases Ending Plastic Pollution, involving more than 130
+from Zhoushan. Another report, Investigation and organizations, received extensive media coverage
+Recommendation Report on Flowing Gill Nets in and significantly increased public awareness
+Zhoushan Fishing Ground, was shared with various nationwide. In fishing communities, advocacy
+government bodies, providing a foundation for efforts have boosted participation in marine
+regional policy decisions. plastic waste collection, reaching local fishers and
+community organizations. Media engagement,
+Further support includes the Shifting to Zero
+including the documentary Ghost Fishing Gear and
+Waste Against Pollution Initiative, which aims to
+various reports on marine plastics, has successfully
+enhance solid waste management in Tianjin through
+captured public interest and generated positive
+improved data collection, classification methods,
+support for marine environmental protection.
+and demonstrations of EPR in the vehicle industry.
+UNDP has also promoted green design practices to
+boost resource efficiency and reduce plastic waste
+from the product development stage.
+Portfolio snapshots in 12 countries 35RESULTS
+Overall, the interventions have achieved significant environmental, social, and policy
+impacts. Collectively, they reduced plastic waste by more than 5,000 tonnes between
+2022 and 2023, with a circular food-box model alone preventing approximately 29.6
+tonnes, and clean-up operations removing around 80 tonnes of marine plastic debris.
+UNDP’s initiatives also advanced social inclusion and empowerment by engaging
+more than 73,000 students, training 17 female volunteers in waste management, and
+economically supporting vulnerable households through recycling efforts, providing
+additional income and boosting self-esteem. On the policy front, recommendations
+from these projects influenced national guidelines that promote aquatic resource
+conservation, encourage the recycling of abandoned fishing gear, and support
+sustainable practices.
+Portfolio snapshots in 12 countries 36
+anihC
+PDNU
+:otohPSNAPSHOT 3:
+COSTA RICA
+OVERVIEW
+Number of plastics projects 7
+Number of people served >5 million
+Financing $10,681,650
+Co-financing $51,067,323
+Start date of projects 2018
+End date of projects 2030
+Plastic pollution in Costa Rica
+Plastic pollution is a growing concern in Costa Rica, impacting the environment, public health, and key
+economic sectors such as tourism and agriculture. As the largest importer of plastic resins in Central
+America, the country consumed more than 355,000 tonnes of plastic during 2017-2021, with each
+person using an average of 70 kilogrammes annually. In 2022, Costa Rica generated over 290,000
+tonnes of plastic waste, but only around 11 percent was recycled. Almost 50 percent of the waste
+ended up in landfills, while 37 percent remained unmanaged, polluting the environment. Coastal areas
+are particularly affected, with 80 percent of waste found on beaches being plastic, and microplastics
+found in both sand and marine life.24
+Challenges in tackling the issue stem from gaps in governance, limited recycling infrastructure, and a
+lack of public awareness. Despite laws aimed at reducing plastic use, enforcement and implementation
+is uneven, leaving Costa Rica to contend with the high cost of alternatives and inefficiencies in
+managing plastic waste across municipalities.
+Portfolio snapshots in 12 countries 37
+aciR
+atsoC
+PDNU
+:otohPKey initiatives addressing plastic pollution in Costa Rica
+Collecting and analysing baseline Piloting and scaling up innovative
+data solutions
+UNDP has been supporting the Costa Rican UNDP in Costa Rica is collaborating with other
+government in advancing knowledge on plastics stakeholders to pilot solutions to tackle plastic
+use, waste management, and sustainable pollution along the value chain, focusing on
+alternatives. This includes developing a reducing plastics use, promoting circular-economy
+repository of renewable and compostable practices, and improving waste management.
+substitutes for single-use plastics as well as Initiatives include developing a labelling tool
+supporting an assessment of the regulatory to classify single-use products by material and
+framework, which mapped and analysed existing compostability (renewable, compostable, marine
+regulations to identify barriers and gaps in waste compostable, or “RCM”), implementing pilots to
+management. Additional studies by UNDP have reduce plastic content in widely used products,
+examined the economic impact of a plastic and launching an innovation challenge to
+materials tax, assessed plastic consumption in encourage businesses to adopt circular-economy
+sectors such as agriculture, construction, and practices. Additional efforts aim to improve waste
+automotive manufacturing, and determined the recovery through integrated household and
+externalities of plastic mismanagement. These commercial waste management and to capture
+initiatives collectively aim to inform government plastic pollution in rivers by installing floating
+policy and establish national technical standards barriers.
+for improved recyclability and sustainable
+practices.
+Raising awareness and boosting
+advocacy
+Developing policy and regulation
+Supporting Costa Rica’s efforts to raise awareness
+UNDP is working closely with the Costa Rican and promote behavioural change around plastics
+government to shape policies to combat plastic is a key priority. UNDP has collaborated on a
+pollution. In line with the implementation of Law comprehensive communication and awareness
+9786, which aims to reduce plastic pollution campaign to promote EPR and circular-economy
+by banning certain single-use plastics, UNDP principles among all stakeholders in the plastic
+supported the development of guidelines to lifecycle. National campaigns, such as Yo
+prohibit the purchase of single-use plastics in Me Comprometo (“I commit”) and Zona Libre
+government institutions and educational centres, de Plastico (“Plastic-Free Zone”), have been
+setting a model for sustainable practices in the launched to increase public understanding of
+public sector. Additionally, the Country Office plastic pollution and encourage sustainable
+is helping to develop regulatory standards practices, targeting both the general public and
+that incorporate EPR and define green job organizations. Additionally, a knowledge platform
+profiles within the plastics industry. A political with a particular focus on vulnerable groups
+communication campaign is also under way has been developed to educate the public on
+to engage stakeholders and build support for sustainable practices in tackling plastic pollution.
+proposed regulatory frameworks.
+Portfolio snapshots in 12 countries 38RESULTS
+UNDP supported Costa Rica’s progress in tackling plastic pollution through initiatives
+such as the national strategy to replace single-use plastics, regulations for EPR, and
+public awareness campaigns. Key achievements included enforcing a ban on
+single-use plastics in parks and recovering 2 tonnes of plastic from the Virilla River.
+Programmes such as Paid Beach Cleaning Days and Paid Plastic Transformation
+Days empowered marginalized communities and provided economic opportunities.
+A national standard ensures fair wages for workers, many of whom are single
+mothers. Vulnerable groups, such as trans women and fishers’ associations, are
+now integrated into plastic collection efforts, promoting social equity and improving
+recycling efficiency. These initiatives not only protect the environment and human
+health but also foster economic empowerment and inclusivity.
+Portfolio snapshots in 12 countries 39
+aciR
+atsoC
+PDNU
+:otohPSNAPSHOT 4:
+DOMINICAN REPUBLIC
+OVERVIEW
+Number of plastics projects 10
+Number of people served >2 million
+Financing $5,500,000
+Co-financing $51,522,286
+Start date of projects 2018
+End date of projects 2024
+Plastic pollution in the Dominican Republic
+The Dominican Republic is grappling with a growing plastic pollution crisis. Each year, the country
+generates approximately 300,000 tonnes of plastic waste, but only about 34,000 tonnes are properly
+managed.25 There is a high risk of leakage into the ocean, even if the country generates less municipal
+plastic waste than many of its neighbours.
+Key rivers, particularly the Ozama River, which runs through the capital Santo Domingo, carry more
+than 2,900 tonnes of plastic annually into the sea, primarily soft plastics, foam, and polyethylene
+terephthalate (PET), which threaten marine life and ecosystems.
+Beyond environmental harm, plastic pollution affects human health and the economy. Waste near water
+bodies fosters diseases like malaria and dengue by creating small, stagnant pools that serve as ideal
+breeding sites for mosquitoes, increasing transmission risks. Tourism, a vital sector for the Dominican
+economy, suffers as plastic debris pollutes beaches and coastlines. Microplastics have also begun
+contaminating food, water, and air, posing serious health risks to the local population. Despite a 2020
+law to curb plastic waste, weak infrastructure, limited regulations, and reliance on disposable products
+continue to hinder meaningful change.
+Portfolio snapshots in 12 countries 40
+cilbupeR
+nacinimoD
+PDNU
+:otohPKey initiatives addressing plastic pollution in the
+Dominican Republic
+Collecting and analysing baseline Piloting and scaling up innovative
+data solutions
+Through the Rescate Ozama (“Rescue the UNDP is piloting several innovative projects,
+Ozama”) project, UNDP has collaborated with including repurposing banana bags into
+other stakeholders to conduct extensive research packaging materials, and converting PET bottles
+on plastic pollution in the Ozama River to assess into irrigation hoses. Working with municipalities
+waste types, volumes, and local management and other sectors to promote behavioural
+practices. Insights from this research helped to change in the neighbourhood of Las Lilas,
+inform and develop targeted interventions. in Santo Domingo, was another key focus.
+Measures included the organization of community
+Similarly, a community-led organization, funded
+workshops on pollution and waste management,
+by the Small Grants Programme, analysed plastic
+waste collection route evaluations, and inclusive
+use in banana farming to scale up recycling
+community clean-ups in parks and playgrounds.
+efforts. UNDP also assessed sustainability in
+The municipality, actively involved from the start,
+tourism and small and medium-sized businesses,
+is now considering implementing this project in
+highlighting the need for alternatives to plastics.
+other communities.
+Together with the National Council of Private
+Enterprise, UNDP developed a Catalogue of
+Raising awareness and boosting
+Promising Practices featuring initiatives that reuse
+plastics and produce biodegradable packaging to advocacy
+reduce plastic pollution in the food and beverage
+The Rescate Ozama campaign #voyconlamia (“I’ll
+industry.
+bring mine”) encourages the reduction, reuse,
+and recycling of single-use plastics and has
+Developing policy and regulation
+reached more than 1 million people. Community
+projects funded by the SGP include workshops
+SGP projects collaborate with municipalities to
+and training sessions to improve household
+develop and update waste management plans
+waste management, especially in communities
+and ordinances, creating Action Plans for Plastic
+with limited understanding of plastic pollution.
+Management and Recycling. Rescate Ozama
+Together with the National Council of Private
+and the GEF Plastic Reboot programme are
+Enterprises (CONEP) and in collaboration with
+also supporting the Ministry of Environment in
+The Ministry of Industry, Commerce and MSMEs,
+preparing and implementing EPR policies, which
+UNDP also developed the online platform
+are expected to come into effect in the first
+Empresas Sostenibles (“Sustainable Businesses”),
+quarter of 2025.
+offering training to enhance sustainability in
+In addition, UNDP is contributing to the production for companies and educating industry
+groundwork for sustainability-focused policies on decision-makers, including those in plastic
+plastic production and waste collection services production. National campaigns under the GEF
+by integrating private-sector input throughout Plastic Reboot project will further engage the
+the development of a Roadmap for Sustainable private sector and major plastics producers to
+Consumption and Production. promote EPR and circular-economy practices.
+Portfolio snapshots in 12 countries 41Leveraging financial instruments Building public-private partnerships
+The GEF Plastic Reboot project aims to create Rescate Ozama is a multi-stakeholder platform
+and implement financial instruments that channel uniting government, private sector, non-
+capital into sustainable business models. To governmental organizations (NGOs), and
+support this effort, UNDP helped to develop international organizations to combat plastic
+an investor map for the Dominican Republic, pollution in the Dominican Republic. Partners
+identifying sectors that impact the SDGs and include the Ministry of the Presidency, the
+highlighting key investment opportunities Ministry of Environment, Santo Domingo’s local
+focusing on reducing plastic use, particularly governments, international organizations such as
+within the tourism and food and beverage The Ocean Cleanup and other NGOs, the Dutch
+sectors. Embassy, and private-sector players such as
+the national cross-sector sustainability network
+ECORED.
+RESULTS
+In the Dominican Republic, UNDP has
+helped to prevent 310 tonnes of plastic from
+reaching the ocean, engaged more than 30
+communities, and reached more than 1 million
+people through campaigns encouraging
+plastic use reduction.
+A key focus is empowering communities
+by involving them in the decision-making
+process and encouraging participation in
+the reduction of plastic use as well as plastic
+waste collection and recycling activities. This
+approach has led to active engagement from
+local groups, including women and youth,
+as well as micro-entrepreneurs who are
+expanding the projects to other communities.
+These efforts have created jobs and
+increased incomes for local families.
+The Sustainable Business Platform has
+identified over five new investment
+opportunities, attracting more than $15
+million for plastic reduction efforts. From
+2021 to 2023, UNDP mapped more than
+500 companies and supported more than
+100 small and medium-sized enterprises to
+improve their sustainability practices.
+Portfolio snapshots in 12 countries 42
+cilbupeR
+nacinimoD
+PDNU
+:otohPSNAPSHOT 5:
+ECUADOR
+OVERVIEW
+1
+Number of plastics projects
+129,000
+Number of people served
+$8,490,000
+Financing
+$40,571,428
+Co-financing
+2018
+Start date of projects
+2024
+End date of projects
+Plastic pollution in Ecuador
+Plastic pollution in Ecuador is a mounting crisis. Each year, the country produces around 500 million plastic bags,
+and in 2020, the average person used 253 bags.26 Only 52 percent of plastic waste ends up in landfill sites that
+meet technical and environmental standards, and just under 8 percent is recycled.27 Waste management systems
+are struggling, with many cities relying on open dumps dangerously close to protected areas. Grassroots recyclers,
+who supply most of the materials for recycling, play a crucial role in this system. An estimated 20,000 recyclers – 70
+percent of whom are women – work without formal recognition, social security, or steady incomes, underscoring the
+informality of this critical sector.28
+The effects are deeply felt across Ecuador. A study on the Galapagos Islands, a popular tourist destination known
+for its unique biodiversity, found microplastics in 52 percent of marine invertebrates such as oysters, snails, and
+sea cucumbers.29 On the coast, several beaches show alarmingly high levels of plastic pollution.30 This pollution
+threatens Ecuador’s vital tourism, fishing, and agriculture sectors, while also impacting the health of vulnerable
+communities.
+Ecuador’s response to the crisis faces significant hurdles. Despite a 2020 law to reduce single-use plastics,
+implementation has been slow due to a lack of technical expertise and funding. Public apathy and limited
+government capacity further delay progress, leaving the country in urgent need of more robust solutions to tackle its
+plastic pollution problem.
+Agricultural plastic pollution is another urgent issue. Ministerial Agreement 021, introducing EPR, sets collection
+targets for agricultural plastics, starting at 20 percent and aiming for 100 percent by 2031.31 Despite this, 48 percent
+of empty containers are still openly burned, and less than 20 percent are properly managed. This highlights
+the need to engage farmers through awareness and capacity-building efforts to ensure better management of
+agricultural plastics.
+Portfolio snapshots in 12 countries 43
+rodaucE
+PDNU
+:otohPKey initiatives addressing plastic pollution in Ecuador
+Collecting and analysing baseline container management has been developed to
+provide farmers and agricultural stakeholders with
+data
+best practices for safe handling and disposal.
+To inform policy development, UNDP has
+collaborated with partners to carry out studies Raising awareness and boosting
+to evaluate the impact of plastic waste on the
+advocacy
+beaches and rivers along Ecuador’s coastal
+profile. This assessment aligns with the national The campaign Aliados del Ambiente
+plan for the reduction of plastics, identifying (“Environmental Allies”) was implemented in 2020
+critical areas for intervention and guiding future and 2021 to promote proper management of
+actions. pesticide containers. This campaign aimed to raise
+awareness among farmers and the public about
+the importance of safe pesticide disposal and the
+Developing policy and regulation
+environmental impacts of improper management.
+Ecuador has initiated crucial reforms in policy Through targeted advocacy efforts, the campaign
+and regulations to enhance pesticide container has contributed to greater public understanding
+management and reduce environmental hazards. and action toward sustainable practices in
+A comprehensive guide for proper pesticide pesticide use and waste management.
+Portfolio snapshots in 12 countries 44
+rodaucE
+PDNU
+:otohPResults
+UNDP’s support in Ecuador has contributed to protecting and restoring the
+environment by enhancing waste management practices. The capacity of
+INNOVAGRO, the chamber of industry for agricultural innovation and technology,
+to collect empty pesticide containers has increased from 30 to 90 tonnes per year
+and continues to grow. As a result of the project, 6,700 empty pesticide containers
+have been collected and properly managed in the Galapagos Islands. A total of 239
+tonnes have been effectively managed at national level.
+Over 45,000 individuals have been educated on the proper collection of empty
+pesticide containers, reaching more than 120,000 people nationwide. Guides have
+been developed specifically for the Galapagos region, and a communications
+strategy has engaged children and youth through the “Environmental Allies”
+initiative, promoting environmental awareness and fostering participation among
+younger generations. This outreach empowers local communities while encouraging
+sustainable practices in waste management.
+Portfolio snapshots in 12 countries 45
+rodaucE
+PDNU
+:otohPSNAPSHOT 6:
+INDIA
+OVERVIEW
+Number of plastics projects 9
+Number of people served >11,000
+Financing $24,777,810
+Co-financing $4,874,163
+Start date of projects 2018
+End date of projects 2025
+Plastic pollution in India
+The plastics sector in India is a vital part of the economy, contributing around 2 percent to the country’s
+gross domestic product.32 India is the third-largest producer of plastics globally, following China and
+the United States, with the sector expected to grow around 8-10 percent annually over the next few
+years.33 However, India faces a significant challenge with approximately 9.46 million tonnes of plastic
+waste generated annually, of which about 40 percent is uncollected and mismanaged.34 The plastic
+industry also contributes about 4 percent to India’s greenhouse gas emissions, highlighting the need
+for policy interventions to lower emissions and support the informal waste worker sector, which plays a
+crucial role in managing and recycling plastic waste, thereby helping to reduce emissions.
+India has a fairly robust regulatory framework on plastic waste reduction, recycling and reuse. The
+most recent regulatory move is the launch of the EPR Framework under the Plastic Waste Management
+(Amendment) Rules, 2022. The EPR Framework incentivizes upstream and midstream interventions for
+companies (producers, importers, and brand owners), and promotes ambitious targets for collection,
+recycling, reuse, and use of recycled plastic packaging.
+But despite robust regulations, challenges remain, including limited enforcement of existing policies
+and regulations, lack of incentives for alternative materials, inadequate technology access, subsidies to
+petrochemical industries, lack of public awareness, and insufficient waste management infrastructure.
+Portfolio snapshots in 12 countries 46
+aidnI
+PDNU
+:otohPKey initiatives addressing plastic pollution in India
+Launched in 2018, UNDP’s programme Plastic economic empowerment and improving their
+Waste Recycling Management - A Partnership living and working conditions. To achieve this,
+aims to improve plastic waste management the programme focused on their recognition
+through a socio-technical model aligned with and social inclusion, facilitated access to social
+government guidelines. It focuses on three key protection programmes, and provided protective
+pillars: gear and equipment to reduce the health risks
+associated with handling plastic waste, ensuring
+safer working conditions. It also facilitated fair
+Materials management
+wages, provided access to financial resources,
+Through the establishment of MRFs, the and offered opportunities for skill development,
+programme supported local governments in the thereby enhancing their economic stability and
+adoption of closed loop systems by enhancing overall quality of life.
+the reuse, recovery and recycling of materials
+from municipal solid waste streams. By setting Raising awareness and boosting
+up systems, processes and infrastructure,
+advocacy
+the programme enabled material separation,
+processing, and recycling of plastic waste, The programme focuses on driving behaviour
+built capacities of the local governments and change among different stakeholders by
+practitioners, created green jobs, and supported promoting greater understanding and
+cities in meeting waste diversion targets. engagement among consumers, government
+partners and waste workers and other
+stakeholders, encouraging a shift towards
+Addressing informality
+responsible consumption, and facilitating the
+Informal waste workers, aggregators, and adoption of best practices. Through education,
+recyclers are established actors in the local incentives, policy support, capacity building and
+waste markets, and make recycling happen. The collaboration, the programme creates a more
+programme aims to enable different models for sustainable and efficient approach to managing
+the integration of informal waste workers into plastic waste, benefiting the environment and
+the formal sector, including working on their public health.
+RESULTS
+Through proper collection, recycling, and the establishment of 34 MRFs,
+the programme has processed 125,264 tonnes of plastic waste, effectively
+preventing it from ending up in landfills or leaking into the environment.
+Beyond the environmental impact, the programme has had profound socio-
+economic benefits, particularly in terms of social inclusion, empowerment,
+and economic improvement for marginalized communities. More than 11,000
+waste workers have been integrated into the programme, gaining livelihoods
+and employment opportunities that foster greater economic resilience.
+Portfolio snapshots in 12 countries 47Portfolio snapshots in 12 countries 48
+aidnI
+PDNU
+:otohPSNAPSHOT 7:
+INDONESIA
+OVERVIEW
+Number of plastics projects 6
+Number of people served >1.3 million
+Financing $1,382,927.49
+Co-financing $97,313.20
+Start date of projects 2019
+End date of projects 2024
+Plastic pollution in Indonesia
+Indonesia is the second-largest marine polluter, after China, contributing to 10 percent of the world’s
+marine pollution, with 3.22 million tonnes of its waste ending up in oceans annually.35 Marine plastic
+pollution is one of the major threats to Indonesia. Just over 60 percent of Indonesia’s 275 million
+population live on the coastline. Plastic pollution is threatening Indonesia’s fisheries and tourism
+industries, damaging the nation’s rich marine biodiversity, mangroves, seagrass and coral reef habitats,
+and negatively impacting marine communities.
+Indonesia generated an estimated 53 million tonnes of waste in 2023, approximately 40 percent of
+it plastic. Only 10-15 percent of plastic waste is recycled, 60-70 percent is taken to landfills and 15-30
+percent is leaking into rivers, lakes and the sea. Indonesia has inadequate waste collection systems
+and infrastructure, especially in rural and remote areas, which leads to leakage into rivers, causing
+pollution and health hazards.
+Tackling solid waste management is high on the national agenda. The Government of Indonesia set
+policies and ambitious targets to tackle marine plastic pollution in Presidential Decree No 83/2018 on
+the Plan of Action on Marine Plastics Debris 2018-2025, which aims to reduce marine debris by 70
+percent by 2025.
+Portfolio snapshots in 12 countries 49
+aisenodnI
+PDNU
+:otohPKey initiatives addressing plastic pollution in Indonesia
+Developing policy and regulation Piloting and scaling-up innovative
+solutions
+UNDP has been supporting the Government
+of Indonesia with the Presidential Decree UNDP Indonesia has collaborated with
+No. 83/2018 on Marine Debris Management, other stakeholders in actively promoting
+which set a target to reduce plastic waste and supporting innovative solutions to
+entering Indonesian waters by 2025 by 70 advance waste management practices. A key
+percent. UNDP’s support is as the coordinating initiative was pitching for the 2021 EPPIC,
+entity for stakeholders on behalf of the a competition designed to encourage and
+National Coordination Team for Marine Debris support groundbreaking ideas to tackle marine
+Management Secretariat (Secretariat Tim plastic debris. A standout success story from
+Koordinasi Nasional Penanganan Sampah this competition was the Siklus partnership, an
+Laut). UNDP also supported the Government Indonesian innovator that won the challenge
+of Indonesia in developing the National Action by creating a system for refillable household
+Plan for Circular Economy 2025-2045. The products in East Nusa Tenggara, to reduce
+implementation of circular economy in Indonesia single-use plastic.
+focuses on five priority sectors, namely plastic
+packaging, food, textile, construction, and
+Raising awareness and boosting
+electronics. The Action Plan was launched in
+advocacy
+July 2024 and will be implemented through
+the Medium-Term National Development Plan
+UNDP Indonesia supported comprehensive
+(2025-2029).
+education campaigns on plastic and marine
+pollution with key stakeholders, including Zero
+Collecting and analysing baseline Waste Adventure Camp at Mount Merbabu
+data which provided training to 1,000 selected
+youth participants from university nature clubs
+Since 2018, UNDP has been actively supporting who are expected to become change agents
+the Government of Indonesia in addressing in their respective communities and promote
+marine plastic debris. From 2018 to 2024, litter-free outdoor adventure activities. UNDP
+UNDP supported a baseline study and annual also supported the Interfaith Waste Charity,
+monitoring of marine plastic debris leakage, and Exchange Session which engaged 1.3
+collaborating with experts and researchers million participants and collected 840 tonnes of
+from various universities. This comprehensive waste in 75 cities. Together with the Ministry of
+research provided accurate and insightful Environment and Forestry, UNDP also supported
+data on the flow of plastic waste into marine a nation-wide awareness raising campaign
+ecosystems. UNDP also supported research on on National Waste Awareness Day 2024
+plastic waste reduction scenarios to help the focusing on engaging youth as future leaders of
+government achieve its target of a 70-percent environmental stewardship through cleanups and
+reduction in marine plastic debris by 2025. workshops.
+Portfolio snapshots in 12 countries 50Building multi-stakeholder initiatives engaged the public, particularly youth
+and women’s communities, as well as the private
+partnerships
+sector in actively managing waste and combating
+UNDP supported several programmes focusing marine debris. Danone Aqua allocated funding
+on marine debris management. These have to the GRADASI programme to enhance waste
+included the EPPIC competition, the Youth management and promote sustainability. By
+Forum for Waste Awareness (Forum Pemuda collaborating with the private and public sectors,
+Peduli Sampah - FORMULA), the Ending Plastic UNDP Indonesia has played an essential role
+Pollution Through Comic and Writing Contest in ensuring that development projects are both
+for A Better Indonesia (EUPHORIA), and the innovative and sustainable, benefiting from the
+Indonesia Waste Charity Movement (Gerakan expertise and resources of diverse partners.
+Sedekah Sampah Indonesia, or GRADASI). These
+RESULTS
+Environmental, socio-economic and
+livelihood impacts of these initiatives include
+the following: i) the levels of plastic debris
+reaching the ocean annually reduced
+by 42 percent between 2018 and 2023,
+equivalent to a reduction of 256,614 tonnes;
+ii) the GRADASI has empowered more
+than 450,000 women across Indonesia,
+showing a notable increase in the social
+inclusion of marginalized communities;
+iii) the establishment of standard waste
+management facilities at the provincial and
+regional levels has led to improvements in
+local incomes and employment opportunities
+by supporting micro-enterprises involved in
+waste management; and iv) the GRADASI
+programme has facilitated the integration
+of informal waste workers into the formal
+economy by creating green jobs related
+to waste management, providing stable
+employment and income.
+Portfolio snapshots in 12 countries 51
+aisenodnI
+PDNU
+:otohPSNAPSHOT 8:
+JORDAN
+OVERVIEW
+Number of plastics projects 7
+Number of people served >5 million
+Financing $35,437,061
+Co-financing $112,584,656
+Start date of projects 2015
+End date of projects 2027
+Plastic pollution in Jordan
+As of 2020, the plastics industry in Jordan was estimated to be worth about $1.5 billion, representing
+approximately 5 percent of the country’s total industrial production, and 3.6 percent of exports. The
+sector employs around 13,000 people. Despite the contribution to economic growth, it presents
+waste management challenges to the country. For instance, the total amount of solid waste generated
+annually in Jordan is approximately 2.9 million tonnes, with plastic waste constituting about 17 percent.
+Of this, up to 2,000 tonnes of PET waste per year are collected from industrial sources and exported
+for recycling in Turkey.36
+As a result of limited capacity to manage plastics, a large proportion of the waste ends up in landfills
+and in the environment. In a recent clean-up exercise along the Aqaba Gulf, 2.5 tonnes of plastic
+material were collected per month. While action is being taken by various stakeholders, progress
+has been impeded due to lack of effective regulations, lack of incentives for alternative materials or
+sustainable business models, limited access to technology, subsidies promoting pollutive industry
+activities, limited awareness among citizens and policymakers, and inadequate waste management
+infrastructure, among others.
+Portfolio snapshots in 12 countries 52
+nadroJ
+PDNU
+:otohPKey initiatives addressing plastic pollution in Jordan
+Collaborating with various organizations conditions in landfills in Jordan. This policy was
+including the GEF, the Government of Canada, adopted by the Ministry of Local Administration.
+the Government of Jordan and UNEP, UNDP has In addition to this, UNDP collaborated with the
+supported a wide range of interventions across Ministry of Environment to draft EPR instructions
+various themes including research, analysis and for e-waste (discarded electric and electronic
+baseline assessments, piloting and promoting devices and materials). The instructions for
+innovative solutions, awareness raising, advocacy e-waste management have been issued and
+and campaign, and policy and regulations instructions for medical waste have been
+development. updated.
+Collecting and analysing baseline Piloting and scaling up innovative
+data solutions
+Data is critical to understanding the scale of the A number of solutions aimed at tackling plastic
+plastic pollution crisis, levers of and barriers to pollution have been undertaken. For instance, the
+sustainable plastic management; to informing the project Mitigating Climate Change through Solid
+development and implementation of effective Waste Management in Southern Jordan piloted
+policies and interventions; and to monitoring sorting at source and promoted the processing
+and evaluating progress and impacts of efforts. of waste and recyclables in MRFs managed by
+Working with other stakeholders, UNDP has local communities. Other initiatives with local
+been conducting research and baseline community-based organizations supported the
+assessments. For instance, under the programme establishment of green businesses with the aim
+Enhancing Women’s Participation in the Solid to reduce the use of plastics, for example through
+Waste Management Sector in Jordan, UNDP procuring wool fabrics or hydroponic farming.
+Jordan supported waste composition studies in
+target areas as well as value chain analyses of
+Raising awareness and boosting
+recyclables (including plastics). The project Pilot
+advocacy
+Testing of PET Recycling in Jordan is supporting a
+market analysis of PET and a cost-benefit analysis
+Improved public awareness can drive sustainable
+of PET recycling in Jordan. These projects help
+consumption, reduce plastic waste generation,
+to identify current gaps and opportunities for
+and encourage proper waste management. UNDP
+sustainable plastics management and provide a
+is therefore committed to supporting activities
+basis upon which progress will be measured.
+that improve stakeholders’ awareness of plastic
+pollution and various mitigation measures. For
+Developing policy and regulation instance, through the project Improving Solid
+Waste Management and Income Creation in Host
+Policy and regulation create an enabling Communities, UNDP Jordan collaborated with
+environment to drive sustainable production stakeholders to carry out awareness campaigns
+and consumption behaviour and regulate or in targeted areas, focusing on the importance of
+discourage behaviours that lead to pollution. reducing waste generation and improving waste
+Through the project Improving Solid Waste management. The project also established a
+Management and Income Creation in Host knowledge station for children and rehabilitated
+Communities, UNDP supported the development a children’s park using recycled and upcycled
+of a policy that enhances waste pickers’ working items, mainly plastics and rubber.
+Portfolio snapshots in 12 countries 53RESULTS
+The plastics projects have yielded multiple benefits across environmental and
+socio-economic development variables. Environmental benefits include an
+improvement in plastics and solid waste management. For instance, the provision of
+waste management facilities such as waste sorting stations improved waste collection,
+increased plastic recycling rates and reduced the volume of waste disposed at landfills.
+Two dumpsites were closed because of the construction and operation of transfer
+stations.
+The project Reduction and Elimination of Persistent Organic Pollutants helped to collect
+and recycle around 1,100 tonnes of recyclable materials. In addition to this, 500 tonnes
+were processed for the production of refuse-derived fuel. The establishment of green
+businesses also led to the introduction of sustainable alternatives to traditional plastics.
+For instance, biodegradable plastic bags, fabric bags and other products have been
+introduced to reduce plastic consumption.
+Socio-economic benefits include the creation of green jobs and an improvement in
+household incomes. Green jobs were created in the establishment and operation of a
+MRF and the production of sustainable alternatives to traditional plastics. The project
+Enhancing Women’s Participation in the Solid Waste Management Sector in Jordan
+created job opportunities for 660 rural women, by engaging women in 12 green
+business group projects that are managed by 10 community-based organizations
+and two cooperatives within the target municipalities.
+Portfolio snapshots in 12 countries 54
+nadroJ
+PDNU
+:otohPSNAPSHOT 9:
+PHILIPPINES
+OVERVIEW
+Number of plastics projects 13
+Number of people served No data
+Financing $32,000,000
+Co-financing $42,500,000
+Start date of projects 2018
+End date of projects 2028
+Plastic pollution in the Philippines
+The Philippines is grappling with the challenges from rapid urbanization. In 2015, 58.93 million people,
+or 54 percent of the population were reported to live in urban areas, increasing the demand for goods,
+services, and resources, leading to more waste, particularly plastic. The country generates 2.7 million
+tonnes of plastic waste annually, with 500,000 tonnes of that leaking into the ocean.37 In 2021, the
+Philippines was ranked among the largest contributors of mismanaged plastic waste entering the
+marine environment. Natural disasters and climatic events such as the July 2021 typhoon in Metro
+Manila exacerbate plastic pollution, with large amounts of plastic debris left behind. Plastic pollution
+also threatens human health and food safety, with women and youth particularly vulnerable. Many of
+the informal workers in the waste management sector are women, who are more directly exposed to
+pollution while collecting recyclables from municipal waste, dumpsites, or landfills.
+To address the plastics crisis, the Philippine government enacted laws and developed roadmaps. The
+Ecological Solid Waste Management Act of 2001 promotes a decentralized and community-centred
+approach to waste and resource management. In 2022, the government also enacted the EPR Act to
+mandate large plastic packaging businesses to recover their plastic packaging waste. Despite these
+efforts, significant challenges remain due to unsustainable production and consumption patterns,
+inadequate waste management infrastructure, incomplete legal frameworks, and uneven enforcement.
+Portfolio snapshots in 12 countries 55
+senippilihP
+PDNU
+:otohPKey initiatives addressing plastic pollution
+in the Philippines
+Collaborating with various organizations including Developing policy and regulation
+the GEF, European Commission, European Union,
+UNDP has provided significant support to
+Coca-Coca Foundation, World Economic Forum,
+the Philippine Government in developing the
+Governments of Japan, Germany, and Spain,
+National Plan of Action for Marine Litter, which
+Norwegian Agency for Development Cooperation,
+aims to achieve zero waste in Philippine waters
+China International Development Cooperation
+by 2050. It also assisted in creating the EPR
+Agency, and Korea Environment Corporation,
+Framework and an online EPR registry and portal.
+UNDP has supported a suite of interventions,
+To implement the EPR initiative, UNDP supported
+building on research, innovative solutions,
+the formulation of the Implementing Rules
+enabling policies, and capacity and knowledge
+and Regulations of the EPR Act of 2022 which
+development, to promote circular solutions in
+mandates plastic packaging companies (referred
+tackling plastic pollution in the Philippines. This
+to as Obliged Enterprises) to ensure compliance
+approach offers multiple benefits and is essential
+with EPR regulations. Under the EU-funded
+for achieving sustainable development outcomes.
+Green Economy Programme in the Philippines
+Key thematic areas include the following:
+(EU-GEPP), UNDP will collaborate with 20 local
+Collecting and analysing baseline government units to build their capacity to be
+EPR-ready for effective plastic waste management
+data
+in partnership with local government units, the
+UNDP collaborated with various stakeholders to private sector, and the informal sector.
+conduct a stocktaking of initiatives on plastics and
+the circular economy in the Philippines. Under Piloting and scaling up innovative
+the Japan-funded ACE project (from “Accelerating solutions
+Nationally Determined Contributions through
+UNDP has partnered with other stakeholders
+Circular Economy in Cities”), UNDP developed a
+to pilot innovative solutions to address plastic
+circular-economy data platform and knowledge
+pollution in the Philippines. One example is the
+portal that consolidates information on existing
+project Piloting of the Innovation and Circular
+initiatives on plastics, waste management, and
+Economy (ICE) Hub in Pasig City through the
+circular economy. A study of plastic generation
+ACE Project. It partnered with the Department
+and pollution in the tourism sector is also ongoing
+of Science and Technology which supported
+to identify key actions to tackle plastic pollution
+grassroots-level circular waste management
+generated by the sector. Additionally, UNDP is
+practices by providing access to technologies
+employing remote sensing to monitor and track
+and facilities such as mobile waste facilities and
+plastic waste on Samal Island and in the Manila
+plastic melters. Through the EPPIC competition,
+River systems, estuaries, and esters. This initiative
+UNDP offered seed funding to local solutions,
+is a collaboration between the UNDP Accelerator
+such as Pure Oceans and Trash Cash, supporting
+Lab, the Japan SDG Innovation Challenge, and
+their efforts in addressing plastic pollution. Under
+the Japan Manned Space Systems Corporation.
+Portfolio snapshots in 12 countries 56the EU-GEPP programme, UNDP will further interventions have improved stakeholders’
+support local innovators to test and scale up local understanding and application of concepts and
+solutions for resource challenges including plastic tools on green procurement, and value chain
+pollution. development. Support has also been provided
+to operationalize the EPR Act of 2022 through
+Raising awareness and boosting the LOOPFORWARD Campaign (tagline “Linking
+advocacy Opportunities and Partnerships Towards Circular
+Economy through EPR”). Under the EU-GEPP
+UNDP has undertaken awareness-raising and programme, UNDP will work with universities, the
+capacity development initiatives to ensure private sector, and civil society organizations to
+effective plastic management in the Philippines. support strategic communication and campaigns
+Training on plastics and solid waste management for behaviour change towards circular practices,
+has been provided to healthcare professionals, including efforts to avoid, reduce and recycle
+local government staff, and others involved in plastic products.
+essential services. Additionally, capacity-building
+RESULTS
+Various initiatives in the Philippines
+have yielded both environmental and
+socio-economic benefits. For instance,
+two winners of the EPPIC competition,
+namely Pure Oceans and Trash Cash,
+implemented their solutions for plastic
+pollution, resulting in the diversion of an
+estimated 500 kilogrammes of plastic waste,
+as an important environmental benefit.
+These benefits are expected to be higher
+after its second phase of implementation.
+As for social benefits, these initiatives
+have strengthened inclusion by involving
+persons with disabilities, informal waste
+workers, indigenous peoples, women and
+youth through the joint planning, co-design
+and implementation of various circular-
+economy interventions. Under the EU-GEPP
+programme, UNDP will further measure
+the number of green jobs and quantity
+of income generated for individuals from
+circular-economy interventions.
+Portfolio snapshots in 12 countries 57
+senippilihP
+PDNU
+:otohPSNAPSHOT 10:
+THAILAND
+OVERVIEW
+Number of plastics projects 2
+Number of people served Not Available
+Financing $500,000
+Co-financing $350,000
+Start date of projects 2021
+End date of projects 2030
+Plastic pollution in Thailand
+Thailand imports approximately 2 million tonnes of plastic resins annually and is a significant exporter of
+plastic products to neighbouring ASEAN countries.38 Every year, 25 million tonnes of waste is generated in
+Thailand, of which 2.76 million tonnes (11 percent) plastic. Of this plastic waste, about 550,000 tonnes (20
+percent) is plastic.39 With an estimated 1 million tonnes of its waste ending up in oceans each year, Thailand
+ranks 10th globally among countries leaking plastic waste into the sea. The presence of microplastics in
+seafood and drinking water poses serious health risks to the population. There are also socio-economic
+impacts. For example, plastic pollution negatively affects agriculture by degrading soil quality and reducing
+crop yields, which impacts farmers’ incomes. Revenue from the fishing industry also declines due to
+diminished fish stocks. Plastic pollution damages beaches and tourist sites, which can shatter Thailand’s
+reputation as a pristine tourist destination, thus undermining the long-term tourism prospects and tourism
+revenue. Coastal communities that depend on tourism face increased economic losses. The urban poor,
+living in areas with inadequate waste management, are particularly vulnerable to health hazards, affecting
+their overall quality of life.
+The Government of Thailand has developed an action plan for plastic waste management under the
+Pollution Control Department. Phase 1 of the plan ended in 2022, and implementation continued with
+Phase 2 (2023-2027). Despite the progress made, there are still significant challenges due to: insufficient
+enforcement of policies for plastic management; limited financial incentives for alternative materials; limited
+innovation and inadequate waste management infrastructure; subsidies promoting polluting practices; and
+limited awareness among stakeholders.
+Portfolio snapshots in 12 countries 58
+dnaliahT
+PDNU
+:otohPKey initiatives addressing plastic pollution in Thailand
+Collaborating with organizations including plastic into heavy oil, which has applications as
+Thailand’s Government Savings Bank, UNDP has fuel. UNDP’s community-focused approach and
+supported interventions across multiple themes CIRAC’s technology bring practical solutions to life,
+such as policy and regulations, piloting and helping to advance innovative solutions that could
+promoting innovative solutions and public-private be replicated and/or scaled up to address plastic
+partnerships. pollution at scale.
+Developing policy and regulation Leveraging financial instruments
+UNDP has supported policy development Through the initiative Mobilizing and Realigning
+strategies in Thailand. For instance, through the Resources for Plastic Waste Treatment, UNDP
+project Linking Plastic Waste Treatment with supports innovative financing activities, helping to
+Sustainable Tourism Promotion, UNDP supported align investments with sustainable development
+Phuket province in formulating its post-pandemic activities. For example, UNDP’s Biodiversity
+sustainable transformation vision and strategy. Finance initiative and Krungthai Bank worked
+This strategy prioritizes investment in improving with local government in implementing the Cash
+the province’s waste management system as for Work scheme at Koh Tao Island, Surat Thani
+a basis for transforming its economic growth Province. This initiative helped to provide basic
+model towards higher-productivity tourism. income to small-scale fisherfolk, tourist boat
+UNDP also collaborates with the Secretariat operators, and scuba divers who received $100
+of the House of Representatives on the Green per month for working on waste management and
+Parliament Initiative. A wide range of sustainable biodiversity conservation. The programme raised
+development topics are discussed in this close to $100,000 to help 200 vulnerable families.
+partnership including plastics and solid waste
+management. Building public-private partnerships
+UNDP’s initiative Innovative Solutions for Waste
+Piloting and scaling up innovative
+Bank Development in Surat Thani leveraged
+solutions
+public-private resources to address inefficient
+As part of the EPPIC competition (hosted by waste management at Surat Thani Rajabhat
+UNDP Viet Nam), UNDP collaborates with the University (SRU). The project received financial
+innovative recycling project CIRAC to tackle non- support from Cargill, GSB, and other private-sector
+recyclable plastic waste, especially aluminium- partners to create a replicable waste bank model
+laminated thermoplastics from snack and food and incentivize waste management initiatives. The
+packaging. CIRAC’s innovative reactor design initiative is now being replicated in other areas with
+and optimized pyrolysis conditions help to continued private-sector funding.
+extract aluminium and convert the remaining
+Portfolio snapshots in 12 countries 59RESULTS
+The interventions in Thailand have resulted in both environmental and
+socio-economic benefits. For instance, the pilot projects on plastic and solid waste
+management have contributed to environmental management by minimizing plastic
+waste generation, improving waste management and reducing its leakage into
+marine environments. By implementing sustainable waste management practices, the
+projects have successfully reduced solid waste by 50 tonnes per year, with 13 percent
+constituting plastics and recycled materials. The projects have cut greenhouse gas
+emissions by 33 tonnes CO2 equivalent (CO2e) annually. The demonstration projects
+have led to significant improvements in socio-economic development variables such
+as employment, income generation and cost savings. The establishment of waste
+banks and incentivized recycling programmes created job opportunities in waste
+collection and management for SRU students and staff as well as local communities.
+This initiative generated additional income for the university, initially producing
+$2,000 per year and saving $1,000 in operational costs. The projects also introduced
+technological advancements in waste management practices and promoted the
+participation of marginalized groups in development activities. Women and youth have
+been particularly engaged, with targeted programmes to increase their participation
+and leadership in waste management. Their involvement has provided them with the
+knowledge and skills to manage waste more sustainably, empowering women and
+youth while improving waste management.
+Portfolio snapshots in 12 countries 60
+dnaliahT
+PDNU
+:otohPSNAPSHOT 11:
+TRINIDAD AND TOBAGO
+OVERVIEW
+Number of plastics projects 6
+Number of people served >2,500
+Financing $236,610
+Co-financing $217,238.95
+Start date of projects 2022
+End date of projects 2023
+Plastic pollution in Trinidad and Tobago
+The latest available data shows that a total of 129,669 tonnes of plastic and plastic products was
+imported into Trinidad and Tobago in 2016.40 Measured per capita, the country is the second largest
+per capita producer of mismanaged plastic waste in the world and the third highest per capita of plastic
+waste that ends up in the ocean41. This extensive use and mismanagement of plastics in Trinidad and
+Tobago has several recognized impacts. Firstly, there is the negative impact on the environment.
+Additionally, plastic waste often obstructs drains, resulting in flooding. This can result in loss and
+damage to property, and also harbour vectors of disease, most notably mosquitos.
+The major barriers that have impeded progress include the lack of viable sustainable alternatives to
+single-use plastic, and the absence of legislation or an enabling environment.
+Portfolio snapshots in 12 countries 61
+ogaboT
+dna
+dadinirT
+PDNU
+:otohPKey initiatives addressing plastic pollution
+in Trinidad and Tobago
+In Trinidad and Tobago, UNDP has collaborated solid waste management efforts, the Ministry of
+with various stakeholders to support interventions Public Utilities launched: 1) the National Integrated
+across various themes including research, Solid Waste/Resource Policy 2024; 2) the National
+analysis and baseline assessments, the Recycling Policy 2024; and 3) the Beverage
+development of policies and regulations, piloting Containers Deposit Return Policy 2024.
+and promotion of innovative solutions, and
+awareness raising, advocacy and campaigning.
+Piloting and scaling up innovative
+solutions
+Collecting and analysing baseline
+data UNDP partnered with other stakeholders to
+support the experimentation and promotion
+In 2021, UNDP led a stakeholder consultation
+of sustainable alternatives to traditional
+involving a situational analysis to identify gaps
+plastics. Various biodegradable products were
+and recommendations for context-specific
+manufactured to replace single-use plastics.
+solutions towards strengthening plastics and
+These alternative materials and utensils include
+solid waste management in Trinidad and
+coconut bowls, calabash bowls, bamboo spoons,
+Tobago. The consultative process resulted in the
+bamboo cups, banana wraps, edible chocolate
+publication of a report titled Sustainable Plastic
+spoons and edible savoury spoons.
+Waste Management in Trinidad and Tobago.
+The report outlined existing gaps and provided
+Raising awareness and boosting
+recommendations on how plastics could be better
+managed in the country. This report triggered a advocacy
+number of actions on the part of the government
+UNDP facilitated awareness raising campaigns,
+(see following policy and regulation section).
+in partnership with government, NGOs and the
+private sector, to educate various segments of the
+Developing policy and regulation
+population about plastic pollution and practices
+One of the major actions following the publication that can contribute to reducing the crisis. Social
+of the report Sustainable Plastic Waste media, community workshops and many other
+Management in Trinidad and Tobago was the channels have been used to reach thousands
+launch of three policies addressing plastics and of people within various demographic groups in
+solid waste management. To guide plastics and Trinidad and Tobago.
+Portfolio snapshots in 12 countries 62RESULTS
+UNDP’s plastics and waste management portfolio in Trinidad and Tobago contributes
+to environmental and socio-economic benefits. In terms of environmental benefits, the
+projects helped to create sustainable alternative products to replace plastics and reduce
+the volume of used and mismanaged plastics. The Municipal Management Organizations,
+referred to as the Regional Corporations, have installed more recycling bins to encourage
+waste collection and increase material recovery. They are also working more closely
+with GEF SGP-supported recycling initiatives to divert plastics from landfills and the
+environment. More than 24 tonnes of waste was diverted from landfills in 2023, much
+of which was recycled in usable products. For instance, waste plastic filaments were
+converted into parts for the first locally produced robotics kit for introducing students to
+science, technology, engineering, and mathematics (STEM).
+Regarding socio-economic benefits, the interventions have expanded employment
+opportunities for community members including vulnerable people. For instance, persons
+with disabilities benefitted from increased capacity and improved skills in 3D printing
+through training. Furthermore, they received the equipment to produce their own tools
+and other products, which are now available commercially via their online store. Many
+communities are now able to manufacture sustainable alternatives to plastics and this
+generates income for them. Some of these products include coconut bowls, calabash
+bowls, bamboo spoons, bamboo cups, and banana wraps. The project has also increased
+economic accessibility to STEM subjects. The STEM robotics kit manufactured from the
+UNDP-supported projects cost about half the market price ($60-300), making it more
+affordable and creating greater accessibility opportunities for more students.
+Portfolio snapshots in 12 countries 63
+ogaboT
+dna
+dadinirT
+PDNU
+:otohPSNAPSHOT 12:
+VIET NAM
+OVERVIEW
+Number of plastics projects 9
+Number of people served N/A
+Financing $7,700,000
+Co-financing $13,100,000
+Start date of projects 2019
+End date of projects 2028
+Plastic pollution in Viet Nam
+Viet Nam is one of the largest marine plastic polluters. With more than 100 million residents and a
+3,260-kilometre coastline, Viet Nam faces significant plastic pollution risks with waste leaking from
+land to sea. Rapid economic growth, urbanization, and lifestyle changes have intensified the issue. It is
+estimated that 3.1 million tonnes of plastic waste is generated annually, with 280,000-730,000 tonnes
+leaking into the ocean.42 According to the Viet Nam Pollution Control Department, the amount of waste
+generated is increasing by 10-16 percent every year.
+The plastic industry in Viet Nam has also grown significantly, with about 4,000 enterprises involved in
+producing various plastic products. Coastal provinces are said to contribute more marine plastic waste
+than those inland, negatively impacting tourism and fishing industries, as well as the communities
+dependent on these sectors.
+The existing infrastructure for waste management (collection, segregation and recycling) is often
+inadequate. The informal sector plays an important role, with 10 to 30 percent of the plastic waste
+collected for recycling through this channel. Most informal waste workers are women, yet their role in
+material recovery is often overlooked by local authorities and municipal waste collection services.
+Portfolio snapshots in 12 countries 64
+maN
+teiV
+PDNU
+:otohPKey initiatives addressing plastic pollution in Viet Nam
+Developing policy and regulation chains. UNDP has supported the Ministry of
+Natural Resources and Environment and the
+UNDP Viet Nam facilitated the formulation
+Vietnam Plastic Association in developing a
+of various policies at the national, provincial
+national database on plastic material flow,
+and city levels. This includes supporting the
+plastic scraps, and plastic waste. This database
+formulation of the National Action Plan for
+provides essential information to support a more
+Management of Marine Plastic Litter by 2030
+sustainable development of plastic industry and
+(Decision No. 1746 / QD-TTg), which calls for
+effective plastic waste management.
+a reduction of plastic debris in the sea and
+ocean by 75 percent. The National Action Piloting and scaling-up innovative
+Plan was issued by the Prime Minister in 2019. solutions
+UNDP also worked closely with the Ministry
+of Natural Resources and Environment during With the EPPIC competition implemented
+the formulation of the Law on Environment across six ASEAN countries, UNDP focused
+Protection 2020, which developed key policies on driving change in the way we produce,
+such as EPR, waste sorting at source, and consume and dispose of plastics, and in the
+circular economy. At the local level, UNDP Viet way we source, innovate, incubate, finance
+Nam also supported provinces and cities to and scale up eco-design solutions. The second
+develop provincial regulation on plastic waste phase of EPPIC focused on nurturing a financial
+management and waste sorting plans. impact investment ecosystem in Viet Nam.
+Through a Norway-funded project, UNDP also
+Collection and analysis of baseline established the first MRF in Binh Dinh province
+data to process 4-6 tonnes of plastic waste daily
+and create jobs for more than 200 residents
+UNDP has been exploring new methodologies in waste management, sorting and recycling.
+to inform evidence-based policies. UNDP The project also successfully piloted a scheme
+Viet Nam conducted the first analysis in Viet “fishermen bring back waste to shore”, which
+Nam mapping greenhouse gas emissions and has been endorsed by local authorities and is
+material flows to inform the circular-economy ready to be replicated in other locations. UNDP
+roadmap in Thừa Thiên Huế Province.43 UNDP is also piloting an initiative for a secondary
+Viet Nam also rolled out the establishment of material marketplace, which aims to facilitate
+a Responsible Sourcing Framework for plastic the exchange of waste and recycled resources
+value chains under The Circulate Initiative.44 The in the plastics and textiles sectors, supporting
+purpose of the framework was to bring together sustainable and effective business practices. The
+representatives from government, brands, technology-based marketplace application will
+investors, recyclers, informal waste workers and be piloted to enable online trading, providing a
+civil society organizations to address pressing more accessible and user-friendly marketplace
+labour rights issues in plastic recycling supply for buyers and sellers.
+Portfolio snapshots in 12 countries 65Raising awareness and boosting the success of this project, the Viet Nam Circular
+Economy Hub was established, leading to
+advocacy
+additional funding from the GEF, Government
+UNDP Viet Nam produced the podcast Hậu of the Netherlands, GIZ, the World Economic
+duệ Hai Bà Trưng (“Descendants of Hai Ba Forum, and the International Waster Management
+Trung”), showcasing the journey of local women Institute on Circular Economy. The multi-source
+taking action in the circular economy. For funding allowed for a portfolio of circular
+example, Episode 9 shared stories of women economy solutions to be developed and piloted,
+entrepreneurs, and Episode 3 shared stories of while exploring models for scaling up.
+grassroots innovators proposing new solutions
+Building public-private partnerships
+to address the issue of plastic pollution while
+delivering social impacts. The podcast dives into
+the nexus between climate change and gender In August 2022, UNDP Viet Nam became
+equality telling the stories of these critical actors the secretariat host of the World Economic
+of change. Forum’s National Plastic Action Partnership, a
+nationally led multi-stakeholder platform that
+Leveraging financial instruments
+enables collaboration between government
+and partners to turn plastic waste and pollution
+UNDP successfully scaled up a domestic waste commitments into actions. Through this platform,
+management model by utilizing financing from UNDP nurtured more than 200 partnerships
+the GEF SGP in the UNESCO World Heritage with universities, civil society organizations, and
+site of Hoi An. The project created livelihoods members of the private sector. UNDP also hosts
+for women through the Women’s Union, which of the Viet Nam Circular Economy Hub: a public-
+led to funding from the Government of Norway private partnership to accelerate the transition to
+to develop an integrated green waste and a circular economy in Viet Nam. The platform has
+plastic management model in five cities. With more than 90 members.
+RESULTS
+Through UNDP Viet Nam’s plastic portfolio more than 350 innovative solutions
+were sourced, supported and nurtured; more than 500 tonnes of plastic were
+reduced, recycled or otherwise prevented from entering the environment; and more
+than 10,000 informal waste workers received comprehensive training on waste
+management and circular-economy practices, focusing on women’s participation
+and safety improvements. As a result, local incomes increased between 20 and 80
+percent depending on location. Women informal waste workers were empowered
+and recognized by local authorities through the establishment of an informal waste
+workers club and their integration into cities’ plans on waste sorting at source and
+local waste management programmes. These women also received support to
+apply for zero-interest loans and received protective equipment and training on
+occupational health risks. The first formal MRF was established, marking an important
+milestone to tackle waste management.
+Portfolio snapshots in 12 countries 66Portfolio snapshots in 12 countries 67
+maN
+teiV
+PDNU
+:otohPLOOKING AHEAD
+Plastic has become a fundamental part of our global economy and
+everyday lives, but its growing prevalence brings with it a host of
+challenges that we can no longer ignore.
+Plastic pollution poses an urgent threat to sustainable development, directly jeopardizing the
+achievement of the SDGs. Combatting plastic pollution is a critical priority—not merely as an
+environmental concern, but as a decisive step toward securing equitable and resilient development.
+This portfolio snapshot illustrates that there is no single solution to ending plastic pollution. To
+effectively “close the tap” on plastic pollution and drive long-term, systemic change, countries must
+adopt holistic strategies that integrate policy, collaboration, financing, and innovation. Governments
+and other stakeholders must adopt strategies that promote circular economy and life cycle
+management of products to reduce plastic pollution across the value chain.
+Effective policies must go beyond design to include robust enforcement, clear responsibilities, and
+sufficient resources to ensure their impact. Reliable data is equally essential, serving as a foundation
+for targeted interventions and progress tracking, while collaboration across governments, private
+sectors, and local communities can amplify efforts by pooling expertise and resources. Financing
+remains a critical enabler; blended models and targeted incentives are needed to de-risk investments
+and support the scaling of sustainable solutions. Changing behaviours along the plastics value chain
+requires more than awareness—it demands accessible alternatives, structural shifts, and the power
+of social influence to reshape habits. Underpinning these efforts, investment in waste management
+infrastructure is vital to close the loop on plastic use, ensuring effective collection, recycling, and
+disposal. By weaving these elements together, we can forge a comprehensive and impactful strategy
+to address plastic pollution and foster equitable and sustainable development.
+Addressing this challenge aligns with UNDP’s overarching mission to eradicate poverty, protect the
+planet, and leave no one behind. Looking ahead, UNDP is committed to scaling up best practices to
+support the implementation of a future global instrument to end plastic pollution. UNDP is dedicated
+to working with partners hand in hand to eliminate plastic pollution and secure a sustainable future.
+Combatting plastic pollution for sustainable development 68Endnotes
+1 Organisation for Economic Co-operation and Development (2022). Global Plastics Outlook: Economic Drivers,
+Environmental Impacts and Policy Options, OECD Publishing, Paris, https://doi.org/10.1787/de747aef-en.
+2 Bai, C.L., Liu, L.Y., Hu, Y.B., Zeng, E.Y. and Guo, Y. (2022). Microplastics: A review of analytical methods, occurrence
+and characteristics in food, and potential toxicities to biota. Science of the Total Environment, 806, p.150263.
+3 Ragusa, A., Svelato, A., Santacroce, C., Catalano, P., Notarstefano, V., Carnevali, O., Papa, F., Rongioletti, M. C.
+A., Baiocco, F., Draghi, S., & D’Amore, E. (2021). Plasticenta: First evidence of microplastics in human placenta.
+Environment International, 146, 106274. https://doi.org/10.1016/j.envint.2020.106274
+4 Ragusa, A., Notarstefano, V., Svelato, A., Belloni, A., Gioacchini, G., Blondeel, C., Zucchelli, E., De Luca, C., D’Avino,
+S., Gulotta, A., Carnevali, O., & Giorgini, E. (2022). Raman microspectroscopy detection and characterisation of
+microplastics in human breastmilk. Polymers, 14(13), 2700. https://doi.org/10.3390/polym14132700
+5 Leslie, H.A., Van Velzen, M.J., Brandsma, S.H., Vethaak, A.D., Garcia-Vallejo, J.J. and Lamoree, M.H. (2022). Discovery
+and quantification of plastic particle pollution in human blood. Environment International, 163, p.107199.
+6 United Nations Environment Programme and Secretariat of the Basel, Rotterdam and Stockholm Conventions (2023).
+Chemicals in plastics: a technical report. Geneva: United Nations Environment Programme.
+7 Verma, R., Vinoda, K.S., Papireddy, M. and Gowda, A.N.S. (2016). Toxic pollutants from plastic waste-a review.
+Procedia Environmental Sciences, 35, pp.701-708.
+8 United Nations Environment Programme (2021). From pollution to solution: a global assessment of marine litter and
+plastic pollution. Nairobi: United Nations Environment Programme.
+9 Horton, A. A., Walton, A., Spurgeon, P. J., Lahive, E., & Svendsen, C. (2017). Microplastics in freshwater and terrestrial
+environments: Evaluating the current understanding to identify knowledge gaps and future research priorities.
+Science of the Total Environment.
+10 Beaumont, N.J., Aanesen, M., Austen, M.C., Börger, T., Clark, J.R., Cole, M., Hooper, T., Lindeque, P.K., Pascoe, C. and
+Wyles, K.J. (2019). Global ecological, social and economic impacts of marine plastic. Marine pollution bulletin, 142,
+pp.189-195. https://doi.org/10.1016/j.marpolbul.2019.03.022
+11 Organisation for Economic Co-operation and Development (2022). Global Plastics Outlook: Economic Drivers,
+Environmental Impacts and Policy Options, OECD Publishing, Paris, https://doi.org/10.1787/de747aef-en
+12 United Nations Environment Programme (2021). From pollution to solution: a global assessment of marine litter and
+plastic pollution. Nairobi: United Nations Environment Programme.
+13 Rain, D., Engstrom, R., Ludlow, C. and Antos, S. (2011). Accra Ghana: A city vulnerable to flooding and drought-
+induced migration. Case study prepared for cities and climate Change: Global Report on Human Settlements, 2011,
+pp.1-21.
+14 McIlgorm, A., Campbell, H.F. and Rule, M.J. (2008). Understanding the economic benefits and costs of controlling
+marine debris in the APEC region (MRC 02/2007). Report to the Asia-Pacific Economic Cooperation Marine Resource
+Conservation Working Group by the National Marine Science Centre, University of New England and Southern Cross
+University, Coffs Harbour, NSW, Australia, December.
+Combatting plastic pollution for sustainable development 6915 Karasik, R., Lauer, N.E., Baker, A.E., Lisi, N.E., Somarelli, J.A., Eward, W.C., Fürst, K. and Dunphy-Daly, M.M.
+(2023). Inequitable distribution of plastic benefits and burdens on economies and public health. Frontiers in
+Marine Science, 9, p.1017247.
+16 Rare (n.d.). Levers of Behavior Change. Rare Center for Behavior and the Environment. Available at: https://
+behavior.rare.org/behavioral-science-landing/
+17 UN Environment Programme Finance Initiative (2023). Redirecting Financial Flows to end Plastic Pollution.
+Geneva. https://www.unepfi.org/publications/redirecting-financial-flows-to-end-plastic-pollution/
+18 The Pew Charitable Trusts (2020). Breaking the Plastic Wave: Top Findings for Preventing Plastic Pollution.
+Available at: https://www.pewtrusts.org/en/research-and-analysis/articles/2020/07/23/breaking-the-plastic-
+wave-top-findings (Accessed 5 November 2024). 5 November 2024).
+19 The system includes a floating boom and a conveyor belt that catch and remove plastic and plant debris from
+the water’s surface
+20 Pheakdey, D. V., Quan, N. V., Khanh, T. D., & Xuan, T. D. (2022). Challenges and priorities of municipal solid
+waste management in Cambodia. International Journal of Environmental Research and Public Health, 19(14),
+8458. https://doi.org/10.3390/ijerph19148458
+21 Seng, B., Kaneko, H., Hirayama, K., & Katayama-Hirayama, K. (2018). Municipal solid waste management
+in Phnom Penh, capital city of Cambodia. Waste Management & Research, 36(12), 1123–1131. https://doi.
+org/10.1177/0734242X18772104
+22 China Sustainability Tribune (n.d.). Promoting the Circular Economy of Plastic in China: Achieving the “Double
+Carbon” Goal and the Win-Win Situation for Plastic Pollution Treatment. Available at: http://www.sdg-china.net/
+NewsList/info.aspx?itemid=68108 (Accessed 16 October 2024).
+23 China Plastics Recycling Association (2022). Development Report of China Plastic Recycling Industry 2022.
+Available at: http://www.chinacpra.org.cn/files_list.php?rid=78&cid=3 (Accessed 5 November 2024).
+24 National Plastic Action Partnership (NPAP) Costa Rica (2024). Baseline Analysis on Plastics in Costa Rica.
+Global Plastic Action Partnership, World Economic Forum.
+25 Asociación de Industrias de la República Dominicana (2022). Mapa de Ruta para los Residuos de
+Envases y Embalajes de Plástico en la República Dominicana. Available at: https://aird.org.do/wp-content/
+uploads/2022/04/4-MAPA-DE-RUTA-ECONOMIA-CIRCULAR-SECTOR-PLASTICOS.pdf (Accessed 5 November
+2024).
+26 López-Aguirre, JF, Pomaquero-Yuquilema, JC, & López-Salazar, JL (2020). Analysis of environmental
+contamination by plastics in the city of Riobamba. Knowledge Pole , 5 (12), 725–742.
+27 Ecuador Plataforma Acción Plásticos (2004). Hoja de Ruta de Acción para los Plásticos en Ecuador. Available
+at https://weforum.ent.box.com/s/bm8oha1sdznktq7q1jod17f1av9cyl5g (Accessed 7 November 2024).
+28 Naciones Unidas en Ecuador (2021). Recicladoras de base, mujeres en la primera línea de acción por el clima.
+Available at: https://ecuador.un.org/es/115575-recicladoras-de-base-mujeres-en-la-primera-l%C3%ADnea-de-
+acci%C3%B3n-por-el-clima (Accessed 5 November 2024).
+29 Jones, J. S., Porter, A., Muñoz-Pérez, J. P., Galloway, T. S., Godley, B. J., & Santillo, D. (2021). Plastic
+contamination of a Galapagos Island (Ecuador) and the relative risks to native marine species. Science of the
+Total Environment, 789, 147704. https://doi.org/10.1016/j.scitotenv.2021.147704
+30 Vélez, P., et al. (2023). Microplastics in Ecuador: A review of environmental and health-risk assessment
+challenges. Heliyon, e23232. https://doi.org/10.1016/j.heliyon.2023.e23232
+Combatting plastic pollution for sustainable development 7031 Ministerio del Ambiente del Ecuador (2013). Acuerdo Ministerial No. 021: Instructivo para la Gestión Integral
+de Desechos Plásticos de Uso Agrícola. Available at: https://www.ambiente.gob.ec/wp-content/uploads/
+downloads/2014/05/AM-021-plastico-agricola.pdf (Accessed 5 November 2024).
+32 Federation of Indian Chambers of Commerce & Industry (2020). Manufacturing Survey Q1 (2020-21) & Q2
+(2020-21). Available at: https://ficci.in/public/storage/SEDocument/20550/manufacturing_survey_Q1(2020-
+21)&%20Q2(2020-21).pdf (Accessed 4 November 2024).
+33 PlastIndia Foundation (2021). Available at: https://plastindia.org/ (Accessed 5 November 2024).
+34 Central Pollution Control Board (2020). Annual Report 2020-21 on Plastic Waste Management. Available at:
+https://cpcb.nic.in/uploads/plasticwaste/Annual_Report_2020-21_PWM.pdf (Accessed 5 November 2024).
+35 World Bank Group (2021). Plastic Waste Discharges from Rivers and Coastlines in Indonesia. Marine Plastics
+Series. Washington, D.C.: World Bank Group. Available at: https://documents.worldbank.org/en/publication/
+documents-reports/documentdetail/146261621356766241/plastic-waste-discharges-from-rivers-and-
+coastlines-in-indonesia (Accessed 5 November 2024).
+36 USAID (2021). Recycling in Jordan: Activity Market Systems Analysis (MSA). March 2021. Available at: https://
+jordankmportal.com/resources/recycling-in-jordan-activity-market-systems-analysis-msa (Accessed 5
+November 2024).
+37 Vila, A. 2018. Philippines plastic pollution: why so much waste ends up in oceans. South
+China Morning Post. Available at: https://www.scmp.com/lifestyle/health/article/2168819/
+philippines-plastic-pollution-why-so-much-waste-ends-oceans?module=perpetual_scroll_0&pgtype=article
+38 Rujivanarom, P. (2021). Thailand’s Plastic Waste Conundrum. Heinrich Böll Stiftung. Available at: https://th.boell.
+org/en/2021/10/26/thailands-plastic-waste-conundrum (Accessed 1 October 2024).
+39 Natural Resources and Environmental Policy and Planning (2023). Statistics of Plastic Waste in Thailand
+That Can Be Solved By All Sectors. Thailand.go.th. Available at: https://thailand.go.th/issue-focus-
+detail/001_04_028 (Accessed 1 October 2024).
+40 Millette, S., Williams, E., & Hull, C. E. (2019). Materials flow analysis in support of circular economy
+development: Plastics in Trinidad and Tobago. Resources, Conservation and Recycling, 150, 104436.
+41 Meijer, L. J., Van Emmerik, T., Van Der Ent, R., Schmidt, C., & Lebreton, L. (2021). More than 1000 rivers account
+for 80% of global riverine plastic emissions into the ocean. Science Advances, 7(18), eaaz5803.
+42 World Bank (2022). A Roadmap to Stop Single-Use Plastic Pollution in Vietnam. World Bank Press Release.
+Available at: https://www.worldbank.org/en/news/press-release/2022/07/25/a-roadmap-to-stop-single-use-
+plastic-pollution-in-vietnam (Accessed 1 October 2024).
+43 United Nations Development Programme. (n.d.). A metabolic analysis to assess the socio-economic and
+environmental impacts in Thua Thien-Hue province. Available at: https://www.undp.org/vietnam/publications/
+metabolic-analysis-assess-socio-economic-and-environmental-impacts-thua-thien-hue-province (Accessed: 10
+November 2024).
+44 The Circulate Initiative. (2024). Responsible Sourcing Initiative reaches first milestone in Viet Nam to
+understand key challenges and solutions to support informal waste workers. Available at: https://www.
+thecirculateinitiative.org/press-release/responsible-sourcing-initiative-reaches-first-milestone-in-viet-nam-to-
+understand-key-challenges-and-solutions-to-support-informal-waste-workers/ (Accessed: 11 November 2024).
+Combatting plastic pollution for sustainable development 71List of Donors
+We would like to extend our gratitude to the donors and partners whose generous support is making
+our work possible. Their commitment and contributions have been invaluable in driving progress and
+impact. While we recognize those listed below, we also wish to acknowledge any additional partners
+who may not appear here but have equally contributed to advancing our shared mission.
+1. Multi-lateral Funds and Federal Ministry for Economic Department of State, Office to Monitor
+Organizations Cooperation and Development (BMZ) & Combat Tracking in Persons
+European Commission Government of Italy Bureau of Population and Refugee
+European Economic Community (EEC) Government of Japan Management (USBPRM)
+European Union Government of Jordan
+3. Private Companies, Foundations,
+Global Environment Facility Government of Korea, including and Non-Profit Organizations
+United Nations Children’s Fund Ministry of Foreign Affairs and Trade Coca-Cola Company
+United Nations Fund for International Korea International Cooperation Crusa Foundation
+Partnerships (UNFIP) Agency (KOICA)
+Doğa Koruma Merkezi (The Nature
+United Nations Office for the Korea Environment Corporation (KECO) Conservation Centre)
+Coordination of Humanitarian Affairs Government of Mauritania Estée Lauder Companies
+(UNOCHA)
+Government of Netherlands Global Water Challenge
+United Nations Office for Project
+Government of Norway, including Mainichi Newspaper Social Welfare
+Services (UNOPS)
+Norwegian Agency for Development Foundation Osaka
+2. Governments Cooperation (NORAD) National Geographic Society
+Government of Botswana Government of Qatar Pol-Unaids
+Government of Canada, including Government of Rwanda Rockefeller Philanthropy Advisors (Rpa)
+Department of Foreign Affairs, Trade Government of Sweden, including Sawiris Foundation
+and Development (DFATD) Swedish International Development Social and Legal Empowerment of
+Government of Cape Verde Cooperation Agency (Sida) Egyptian Women
+Government of China Government of Switzerland, including The Big Heart Foundation
+Government of Denmark Swiss Agency for Development and The Ocean Cleanup
+Government of Egypt, including Cooperation Turner Foundation
+Ministry of State for Environmental Government of the United Kingdom,
+Unilever
+Affairs including
+Government of France, including Department For International
+French Facility for Global Environment Development (Dfid)
+(FFEM) Government of the United States of
+Government of Germany, including America, including
+Federal Ministry for The Environment, United States Agency for International
+Nature Conservation and Nuclear Development (USAID)
+Safety (BMUV) Department of Commerce
+Combatting plastic pollution for sustainable development 72UNDP is the leading United Nations organization
+fighting to end the injustice of poverty, inequality,
+and climate change. Working with our broad
+network of experts and partners in 170 countries,
+we help nations to build integrated, lasting
+solutions for people and planet. Learn more at
+undp.org or follow @UNDP.
+Combatting plastic pollution for sustainable development 734

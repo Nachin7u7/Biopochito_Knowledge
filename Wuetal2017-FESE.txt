@@ -1,0 +1,170 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/311978071
+Microplastics pollution and reduction strategies
+Article in Frontiers of Environmental Science & Engineering · February 2017
+DOI: 10.1007/s11783-017-0897-7
+CITATIONS READS
+324 28,098
+3 authors, including:
+Weimin Wu Craig S Criddle
+Stanford University Stanford University
+235 PUBLICATIONS 18,753 CITATIONS 381 PUBLICATIONS 22,470 CITATIONS
+SEE PROFILE SEE PROFILE
+All content following this page was uploaded by Weimin Wu on 07 October 2017.
+The user has requested enhancement of the downloaded file.Front.Environ.Sci.Eng.2017,11(1):6
+DOI10.1007/s11783-017-0897-7
+VIEWS & COMMENTS
+Microplastics pollution and reduction strategies
+Wei-Min Wu( ✉ )1, Jun Yang2, Craig S. Criddle1
+1DepartmentofCivilandEnvironmentalEngineering,William&CloyCodigaResourceRecoveryCenter,CenterforSustainableDevelopment&
+GlobalCompetitiveness,StanfordUniversity,Stanford,CA94305-4020,USA
+2SchoolofChemistryandEnvironment,BeihangUniversity,Beijing100191,China
+©HigherEducationPressandSpringer-VerlagBerlinHeidelberg2017
+Abstract Microplastic particles smaller than 5 mm in river, lake and the ocean. A recent report in Science
+size are of increasing concern, especially in aquatic indicates that approximately 0.48–1.27 million tons of
+environments, such as the ocean. Primary source is plasticwasteentersoceanannuallyandtheintroductionof
+microbeads (<1 mm) used in cosmetics and cleaning plastic into the ocean is increasing at an astonishing rate,
+agents and fiber fragments from washing of clothes, and withanestimateddoublingtimeof10years[1].Theplastic
+secondary source such as broken down plastic litter and debrisintheopenoceanwasestimatedupto3070sitesand
+debris.Theseparticlesaremostlymadefrompolyethylene widespread to tens of kilometers [2].
+(PE), polypropylene (PP), polystyrene (PS), polyethylene Especially notable is microplastic pollution- plastic
+terephthalate (PET) and polyesters. They are ingested by particles less than 5 mm in size. The primary source of
+diverse marine fauna, including zooplanktons, mussel, these particles is direct input of micrometer sized plastic
+oyster, shrimp, fish etc. and can enter human food chains particles, such as microbeads, and release of plastic fiber
+viaseveralpathways.Strategyforcontrolofmicroplastics fragmentsduetoin-usewear[3].Thesecondarysourceis
+pollution should primarily focus on source reduction and plastic debris that eventually breaks down at sea and on
+subsequentlyonthedevelopmentofcost-effectivecleanup land due to a range of physical, biological, and chemical
+and remediation technologies. Recent research results on processes.TheresultingmicroplasticsofPE,PP,PS,PVC,
+biodegradation of plastics have revealed a potential for PETandvariouspolyesters(Table1)canbetransportedas
+microbial biodegradation and bioremediation of plastic particlesintotheocean(Fig.1).Microplasticshasheavily
+pollutants, such as PE, PS and PET under appropriate polluted coastal in China. For example, Yangtze River
+conditions. estuary and coastal waters contained 4137 vs. 0.167
+number$m-3, mainly in the form of fibers (79 vs. 83%),
+Keywords microplastics, plastic microbeads, environ- respectively [4]. The beach sand of the Bohai Sea had
+mental pollution,biodegradation LDPE, PEVA (polyethylene vinyl acetate) and PS in
+abundance. The Pearl River estuary on the west of Hong
+Kong plays a predominant role in the abundance and
+Petroleum-based plastics are widely used throughout the
+distribution of plastic debris.
+worldwith2015globalproductionexceeding300million
+Microbeads are manufactured microplastics, typically
+tons. The bulk of this production can be attributed to six
+between10and500µminsize,andcommonlymadefrom
+plastics: polyethylene (PE) 29.6%, polypropylene (PP)
+PE, PP and PS. In the 1970s, they were patented as
+18.9%, polyvinyl chloride (PVC) 10.4%, polyurethane
+ingredientsforpersonalcareproductsforuseinexfoliating
+(PUR) 7.4%, polystyrene (PS) 7.1%, and polyethylene
+handcleansers,facialscrubsandtoothpaste(Fig.1).Inthe
+terephthalate (PET) 6.9% (https://issuu.com/plasticseuro-
+1990s, microbeads were minor contributors of plastic
+peebook/docs/plastics_the_facts_2016_final_versi). These
+pollution, but they have now become a major source of
+plastics have stable carbon-hydrogen bonds that are
+plastic pollution [5]. Release of microplastic fibers as a
+commercially desirable for many applications and resist
+result of washing of textiles is another source of
+breakdown in the environment. Because of their persis-
+microplastics containing polyesters (PET, nylon, acrylic
+tence, however, plastic litter accumulates in soil, land,
+etc.)andtheblendsofnaturalandsyntheticfibers.Primary
+microplastics have also been produced for use in air-
+ReceivedNovember26,2016 blasting technology with acrylic, melamine or polyester
+E-mail:wei-min.wu@stanford.edu scrubbers. Secondary microplastics originate from2 Front.Environ.Sci.Eng.,2017,11(1):6
+Fig.1 (Left)Microplasticpollutioninaquaticenvironmentsandimpactsonfoodchains.(Right)PEmicrobeadsinpersonalcareproducts
+breakdown of larger plastic litter and debris in rivers and 1) Removing plastic microbeads from personal care
+the ocean as results of exposure to UV radiation and products. In 2015, the US government introduced the
+abrasive wave action, and from plastic dusts generated by Microbead Free Waters Act (2015) banning the sale of
+vehicle traffic on roads [6]. personal care products containing plastic microbeads,
+In recent years, researchers have investigated the effective on 2017. Other regions including Canada,
+ecological impacts of microplastics. Because microbeads Australia,andseveralEuropeancountriesareencouraging
+can absorb and concentrate toxic hydrophobic substances phase outs or bans of plastic microbeads. More countries
+inlocalwaterandwastewaterandtheyaresubjecttolong- arelikelytoadoptsimilarbanstherebyeliminatingamajor
+range transport, they can serve as efficient pollutant source of microplastics.
+delivery systems. Recent studies in the US show that 2) Use of biodegradable materials. Biodegradable/
+microbeads are not fully removed from the water phase biocompatible plastics such as polylactatide (PLA),
+during wastewater treatment and are therefore present in polyhydroxyalkanoates (PHA) and others are commer-
+treated effluent and in rivers located downstream from cially available and can replace traditional plastics for
+wastewatereffluentoutfalls.Incompleteremovalhasledto many applications. An example would be manufacture of
+thereleaseoflargenumbersofmicrobeadsaswellasother microbeads made from PHA and PLA.
+microplastics. 3) Improved reuse, recycle and recovery of plastics.
+After their release into the marine environment, Improved solid waste infrastructure and management will
+microplastics accumulate a diverse range of toxic and decrease plastic debris entering rivers and the ocean and
+persistent organic contaminants, including pesticides, thereby decrease the rate of microplastics accumulation.
+flame retardants, and even PCBs. The top 1 mm of the Multiple uses of plastic products can also significantly
+sea surface microlayer (SML) accumulated more light reduce plastic wastes and decrease formation of micro-
+microplastics (<330 µm) including alkyd, poly(acrylate/ plastics.Recyclingofusedplasticsisaneffectiveapproach
+styrene),PS,PE,polyesteretc.thanbulkwater,according (Table 1), but recycling of used Styrofoam remains
+investigationatthesoutherncoastofKorea.Phytoplankton problematic, mainly due to costs. The use waste plastic
+and zooplankton at the base of the food chain can then as energy source and recovery of waste plastics as
+ingest these microplastics, and they in turn become food synthetic crude and valuable products will also reduce
+forotherorganisms.InChina,microplasticswerefoundin sources of microplastics.
+mussels (Mytilus edulis) from 22 sites along 12400 mile 4)ImprovedseparationefficiencyatWWTP.Existing
+coastlineswiththesize<250mm,identifiedtobePETand wastewater treatment facility should be upgraded to
+polyester. Recent laboratory test in US suggested oyster remove microplastics efficiently and to prevent micro-
+reproductionwasaffectedbyexposuretoPSmicroplastics plasticsfromenteringsurfacewaters,suchasriversandthe
+(2 and 6 µm in diameter at 0.023 mg$L–1). ocean. Modification of filters within washing machines
+Strategies to solve the problem of microplastics would be one simple and effective way of preventing
+pollution should focus on source control and remediation microplastics fibers from entering sewer.
+and clean up. Specific issues of concern are addressed 5) Development of clean-up and bioremediation
+below. technologies. The microbial biodegradation of petro-Wei-MinWuetal. Microplasticspollutionandreductionstrategies 3
+Table1 Majormicroplasticsfoundmarineenvironmentinliteratures
+Polymertype Short Chemicalformula Density(g$cm–3) Biodegradation Molecularstructure RecycleIDcode
+Highdensitypolyethylene HDPE (CH) 0.917–0.965 Notreported
+2 4n
+Lowdensitypolyethylene LDPE Bacteria,fungi,
+waxworms,mealworms
+Linearlowdensity LLDPE
+Polyethylene
+Polypropylene PP (CH) 0.90–0.91 Notreported
+3 6n
+Polystyrene PS (CH) 1.04–1.1 Bacteria,mealworms
+8 8n
+Polyvinylchloride PVC (CH Cl) 1.16–1.58 Fungi
+2 3 n
+Polymethylacrylate PMA (CH O) 1.17–1.2 Cyanobacteria
+4 6 2n
+Polyethylene PET (C H O) 1.37–1.45 Bacteria
+10 8 4n
+terephthalate
+Polyurethane PUR (R-(N=C=O) 1.20 Fungi
+n
+Polyester PET, PETorvarious 1.24–2.3 Bacteria SimilartoPETorvarious
+Nylon,
+Acrylic
+leum-based plastics, especially PE, PP and PS, has been ocean microplastics. Recent research offers reason for
+evaluatedsincethe1970s.SeveralfungibiodegradePUR. hope. Future research should assess whether microbial
+PE,PPandPSaregenerallyconsiderednon-biodegradable genes involved in plastics degradation have begun to
+without heat or UV pretreatment and can thus persist in spread in the environment. Research is also needed to
+natural environments for hundreds of years [7]. However, develop strategies for in situ biodegradation of micro-
+recent research indicates a potential for biodegradation of plastics by addition of microorganisms or by enhanced
+PE, PS and PET. Bacterial strains of Bacillus and natural attenuation using native microflora.
+EnterobacterasburiaedegradingPEandExiguobacterium
+degrading PS were isolated from the guts of pest insect Acknowledgements The authors thank Ms. Andria T. Wu, DePaul
+larvae of Plodia interpunctella (waxworms or Indian UniversityforfigurepreparationandMs.AnjaMalawiBrandon,Stanford
+moth) and Tenebrio molitor (mealworms) respectively University,forphotograph.ThisworkwassupportedbytheStanfordWoods
+InstituteforEnvironment(1197667-10-WTAZB).
+[8,9]. PS foam is completely mineralized in mealworms’
+gut within 12–24 h [9]. PET degraders found in PET
+contaminated soils include strains of Ideonella sakaiensis
+References
+[10].
+International collaboration is needed to clean up plastic
+debris on the ocean and to reduce the major source of 1. Jambeck J R, Geyer R, Wilcox C, Siegler T R, Perryman M,4 Front.Environ.Sci.Eng.,2017,11(1):6
+AndradyA, NarayanR, Law KL.Plastic waste inputs from land 6. Andrady A L. Microplastics in the marine environment. Marine
+intotheocean.Science,2015,347(6223):768–771 PollutionBulletin,2011,62(8):1596–1605
+2. CµzarA,EchevarríaF,González-GordilloJI,IrigoienX,ÚbedaB, 7. Tokiwa Y, Calabia B P, Ugwu C U, Aiba S. Biodegradability of
+Hernández-LeónS,PalmaÁT,NavarroS,García-de-LomasJ,Ruiz plastics. International JournalofMolecularSciences,2009,10(9):
+A, Fernández-de-Puelles M L, Duarte C M. Plastic debris in the 3722–3742
+open ocean.Proceedings ofthe NationalAcademy of Sciences of 8. Yang J, Yang Y, Wu W M, Zhao J, Jiang L. Evidence of
+theUnitedStatesofAmerica,2014,111(28):10239–10244 polyethylene biodegradation by bacterial strains from the guts of
+3. ColeM,LindequeP,HalsbandC,GallowayTS.Microplasticsas plastic-eating waxworms. Environmental Science & Technology,
+contaminantsinthemarineenvironment:areview.MarinePollution 2014,48(23):13776–13784
+Bulletin,2011,62(12):2588–2597 9. YangY,YangJ,WuWM,ZhaoJ,SongY,GaoL,YangR,JiangL.
+4. Zhao S, Zhu L, Wang T, Li D. Suspended microplastics in the Biodegradationandmineralizationofpolystyrenebyplastic-eating
+surface water of the Yangtze Estuary System, China: first mealworms: Part 2. Role of gut Microorganisms. Environmental
+observationsonoccurrence,distribution.MarinePollutionBulletin, Science&Technology,2015,49(20):12087–12093
+2014,86(1-2):562–568 10. YoshidaS,HiragaK,TakehanaT,TaniguchiI,YamajiH,MaedaY,
+5. Fendall L S, Sewell M A. Contributing to marine pollution by Toyohara K, Miyamoto K, Kimura Y, Oda K. A bacterium that
+washing your face: microplastics in facial cleansers. Marine degrades and assimilates poly(ethylene terephthalate). Science,
+PollutionBulletin,2009,58(8):1225–1228 2016,351(6278):1196–1199
+View publication stats

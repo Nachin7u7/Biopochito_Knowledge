@@ -1,0 +1,1688 @@
+WHO PAYS FOR
+PLASTIC POLLUTION?
+ENABLING GLOBAL EQUITY IN THE PLASTIC VALUE CHAIN
+TOWARDS A TREATY TO END PLASTIC POLLUTIONWorld Wide Fund for Nature (WWF)
+One of the world’s largest and most experienced
+independent conservation organizations, with over
+5 million supporters and a global network active in
+more than 100 countries. WWF’s mission is to stop the
+degradation of the planet’s natural environment and to
+build a future in which humans live in harmony with
+nature by conserving the world’s biological diversity,
+ensuring the sustainable use of renewable natural
+resources, and promoting the reduction of pollution and
+wasteful consumption.
+Dalberg Advisors
+Dalberg Advisors is a strategy consulting firm that works
+to build a more inclusive and sustainable world where
+all people, everywhere, can reach their fullest potential.
+We partner with and serve communities, governments,
+and companies providing an innovative mix of services –
+advisory, investment, research, analytics, and design – to
+create impact at scale.
+Acknowledgements
+WWF: Huy Ho Huu, Eirik S. Lindebjerg, John Duncan,
+Elena Khishchenko, Marilyn Mercado, Samuel Davies,
+Zaynab Sadan, Maria Alejandra Gonzalez, Florian Titze,
+Alix Grabowski, Cam Pascaul.
+Design by Ender Ergün & Hakan Lokanoğlu
+Disclaimer
+This report has been commissioned by WWF and produced
+by Dalberg Research & Consulting, with additional insight
+from WWF’s plastics team.
+To quote this report, please use the following reference:
+WWF (2023), Who Pays For Plastic Pollution?.
+CONTENTS
+Published in November 2023 by WWF.
+Any reproduction in full or in part must mention the title of
+the report and credit the above-mentioned publisher as the
+copyright owner.
+© 2023 by WWF; All rights reserved
+WWF International CALL TO ACTION ...................................................4
+Rue Mauverney 28, 1196 Gland, Switzerland
+www.wwf.panda.org
+EXECUTIVE SUMMARY ...........................................6
+A REPORT FOR WWF BY
+CHAPTER 1: STRUCTURAL INEQUITIES IN THE
+GLOBAL PLASTIC VALUE CHAIN ..................11
+Rue de Chantepoulet 7, 1201 Geneva, Switzerland CHAPTER 2: THE TRUE COST OF PLASTIC .....................17
+www.Dalberg.com
+CHAPTER 3: EQUITABLE SOLUTIONS
+TO THE PLASTIC CRISIS ...........................29
+ANNEX: METHODOLOGY .........................................40
+REFERENCES ......................................................43
+ENDNOTES: ADDITIONAL NOTES ................................47
+© Patrick Bentley / WWF-US
+Cover photo: © Riccardo Mayer/Shutterstock
+WHO PAYS FOR PLASTIC POLLUTION? 3CALL TO ACTION
+These exposures and risks at a local and global level reflect important structural
+inequities across the entire plastic value chain. Despite national and voluntary
+efforts, plastic pollution has only got worse and it’s set to triple by 2040 unless
+urgent action is taken. A comprehensive approach featuring jointly developed
+global rules, accompanied by effective means of implementation, would empower
+low- and middle-income countries with more control over the plastics in their
+markets, increase the value of end-of-use plastics and remove the most harmful
+DESPITE WHAT WE’VE BEEN
+and problematic plastics that are most costly to manage and which damage human
+health and pollute the environment. The negotiations of a global treaty to end
+TOLD, PLASTIC IS NOT CHEAP. ITS plastic pollution which commenced in March 2022 present a once-in-a-generation
+opportunity to address the plastic pollution crisis once and for all.
+PRODUCTION AND DISPOSAL - AND
+WWF CALLS ON ALL GOVERNMENTS TO ESTABLISH A GLOBAL
+TREATY TO END PLASTIC POLLUTION THAT:
+THE POLLUTION IT CAUSES COME
+● Includes binding and equitable global rules to regulate plastic production
+WITH HIGH SOCIAL, ENVIRONMENTAL
+and consumption, including:
+o Global bans, phaseouts and phasedowns of high-risk and avoidable
+AND ECONOMIC COSTS, BORNE
+plastic products, uses, polymers and chemicals of concern.
+o Global requirements for product design and systems, securing a
+PRIMARILY BY COMMUNITIES AND
+safe and non-toxic circular economy, prioritizing reuse, improving
+recycling, and securing the safe and environmentally sound
+GOVERNMENTS. management of plastic waste.
+● Establishes measures that provide a credible solution across the entire
+lifecycle of plastics for stopping their leakage into the environment,
+Moreover, there are disparities in the distribution of these costs within and between
+ensuring reduced consumption and production, scaling reuse and
+countries. This report reveals for the first time the scale of these disparities. It
+creating a safe circular economy, as well as business opportunities in
+estimates that the true full lifetime cost of plastic is 8 times higher in low- and
+environmentally sound alternative materials, products or services.
+middle-income countries than in high-income countries. For low-income countries
+in particular, the full lifetime cost of plastic rises to 10 times that of high income ● Establishes robust implementation support measures, including sufficient
+countries. financial support and alignment of public and private financial flows,
+particularly for low- and middle- income countries and, where relevant,
+In the absence of global regulation and standards, communities across low- and
+differentiated timelines for implementation.
+middle-income countries are being exposed to the most harmful effects of plastic
+production and pollution, including air pollution, increased risk of flooding, the ● Accelerates a just transition by taking into account the perspectives of the
+spread of infectious diseases, threats to livelihoods and unsafe working conditions. communities most vulnerable to plastic pollution and change and ensuring
+transparency and inclusivity in decision-making.
+● Creates a global regulatory framework where countries experiencing the
+most severe impacts of plastic pollution can participate in global decision-
+making for the entire global plastics lifecycle in a democratic way, without
+the possibility of being blocked or vetoed by individual countries or vested
+interests.
+● Creates common and harmonized rules that would lower enforcement
+and implementation costs, strengthen governments’ joint bargaining
+power and close opportunities for avoiding regulations and exploiting
+vulnerability.
+WHO PAYS FOR PLASTIC POLLUTION? 5Comparison of the total lifetime cost of a single 1 kg block of plastic in HICs, all LMICs, and LICs.
+10.6
+X
+EXECUTIVE SUMMARY:
+8
+In the absence of global rules, A lack of rules across the value chain X
+has generated inequities for low- and
+regulations and coordinated action, the
+middle-income countries (LMICs).
+transboundary plastic pollution crisis Despite a number of national and voluntary
+measures, the absence of common global
+is worsening. The global plastic value chain rules to combat plastic pollution impacts
+all countries. However, it is LMICs,
+is unregulated and there are record levels of
+especially low-income countries (LICs)
+plastic production, consumption and pollution. and small island developing states (SIDS)
+that are bearing the brunt of the problem.
+In 2019 alone, 2 million garbage truckloads of The distinct challenges faced by many of
+these countries are a symptom of three key
+plastic pollution leaked into the global ocean.*
+structural inequities in the plastic value
+In the absence of clear and specific rules for chain:
+Structural Inequity #1:
+what countries must do to eliminate plastic
+Non-plastic producing low- and
+pollution, the level of mismanaged plastic waste middle-income countries and small
+island developing states have little-
+is expected to increase by almost 90% by 2040.1 to-no influence on international
+plastic production. In the absence of
+High-risk and avoidable single-use plastic
+global rules governing plastic production,
+products continue to be produced and circulated most plastic products which contribute to
+plastic pollution in LMICs, such as single-
+in record numbers, despite clear evidence of the use plastics, fishing gear, and products HIC LMIC LIC
+releasing microplastics, are designed (average)
+risks to the environment and society alike.
+without regard for how these countries can
+safely deal with them. Even the avoidable LMICs will continue to be exposed to the high-risk plastic products, have more 93%
+and most problematic products, of which
+worst effects of plastic pollution. capacity to manage or export their
+several have been banned by national
+plastic waste and mitigate the impacts
+governments, continue to be produced, sold Structural Inequity #3:
+of plastic pollution within their own
+© Denise Stilley / WWF-Vietnam and traded globally. There is no mechanism to share
+national borders. Conversely, LMICs
+accountability for the costs of plastic STUDIES
+Structural Inequity #2: are grappling with an ever-growing
+pollution. LMICs and SIDS are most
+Low- and middle-income countries volume of plastic waste, most of which HAVE SHOWN
+affected by the consequences of global
+have limited capacity to manage is too difficult to recycle - yet they are
+plastic production decisions, yet they’re THAT 93% OF
+growing volumes of plastic waste. poorly placed to influence upstream
+not compensated for these impacts by the
+As the volume of plastic produced and global production and consumption RECORDED
+companies and countries that produce
+consumed globally continues to grow structures to combat this. As a result,
+the plastics. Further, they’re unable to DEATHS THAT
+exponentially, it is outpacing countries’ they shoulder a disproportionate share
+influence production decision-making
+waste management systems. This is of the costs of plastic pollution. ARE DIRECTLY
+processes in the face of asymmetric power
+disproportionately harming LMICs which
+structures and the absence of accountability This report estimates that while ASSOCIATED
+often lack the capacity and infrastructure
+mechanisms, such as Extended Producer LMICs consume almost 3 times
+to safely manage existing levels of plastic WITH PLASTIC
+Responsibility (EPR) schemes in many less plastic per capita than high
+waste. These countries face prohibitive
+countries. income countries on average, PRODUCTION
+costs to developing and upgrading waste
+over its lifecycle, the true costs
+management infrastructure which are As a result of these inequities, OCCUR IN
+of plastic are 8 times higher
+estimated at US$ 26 billion annually2. the burden of plastic pollution is
+for low- and middle-income LMICs
+Without coordinated global efforts to unevenly distributed across countries
+countries than high-income
+reduce the amount of waste generated, around the world. Higher-income
+countries under present global
+countries, which typically have more
+conditions.12,13 These costs are due
+* This assumes that a garbage truckload has a maximum capacity of 15 tonnes and a plastic waste leakage mass of 28 Mt into land and water environments.1,91 influence on the production and design of to the following challenges:
+WHO PAYS FOR PLASTIC POLLUTION? 7x8
+● Plastic production and and promote equity across the entire
+conversion disproportionately plastic value chain. By doing so, there
+burdens low- and middle- is potential to unlock global innovation
+income countries. As the fossil- and opportunity by unleashing a
+fuel industry increases investments, coordinated and safe circular economy.
+the production of primary plastic There is also potential to empower
+THE TRUE
+from oil and gas extraction is all governments to regulate global
+COSTS OF increasing. While activities at the markets more effectively, in particular
+beginning of the plastic value chain those that have no power over them
+PLASTIC ARE
+are dispersed globally, including the today. However, there is a risk of
+8 TIMES production of primary plastic and compromise. Many of the options
+its conversion into intermediate included in the treaty’s first draft
+HIGHER FOR
+and manufactured goods, are weakly phrased and contain few
+LOW- AND LMICs bear some of the worst specific obligations, which rather than
+environmental and socio-economic creating common global regulations,
+MIDDLE-
+impacts associated with plastic would place the burden of solving the
+INCOME production. With lower capacities plastic pollution crisis on individual
+to regulate and enforce production, governments. In this scenario, the
+COUNTRIES
+and health and safety standards, international community will lose
+THAN HIGH- they face growing consequences out on the benefits of harmonized
+of air pollution and poor working global rules, and LMICs will lose out
+INCOME
+conditions, as well as threats from on the benefits of being able to share
+COUNTRIES hazardous material spills associated their burdens. Attempts to spell out
+with the production process. in minute detail how governments
+Studies have shown that 93% of should achieve their individual goals
+© James Morgan / WWF-US
+recorded deaths that are directly individually through national action
+associated with plastic production plans, rulebooks and implementation
+occur in LMICs.3,4 guidelines represent an overly
+adverse impacts observed in almost is increasingly clear that national exacerbated by it. Crucially, this
+prescriptive and fundamentally flawed
+● Low- and middle- 90% of those assessed.5 There is also approaches will only have limited must target plastic at its source –
+model of multilateral environmental
+income countries face growing recognition of the harmful effectiveness in the absence of global through product-specific bans and
+governance: the risk is that it will
+disproportionately large human consequences LMICs face. 1 harmonization and coordination, phase-outs – to minimize high-risk
+create a new layer of conditions for
+challenges in plastic The environmental burden of plastic especially for small market plastic production, eliminating
+developing countries’ implementation
+circulation and waste pollution has disproportionate socio- jurisdictions. In part, this reflects the possibility of it ever becoming
+efforts without creating a true joint
+management. With only limited economic consequences for these the transboundary nature of plastic pollution. In cases where an immediate
+global effort. Achieving equity in the
+technical and financial resources, countries, including (but not limited to) pollution, which, by definition, is best ban is not practical, the treaty should
+plastic value chain requires, instead,
+their infrastructure has quickly livelihood impacts from environmental MILLION addressed using a global solution take measures to reduce and eventually a commitment to common binding
+been overwhelmed by a tide of degradation, toxic pollution from open to shift the burden off individual eliminate all harmful plastic products.
+obligations and control measures,
+plastics that were designed with burning, unsafe working conditions countries and help to address global For products that cannot practically
+while giving countries flexibility in
+no thought of how they would be harming waste disposal workers, IT HAS BEEN challenges more efficiently. It also be banned, the treaty should establish determining how to implement these
+reused or recycled or of their end- and broader human health risks reflects the complexity of the crisis, binding global measures, including
+obligations and control measures at a
+of-life impacts. Given the limited to communities from flooding and ESTIMATED and the need to share financial and design requirements, standards, targets
+national level. Global measures cannot
+infrastructure for collection, sorting disease.6 It has been estimated that the THAT THE technical resources to find common and incentives to promote reduction, be watered down such that they neglect
+and recycling, the staggering impacts of plastic pollution cost up to 1 solutions, from the design of safe and reuse, recycling, and circularity. To
+the urgency and importance of the
+volume of plastic products that million lives each year in LMICs.6 IMPACTS circular plastic alternatives, through complement these reduction policies,
+issue at hand. It is time for all countries
+enter circulation in LMICs are more Given the magnitude of the OF PLASTIC to enforcing bans and coordinating global efforts must also support and negotiators to dial up their
+prone to leak into the environment, phase-out measures. Without global enhancements to waste management
+plastic pollution crisis, relying ambition and finalize a plastics treaty
+including rivers, oceans and on POLLUTION harmonization and coordination, a systems.
+on national action and voluntary that reflects this.
+land. global measures will do little to COST UP TO solely bottom-up approach that relies Negotiations to develop a global
+Plastic pollution leads to severe end it or to remove inequities in on LMICs to implement national treaty as part of the International
+1 MILLION
+environmental consequences the plastic value chain. Across high-, measures would simply increase the Negotiating Committee (INC)
+for low- and middle-income middle- and low-income countries LIVES EACH pressure without lowering the barriers. on plastic pollution must target
+countries, with growing threats alike, national measures such as To effectively address plastic the most ambitious options. As
+YEAR IN LMICs
+to human health. There is now regulatory bans on the import, sale, pollution, global rules and countries and actors come together
+so much plastic in the ocean that and use of plastics at different stages regulations must tackle the to end plastic pollution, these
+almost every marine species group has in the lifecycle are the most frequently global inequities that are negotiations represent a pivotal
+encountered plastic pollution, with used policy response. However, it both exacerbating and being opportunity to catalyse systemic change
+WHO PAYS FOR PLASTIC POLLUTION? 9CHAPTER 1
+STRUCTURAL INEQUITIES IN THE GLOBAL
+PLASTIC VALUE CHAIN
+© Michel Gunther / WWF
+WHO PAYS FOR PLASTIC POLLUTION? 11The absence of common global measures across the plastic value
+chain has generated structural inequities that penalize LMICs
+STRUCTURAL INEQUITY #2:
+Across the value chain, plastic pollution is a value chain gives rise to structural inequities that
+LMICs and SIDS have limited capacity to manage
+transboundary problem that affects all countries disproportionately burden low- and medium-income
+growing volumes of plastic waste. As global plastic
+with increasing severity. From local beaches to the countries. From the production of primary forms of
+production and consumption accelerates, LMICs face the
+remote Arctic, the consequences of plastic pollution in our plastic such as granules and powders, to the management
+impossible task of handling a volume of plastic waste that
+lands, rivers and ocean are far-reaching and universal. The of plastic waste, the plastic value chain creates a range
+far exceeds their ability to safely handle it. Many of the
+cumulative mass of all produced plastics now surpasses the of harmful environmental impacts that also cause severe
+waste management approaches common in HICs, such as
+combined mass of all land and sea animals alive today.7 As human impacts. This is driven by the absence of governance
+incineration or exporting waste to other countries, are simply
+the equivalent of 2 million garbage truckloads of plastic are and control structures across the plastic value chain, but AS OF 2019, ONLY
+not viable long-term solutions for LMICs. Limited waste
+dumped into the environment every year,a it’s no surprise it also reflects the highly globalized nature of the plastic
+9% management infrastructures mean that LMICs suffer from
+that plastic has been found in all of Earth’s ecosystems. products produced, consumed and disposed of. As a result,
+high rates of plastic waste leakage and are heavily reliant
+Despite growing awareness and attention to plastic pollution, plastic pollution negatively impacts all states, from high-
+on unsafe practices such as open burning and dumping.
+OF GLOBAL PLASTIC
+the problem has been worsening, with global plastic income countries (HICs) to LMICs. However, it is LMICs
+Although waste management is often the highest single
+production surging over the past two decades – the amount – especially the lowest income countries (LICs), SIDS, and
+WASTE WAS RECYCLED budget item for local municipalities in LMICs, rates of waste
+of plastic manufactured between 2003 and 2016 exceeds marginalized groups and communities – that are the most
+mismanagement are nearly double the global average.17 This
+the entire production output of the 20th century.5 If no impacted. While LMICs consume almost 3 times less plastic
+is compounded by the fact that many LMICs, especially SIDS,
+action is taken, primary plastic production is expected to per capita than HICs on average,12,13 they suffer some of the BY 2040, IF NO ACTION IS TAKEN, PRIMARY PLASTIC
+are further impacted by transnational waste that washes up
+increase by 66% by 2040, resulting in an increase in waste most acute environmental and socioeconomic consequences
+PRODUCTION IS EXPECTED TO INCREASE BY on their shores, in addition to waste generated locally or from
+mismanagement of up to 90%.1 of plastic pollution – and there’s little sign of improvement.
+international imports – this is explored in more detail in the
+For example, African countries, most of which are LMICs,
+The growing plastic crisis reflects the absence 66% example of Fiji below. The investments required to expand
+produce and consume less than 5% of global plastic volumes,
+of global rules and regulations. Plastic’s versatility, waste management infrastructure to meet the growing tide
+yet they are severely and disproportionately impacted.14 This
+durability, and affordability have made it a major component of plastic waste facing LMICs are prohibitive, estimated by
+uneven burden of plastic waste can be traced to three key
+of daily life worldwide. However, with plastic pollution the OECD to be around US$26 billion annually.10 While the
+structural inequities in the plastic value chain:
+in the global ocean at record levels8, the extent of the struggles LMICs face to manage plastic waste reflect their
+RESULTING IN AN
+associated human and environmental impacts is yet to be limited resources, it’s clear that the unequitable burden of
+fully realized. This worsening problem reflects the absence INCREASE IN WASTE pollution they face can only be addressed through reducing
+STRUCTURAL INEQUITY #1:
+of a dedicated global governance structure, and the resulting the amount of waste generated, rather than focusing solely on
+accountability gap in global management across the plastic MISMANAGEMENT increasing their waste management capacity.
+value chain. Current policies comprise a fragmented Non-plastic-producing LMICs and SIDS have little to
+OF UP TO
+patchwork of national and non-binding regulations that no influence on international plastic production. In
+have failed to effectively address the issue.9,10 As a result, the the absence of a global system governing plastic production, 90% STRUCTURAL INEQUITY #3:
+global plastic value chain faces a range of system failures, the overproduction and excessive consumption of virgin
+including a lack of common obligations to prohibit avoidable plastic is likely to continue unabated. As of 2019, only There is no mechanism to share accountability for
+harmful products and materials across all markets; an 9% of global plastic waste was recycled, and as fossil fuel the costs of plastic pollution. Despite the visible harm
+absence of accountability mechanisms for producers across industries increase investments into plastic production, that plastic pollution inflicts on the environment around the
+the transboundary plastic value chain; a lack of global the price of primary plastic will become competitive with predict nor control the design and production of plastic world, and particularly on its most vulnerable groups and
+standards for sustainability, safety and circularity in product the price of recycled plastic.13,15 Consequently, increasing items that arrive in their markets and can do nothing to communities, there is no accountability during production,
+design; and a general lack of technical capacity, knowledge volumes of plastic waste will continue to be generated – make businesses outside of their borders or jurisdictions and no clear shared vision for a circular and non-toxic
+sharing and collaboration among actors. In the absence of and this cannot be effectively addressed under the current responsible for upstream solutions. Even the avoidable and plastic value chain. There is no compensation mechanism
+a comprehensive global system, with binding obligations fragmented plastics governance structure. Production most problematic products – from single-use packaging to for the damage that the production and trade in harmful
+targeting the most high-risk products, plastic production and decisions are largely concentrated in the hands of countries those containing intentionally added primary microplastics plastic goods does to the environment and society: this
+consumption is increasing at an unrestrained rate. Notably, with extensive plastic production and manufacturing – continue to be sold and imported by LMICs, despite efforts disproportionately harms LMICs and SIDS, who are faced
+policies that incentivize plastic production, including industries, which can mostly be traced to multinational to ban them by some national governments. As a result, high- with far higher costs relative to their capacities to respond to
+subsidies for oil exploration,11 have caused a significant surge industrial actors headquartered in HICs. Typically, these risk and problematic plastics continue to arrive in LMICs, plastic pollution.
+in plastic production and consumption while neglecting the countries have the technical and financial capacities to
+without consideration for how these nations can manage
+social and environmental costs of plastic pollution. As the dispose of plastic in environmentally sound ways, or simply
+them. Specifically, the design and composition of many of
+crisis continues to worsen, the impacts of plastic pollution on export it to other countries. As such, they’re less burdened
+these plastics make them particularly difficult to manage, as
+people and environments in all countries will become more by the environmental and human consequences of plastic
+incineration or recycling can release harmful chemicals such
+severe. pollution than non-producing LMICs and SIDS. Without
+as halogens, dioxins and furans.16
+any rules in place globally, LMIC governments can neither
+Regulatory fragmentation across the plastic
+WHO PAYS FOR PLASTIC POLLUTION? 13CASE STUDY
+STRUCTURAL BARRIERS IN WASTE MANAGEMENT IN LMICS: A FOCUS ON FIJI
+to nearly 4,000 tonnes of plastic pollution each year27
+– the equivalent of 80 swimming pools filled with
+FIJI
+Fiji, like many other SIDS, is being hit hard 500ml plastic water bottles.b Furthermore, Fiji has
+by the impact of transnational plastic waste. struggled to establish viable recycling markets due to its
+Fiji is an archipelago with a combined coastline of TOURISM remote location, limited scale and a lack of investment,
+1,129km, where the coastal towns and cities of its two constraining its ability to process recyclable materials
+CONTRIBUTES UP TO
+main islands, Vanua Levu and Viti Levu, are home to and increasing its reliance on landfilling and burning of
+around half of Fiji’s population.18 Geographically, Fiji’s waste.26
+40%
+location in the Pacific Ocean places it at the intersection
+SIDS consume less plastic than other countries,
+of several major ocean currents. While this positioning
+yet they end up flooded with tides of waste
+makes Fiji a popular tourist destination due to its rich
+from other jurisdictions – and their geographical,
+biodiversity,19 the currents also bring in a great deal of
+OF FIJI’S GDP, infrastructural and economic limitations mean they face
+marine plastic debris. The accumulation of plastic in TOURISTS GENERATE
+unique and disproportionate challenges in managing
+the ocean surrounding Fiji is posing a growing threat to AND PROVIDES OVER 7 TIMES it.28 Addressing these structural barriers requires
+its precious physical environment, from the ingestion
+international collaboration for a global treaty on plastic
+of microplastics by fish through to the entanglement 100,000
+pollution. By focusing on upstream and downstream
+of plastic waste in marine ecosystems. Studies have
+drivers, a global treaty can help address the burden of
+shown that corals entangled in plastics, for example,
+MORE PLASTIC WASTE PER plastic pollution in SIDS like Fiji, including through
+have almost a 90% likelihood of suffering from disease,
+imposing global bans on harmful single-use plastics that
+which is 20 times higher than corals without plastic JOBS - AS MUCH AS 45% OF PERSON PER DAY THAN A FIJIAN wash up on beaches, building recycling capacity and
+contamination.20,21 This immense waste management
+finance from extended producer responsibility (EPR)
+challenge, with limited resources for coastal cleanup THE LABOR FORCE. RESIDENT DOES.
+schemes, and introducing reuse requirements (e.g. refill
+and disposal, poses a long-term threat to Fiji’s tourism
+container deposit schemes) that reduce plastic waste.
+industry – which the country is relying on to restore its
+economy to pre-pandemic levels by 2024.22
+While Fiji is heavily dependent on tourism for
+its economy, the growing number of visitors is
+adding pressure on its ability to manage waste.
+Tourism contributes up to 40% of Fiji’s GDP, and
+provides more than 100,000 jobs – as much as 45%
+of the labour force.23 However, tourists also generate
+seven times more plastic waste per person per day
+than Fiji’s residents.24 With the number of tourists
+arriving in Fiji reaching pre-pandemic levels,25 this is
+generating vast quantities of plastic waste. The growing
+consumption and disposal of single-use plastic products,
+such as bottles, bags, nappies and sanitary products,
+are overburdening Fiji’s waste management capacities,
+resulting in higher levels of plastic pollution.24 These
+impacts are increasingly recognized, with nearly 80%
+of local respondents to a recent survey saying they
+see plastic as a direct threat to the island’s tourism
+industry.24
+The influx of plastic is compounding Fiji’s
+waste management challenges. Recognizing the
+environmental and socioeconomic harm that plastic
+pollution poses, Fiji has developed environmental
+legislation, regulation and strategies for solid waste
+management. However, its relatively small population
+and economic scale restrict its ability to invest in and
+maintain large-scale recycling and waste management
+facilities. Capacity constraints mean that only one
+of Fiji’s eight disposal sites entirely satisfies current
+environmental standards, meaning that the island
+© Shutterstock / Elizaveta Galitckaia / WWF
+suffers a plastic leakage rate of 25%.26 Faced with
+rapidly growing levels of plastic waste, this equates
+WHO PAYS FOR PLASTIC POLLUTION? 15CHAPTER 2
+THE TRUE COST OF PLASTIC
+© Shutterstock / Parilov / WWF
+WHO PAYS FOR PLASTIC POLLUTION? 17These inequities make it 8 times more expensive for LMICs to disposed of. The key differences in costs between HICs and The upstream processes of plastic production
+LMICs are downstream, as presented in Figure 2, reflecting and conversion, while widely dispersed,
+deal with plastic pollution than for HICs
+the higher risks of plastic being mismanaged and the disproportionately impact LMICs. A complex
+subsequent costs this has for marine environments. interdependency exists between HICs and LMICs at various
+stages of the plastic value chain. The production of primary
+Differences in quantifiable upstream costs are
+As a result of the structural inequities in the plastics illustrate these disproportionate impacts in which some forms of plastic from fossil fuels, stemming from oil and gas
+minimal:
+value chain, LMICs incur a disproportionate burden of the costs are quantifiable. Considering the lifecycle of a refining processes, tends to be concentrated in oil and gas
+from plastic pollution. Without an ability to regulate standardized kilogram of plastic, in no specific composition ● Market price: The market price of a kilogram of plastic, producing nations – primarily HICs such as the USA and
+global production and ensure accountability, LMICs, or form, this model compares how costs upstream during weighted across the most common plastics by production Saudi Arabia.29 Further down the value chain, conversion
+especially SIDS and LICs, are faced with a growing volume of production, and downstream as waste management, accrue share, is estimated to be US$1 in both HICs and LMICs. of primary forms of plastic (e.g. granules) into intermediate
+plastic waste that exceeds their technical, technological and to HICs and LMICs respectively. A summary of the model is plastics and manufactured goods (e.g. single-use plastics
+financial capacity to manage it. This means that the current shown below in Figure 1. ● Greenhouse gas (GHG) emissions costs: While the and fishing gear) is more dispersed globally. Large LMICs
+global plastics value chain has disproportionate impacts on production of primary plastics and their conversion into such as India, Indonesia and Thailand are among the main
+LMICs incur 8 times more cost than HICs from 1
+LMICs, such that the same plastic products will have costs products may give rise to a range of human and social exporters of intermediate manufactured goods, while HICs
+kilogram of plastic across its lifetime, reflecting a
+that are far greater for LMICs than for HICs. While many of costs in host countries, the only quantifiable upstream like Germany, the USA and Japan lead in exporting final
+stark difference in the impacts this plastic has on
+these costs cannot be quantified, reflecting gaps in available cost is the greenhouse gas (GHG) emissions associated manufactured plastic goods.29 China is the largest exporter
+marine ecosystem services. Across the value chain,
+data and current understanding of the full impact of plastic with plastic production, estimated to be US$0.4 per of both intermediate and manufactured goods. Although
+plastic gives rise to a range of human and environmental
+pollution, Dalberg has nevertheless developed a model to kilogram of plastic for HICs and LMICs alike. policymakers, including in some LMICs, have often regarded
+costs in the countries in which it is produced, consumed and
+LMICs face significantly higher downstream plastic production and product conversion as attractive
+costs, reflecting high rates of plastic leakage and industries in national development strategies, the severe
+Figure 1: Quantifiable and unquantized costs used in the 1 kg plastic model
+corresponding marine ecosystem impacts: environmental and socioeconomic consequences that arise
+from this are increasingly being recognized. Although these
+Quantifiable downstream costs are split between managed consequences – notably from air pollution and material
+The Minimum Lifetime Cost of Plastic (per tonne of plastic produced) plastic waste and mismanaged plastic waste. leakages – are experienced by countries and communities
+all around the world, it is LMICs that are bearing the worst
+● Managed plastic waste: GHG costs, and national
+human and environmental impacts.
+income-adjusted running costs of end-of-life activities
+are similar for HICs and LMICs, at US$0.5 and Communities in LMICs suffer greater exposure
+US$0.3 respectively, with the slightly higher cost in to air pollution from plastic product conversion
+Market Cost of Virgin Plastic Societal Lifetime Cost of Plastic HICs reflecting the higher proportion of waste that is and manufacturing. In LMICs, where regulation and
+(per tonne of plastic produced) (per tonne of plastic produced ) successfully managed. enforcement of environmental safety standards in production
+are often less stringent, and where technologies to mitigate
+● Mismanaged plastic waste: The 8x cost multiplier
+the effects of harmful chemicals (e.g. scrubbing or filtration
+in LMICs arises from the costs of mismanaged waste:
+of waste production gasses) are less common, the negative
+there are significantly higher waste mismanagement
+consequences on human health are disproportionately
+rates in LMICs. This results in a cost of US$149 for
+high. According to one study, 93% of recorded deaths that
+LMICs calculated in terms of lifetime damage to marine
+Managed Waste Cost are directly associated with plastic conversion and disposal
+Costs from Production Processes not Mismanaged Waste Cost ecosystem services, compared to US$17 for HICs.
+(per tonne of plastic produced) are in LMICs.3,4 It’s often the most vulnerable groups and
+accounted for in the market price (per (per tonne of plastic produced)
+On the basis of these quantifiable figures, the total lifetime communities, particularly in LMICs, that suffer the most.
+tonne of plastic produced)
+cost of a kilogram of plastic in LMICs is around US$150 – as Frequently, these communities have limited access to
+summarized below in Figure 3, this is eight times higher healthcare, making them particularly susceptible to the
+than the US$19 incurred by HICs. In LICs these costs are health impacts of air pollution – especially since they’re likely
+more than 10 times higher, reflecting their even lower to be employed in or live near sites of plastic production
+capacities to manage plastic waste, and the consequently or product manufacturing, placing them on the frontlines
+greater reduction of marine ecosystem services.c of exposure to harmful chemicals and contaminants in
+Ecosystem Ecosystem Health their surrounding environments. In addition, at the global
+Health GHG costs Although unquantifiable, the burden of plastic
+Market GHG costs Health Direct GHG costs impacts of Service costs Service costs from un- impacts pollution on LMICs spans multiple environmental level, the contributions of plastic processes to global carbon
+price of from impacts of waste from of Plastic of plastic of un-
+controlled controlled and socioeconomic dimensions, and the full extent of emissions are also well recognized, generating 1.8 billion
+virgin production production mgmt cost waste Pollution pollution on controlled
+plastic plastic the impact borne by LMICs compared to HICs is likely to tonnes in 2019 – with 90% of this resulting from production
+plastic processes processes for govts mgmt on marine terrestrial plastic
+waste waste processes.13
+ecosystems ecosystems waste be far greater. This reflects the fact that other costs – both
+upstream and downstream – are currently unquantifiable
+and have not been used in the calculation.d Crucially, these
+include many of the human health and economic costs that
+Upstream Costs Downstream Costs LMICs face, which are rapidly emerging as pressing issues.
+The full range of upstream and downstream costs is explored
+in more detail below.
+Quantifiable costs Currently unquantifiable costs
+WHO PAYS FOR PLASTIC POLLUTION? 19Figure 2. Breakdown of the lifecycle costs for a kilogram of plastic in HICs and LMICs. Figure 3. Comparison of the total lifetime cost of a single 1 kg block of plastic in HICs, all LMICs, and LICs.
+1 kg Upstream Costs Downstream Costs 10.6
+X
+Total Lifetime
+Market cost GHG costs from Costs of managed Costs of mismanaged $200
+production plastic waste plastic waste
+Costs
+LMICs incur
+HICs gives rise
+much larger
+$0.4 1kg of plastic $0.5 to slightly larger $17 mis- $19
+plastic waste
+gives rise to management
+$1.0 similar costs management costs as they X 8
+costs in LMICs
+to HICs and mismanage $150
+$0.4 $0.3 because $149
+LMICs during 40% of their $150
+of better
+production plastic waste,
+management
+compared to 6%
+rates
+than HICs
+LMICs are also particularly vulnerable to leakages
+of pre-production materials. During the production
+of primary plastic forms, several risks are borne by local
+communities. A particularly harmful pollutant is pre- GLOBAL PLASTIC WASTE
+production plastic pellets, also known as “nurdles”, that
+GENERATION HAS MORE
+are transported regionally or globally to manufacturers or
+compounders who produce a finished plastic article. Plastic THAN DOUBLED FROM
+nurdles are prone to spillage, with an estimated 230,000
+2000 TO 2019 TO
+tonnes leaking into the ocean annually.30 Once leaked into
+$19
+the environment these primary microplastics are unlikely
+to be recovered, and they’re known to cause impacts from
+leaching into terrestrial and marine ecosystems through to
+ingestion and bioaccumulation in the food chain. Plastic
+nurdles are transported globally, so both HICs and LMICs are
+vulnerable to these hazards; however, these incidents have a
+disproportionate impact on LMICs and coastal communities, HIC LMIC LIC
+who are often highly reliant on marine ecosystem services. (average)
+This was evidenced by the recent X-Press Pearl incident in
+Sri Lanka: as hundreds of tonnes of oil and plastic leached 353
+into the ocean, there were devastating consequences for the
+to manage plastic waste is heightened for LMICs. Although a particular problem for LMICs: two rivers in Southeast Asia
+nearby marine and coastal environments.31 The effects were
+local municipalities in LMICs spend up to 20% of their alone are responsible for almost 8% of global marine plastic
+acutely felt at the human level, as local communities that
+budgets on waste management, over 90% of their waste is pollution.27 LMICs are particularly exposed to the adverse
+depended on fishing and other marine industries were faced
+still openly dumped or burned.13,32 With waste management effects of plastic pollution, given the volume of plastic that
+with severe disruptions to their livelihoods.
+systems strained by an influx of plastic products that were leaks into the surrounding ocean, and given that they’re home
+Plastic waste management brings a significant MILLION TONNES designed without consideration for safe management, LMIC to much of the planet’s most precious maritime biodiversity.5
+burden for LMICs. As global plastic production and governments are faced with difficult financial decisions, with This pollution threatens marine wildlife as a consequence
+consumption has increased relentlessly over the past two more waste management funding hindering their capacity of direct entanglement, ingestion or smothering, but also
+decades, so has the level of waste generated. Global plastic to invest in other development areas such as education and through toxic chemicals leaching into the ocean as plastic
+waste generation more than doubled from 2000 to 2019, healthcare. degrades.5 As highlighted in the case study of Brazil, the
+to 353 million tonnes.13 Waste management processes – release of secondary microplastics poses a high threat to
+Plastic pollution has severe environmental
+from collection, sorting, and disposal through landfilling to natural ecosystems and the populations that depend on them.
+consequences, especially in the most vulnerable
+incineration – are prone to a range of system vulnerabilities
+SIDS and LICs. Ocean plastic leakage is a large and growing
+that enable plastic to leak into nearby coastal, terrestrial or
+problem, driven by the combined effects of direct dumping
+marine environments. Globally, around 20% of plastic waste
+and leakage from rivers and terrestrial sources. There is now
+evades waste management systems entirely, and goes into
+so much plastic in the ocean that almost every marine species
+uncontrolled dumpsites, is burned in open pits, or ends up
+group has encountered it, with adverse impacts observed in
+polluting terrestrial or aquatic environments.13 The struggle
+almost 90% of assessed species.5 Marine plastic pollution is
+WHO PAYS FOR PLASTIC POLLUTION? 21CASE STUDY
+BRAZIL Brazil’s precious coastal ecosystems bear the brunt SCIENTISTS HAVE FOUND EVIDENCE OF
+FROM BASIN TO COAST:
+of this plastic pollution.
+MICROPLASTICS INGESTION IN ALMOST 99% OF
+Brazil’s extensive coastlines encompass diverse marine
+14 FRESHWATER FISH SPECIES IN THE EASTERN
+habitats, sustaining livelihoods and biodiversity. These
+A CASE STUDY ON PLASTIC
+ecosystems are intertwined with the lives of local BRAZILIAN AMAZON
+communities, who rely on healthy marine ecosystems for
+resources and cultural heritage. As more plastic waste leaks
+into the ocean, both the people and the wildlife native to
+POLLUTION’S IMPACT ON BRAZIL
+Brazil’s coasts are suffering the consequences.
+99%
+As plastic products degrade and leach into Brazil’s rivers
+and waterways toward the coast, primary and secondary
+microplastics are threatening precious coastal ecosystems.
+Growing plastic consumption in Brazil is The rising burden of plastic pollution in Brazil reflects A study which examined six distinct Brazilian mangrove
+overwhelming limited waste management several system gaps, notably the limited infrastructure soils revealed extensive microplastic pollution, averaging
+infrastructure. coverage and capacity for collection and sorting in populous 10,000 occurrences per kilogram of soil. This level is
+coastal communities and capital cities (e.g. São Paulo and notably elevated compared to global studies, where values
+Brazil’s contribution to global plastic production is
+Rio de Janeiro).35 Brazil, like many other LMICs, faces rarely surpass 2,000 occurrences per kilogram, even in
+minimal, with the Latin America and Caribbean region as a
+high costs for upgrading infrastructure and capacity for heavily impacted estuarine environments. Alarmingly,
+whole accounting for less than 5% of the total.33 Yet plastic
+collection, sorting and recycling. Currently only 22% of high levels of microplastics have been found in remote
+consumption in Brazil is increasing, with 10.33 million
+Brazilian cities selectively collect waste for recycling,37 mangroves on Brazil’s coast, underlining the ubiquity of Brazil’s commitments to end plastic pollution will
+tonnes of plastic entering the Brazilian domestic market
+and most of this is done by some 281,000 informal waste these pollutants.39 At the same time, on islands off Brazil’s have significance in Brazil and beyond and can
+each year. On top of this, Brazil is importing plastic waste
+pickers who live in poverty and are highly susceptible to coast such as Trindade Island, ocean currents have been be supported by a treaty that contains binding
+from other countries at an increasing rate: it’s estimated
+health issues as a result of their day-to-day work.38 washing up plastic litter and discarded fishing gear from the upstream measures.
+that Brazil imports 12,000 tonnes of plastic waste each
+mainland. These plastic particles have been incorporated
+year, growing at a rate of over 7% annually.34 As domestic In a recent demonstration of regional cooperation, Brazil
+into the natural rocks to resemble igneous rock (so called
+and internationally generated waste increases, so too does took a significant step toward tackling plastic pollution
+“plastistones”)40 – this is a stark indication of the human-
+the amount of plastic waste that is mismanaged.35 According by signing the Belém Declaration, along with other state
+induced disruption to Earth’s natural processes.
+to a new study, Brazil could be the fourth largest generator leaders in the Amazon Treaty Cooperation Organization
+of plastic pollution in the world,36 with over a third of its Brazil’s Amazon Basin, one of the most biodiverse (ATCO).46 The primary focus of this regional commitment
+plastic mismanaged each year – the equivalent of each places on Earth, is also threatened by plastic is to confront the pressing challenges that the Amazon
+inhabitant littering more than 1,500 plastic bottles into the pollution. rainforest faces and highlight its crucial role in addressing
+environment annually.36 the climate crisis. Specifically, the signatories commit to
+The Amazon Basin encompasses almost 60% of Brazil
+implementing immediate actions aimed at eliminating
+(Amazônia Legal),41 hosting unparalleled biodiversity and
+plastic pollution in soil and water, with a particular
+serving as a critical global carbon sink. While research on
+emphasis on Amazonian rivers.
+plastic pollution in the Amazon Basin is scarce compared
+to coastal ecosystems, there’s increasing evidence of a To realize this ambitious commitment, it’s clear that
+growing threat. Recently, scientists have found evidence of action needs to be taken at the source to limit the flow of
+BRAZIL IMPORTS
+microplastics ingestion in almost 99% of 14 freshwater fish domestically produced and imported plastic products,
+species in the eastern Brazilian Amazon.42 This threatens alongside efforts to enhance waste management
+12,000
+the future of native species in the Amazon, as well as infrastructure. Brazil can greatly benefit from a well-
+the fishery that more than 3.5 million people rely on.43 coordinated global response, in the form of a global treaty
+Since fish is a vital food source, the risks of microplastic on plastic pollution that combines effective upstream
+contamination have serious long-term implications for regulations, including bans on the highest-risk products
+TONNES OF PLASTIC human health.44 and global standards for circular product design, alongside
+mechanisms for sharing technical and financial resources
+And this isn’t the only way plastic is harming marine
+WASTE EACH YEAR
+for waste management. In line with Brazil’s commitments
+wildlife in Brazil. Abandoned, lost or discarded fishing
+to climate and biodiversity, the treaty presents a pivotal
+equipment – known as “ghost gear” – is having profound
+opportunity for Brazil to take decisive action and assume a
+adverse effects. A study in the western Brazilian Amazon
+leading role in the effort to end plastic pollution.
+showed that at least 40% of recorded dolphin-fishing
+interactions involved entanglement with ghost gear
+previously used for commercial fishing.45 Without the
+introduction of global policies to control plastic use and
+a full lifecycle approach to managing fishing gear, the
+environmental impacts of plastic pollution in Amazonian
+rivers will continue to get worse.
+WHO PAYS FOR PLASTIC POLLUTION? 23CASE STUDY
+LAO PDR EVERY YEAR IN
+INDIA LAOS THERE ARE Plastic blockages, flooding and disease
+4,400 (India, South Asia)
+ETHIOPIA Beyond the threats they pose to wildlife and
+ecosystems, single-use products such as plastic
+bags can increase the likelihood of flooding.
+DEATHS
+LMICs bear the brunt of this, given that they face
+ATTRIBUTED TO high seasonal flood risks and battle against higher
+levels of plastic leakage – especially from plastic
+HOUSEHOLD AIR
+bags, which are susceptible to leakage from
+PLASTIC POLLUTION AND HUMAN HEALTH: POLLUTION unsecured dump sites due to their light weight
+and tendency to disperse in wind and rain.
+– THESE ACCOUNT
+Plastic waste obstructs waterways and drainage
+A JOURNEY AROUND THE WORLD TO ALMOST 10% OF
+systems. This increases the severity of flooding
+ANNUAL DEATHS IN and its associated hazards, particularly during
+monsoon seasons. Beyond the direct threat of
+THE COUNTRY.
+rising flood water and risks of drowning, flooding
+worsens the spread of disease, as stagnant
+Below, three examples are explored in more detail As a result, many LMICs and marginalized Open air burning and health implications floodwater creates an ideal breeding ground
+to illustrate the severe human consequences of communities have no choice but to resort to open for waterborne diseases such as cholera and
+plastic pollution in LMICs: dumping as a means of disposal. Often, plastic (Lao PDR, Southeast Asia) diarrhoea, endangering the health of countless
+waste is mixed with other types of household and individuals.
+Informal garbage dumps and garbage
+municipal waste, further hindering the possibility As with open dumping, open burning is common
+In July 2005, a flood in Mumbai, the capital city
+landslides (Ethiopia, Africa) of recycling and reusing it. In the absence of in many LMICs whose formal waste management
+of Maharashtra, claimed the lives of more than
+proper regulation and enforcement, these garbage services are overwhelmed by plastics. In fact,
+1,000 people53. The severity of this flood was, in
+mounds become unstable and dangerous for this practice extends beyond plastics, and is
+The increasing quantity of single-use, problematic part, due to the amount of plastic waste that was
+the informal workers who work on them, and also common in e-waste dumps, where informal
+and unnecessary plastic products, designed and obstructing the city’s drainage systems. And it’s
+communities who live nearby. Frequently, these workers burn cables to recover valuable
+produced with little regard for the capacity of only gotten worse. In 2018, research showed that
+hazards are exacerbated by businesses taking copper wires for sale in the scrap metal sector.
+LMICs to collect and sort them, are challenging Mumbai was dumping 80 - 110 metric tonnes of
+advantage of lax law enforcement to avoid landfill Additionally, impoverished communities living
+the ability of LMICs to manage them through plastic waste into drainage systems and water
+fees and regulations. without access to electricity or alternative energy
+safe, formal channels. Many of these products are channels. Since then, the State of Maharashtra
+sources often resort to burning plastic waste and
+designed with mixed materials, which make them The prevalence of unstable mounds of plastic has joined the World Economic Forum’s Global
+other materials like tires for heating and cooking
+difficult to sort and reuse or recycle. and other waste in informal dumps poses a direct Plastic Action Partnership to help raise awareness
+purposes.
+threat to human health. A severe example of this is among citizens and businesses. Building on this
+the Koshe garbage landslide that struck Ethiopia in The prevalence of open burning is highest in global commitment, a binding global treaty will
+2017. The landslide claimed the lives of 72 people LMICs such as Lao PDR, where approximately help tackle the problem of plastic at the source,
+from marginalized groups and communities living one-third of the citizens burn their waste.51 This reduce the severity of natural disasters and the
+72
+in settlements on the outskirts of Addis Ababa, reflects two critical structural gaps: i) there’s a lack harm they cause to people in LMICs and support
+displacing nearly 300 to temporary shelters.96 of global regulation underpinning the sustainable a thriving healthcare system and economy.
+production of plastic products, particularly
+This incident underscores the perilous living
+with safe disposal in mind; and ii) there are not
+conditions faced by those residing near such
+enough global behaviour change programmes to
+hazardous sites. While rehabilitation projects
+IN 2018, RESEARCH SHOWED
+educate and mobilize communities in sustainable
+led by UN-Habitat and the government of Japan
+have attempted to combat this risk at the Koshe waste management practices. Due to these global THAT MUMBAI WAS DUMPING
+system failures, the prevalence of open burning
+dumpsite through the utilization of semi-aerobic
+contributes significantly to the release of harmful 80 - 110
+landfill disposal technology, the dumpsite is
+KOSHE GARBAGE pollutants into the atmosphere. According to a
+still expanding from the outskirts into the inner
+2020 World Bank report, every year in Lao PDR
+LANDSLIDE city. With over 3,600 tonnes of mixed waste
+there are 4,400 deaths attributed to household
+added every day the risk of landslides continues;
+CLAIMED THE LIVES OF 72 air pollution, accounting for almost 10% of all METRIC TONNES
+alongside additional human health risks including
+deaths in the country.52 The impact of air pollution
+INDIVIDUALS FROM MARGINALIZED GROUPS AND airborne and waterborne exposure to toxic
+on human health extends beyond mortality,
+chemicals, infectious diseases and respiratory
+COMMUNITIES LIVING IN SETTLEMENTS ON THE with respiratory diseases and cardiovascular
+ailments, perpetuating a cycle of poor health and
+complications driving a decline in public health OF PLASTIC WASTE INTO DRAINAGE
+OUTSKIRTS OF ADDIS ABABA vulnerability.50
+and well-being.
+SYSTEMS AND WATER CHANNELS.
+WHO PAYS FOR PLASTIC POLLUTION? 25© Justin Jin / WWF France
+Plastic pollution is increasingly threatening the Marine plastic pollution poses an elevated threat to
+health of terrestrial ecosystems. As waste management marine industries that LMICs depend on. Estimates
+systems have struggled to keep pace with the increase in suggest that a year’s worth of marine plastic pollution
+plastic waste, many LMIC groups and communities have causes a lifetime loss of up to US$4.2 trillion in marine
+no alternative but to dispose of plastic waste through open ecosystem services,54 directly threatening the employment
+dumping or open burning. This threatens the health of of the 31 million people globally whose jobs depend on
+terrestrial ecosystems, as plastic waste that is burnt or marine ecosystems.55 In LMICs, especially within coastal
+dumped is prone to degrading and dispersing over large communities, the increasing presence of plastic waste has
+distances, increasing the risk of ingestion by wildlife. These profound repercussions for fishing, tourism and aquaculture.
+plastics degrade very slowly and can release hazardous Pollution caused by fishing itself (e.g ghost gear) makes up
+toxic chemicals into the soil (e.g. phthalates) which damage 10-50% of marine plastic pollutants by mass.56 This plastic
+habitats, affect soil fertility and fauna, and can reduce pollution harms tourism, as people are less likely to visit
+agricultural productivity.47,48 areas marred by litter. Consequently, beaches and tourist
+destinations strewn with litter incur higher cleanup costs and
+The environmental burden of plastic pollution has
+suffer diminished revenues from tourism. Plastic pollution
+disproportionate human consequences in LMICs. The
+has significant consequences for fisheries, as evidenced in
+accumulation of plastic within both aquatic and terrestrial
+Mozambique, where disruptions to coastal livelihoods are
+ecosystems in LMICs inevitably has serious implications
+threatening job and food security.
+for human health, especially in marginalized groups,
+communities and countries. Mismanaged municipal waste,
+specifically high-risk plastics, is creating a growing public
+health emergency for LMICs. Research suggests that diseases
+related to mismanaged waste cause up to 1 million deaths
+annually in LMICs.6 In addition, and as outlined below,
+LMICs are vulnerable to a range of health hazards relating
+to mismanaged waste, such as air pollution from open
+burning, flooding from plastic waste blocking waterways,
+and landslides from uncontrolled dumpsites. Beyond human
+health, plastic pollution can have wider human consequences CASE STUDY
+– plastic pollution in natural environments can impact
+Indigenous communities’ spiritual practices. This growing
+threat to human health and well-being exists beyond a local
+scale, also having broader implications for national and PLASTIC POLLUTION IN FISHERY The impacts of plastic pollution on Mozambique’s growing marine tourism
+regional sustainable economic development.49
+Mozambique’s fisheries, particularly small- sector is also suffering, as tourists are
+INDUSTRIES IN COASTAL COMMUNITIES
+Plastic pollution is threatening the livelihoods of scale artisans, are causing job and food security deterred by polluted marine ecosystems.
+vulnerable groups and communities in LMICs. As well OF MOZAMBIQUE risks. The coasts are home to 66% of Mozambique’s Tourism contributed MZN 5 billion in revenue
+as its direct impacts on human health, the accumulation of population, many of whom rely on fishing as a primary in 2022, employing more than 350,000
+plastic pollution in LMICs is leading to a range of longer-term livelihood.60 On a national level, marine plastic pollution people, yet plastic pollution on beaches and in
+Mozambique’s marine industries are
+socioeconomic impacts that LMICs are disproportionately is costly to fisheries, with estimated damages of MZN marine ecosystem is threatening the long-term
+increasingly threatened by plastic
+affected by. While waste management, especially through 347 million in 2017 (US$5.5 million).59 These damages sustainability of the sector. Coastal and marine
+pollution. The escalating issue has raised global
+informal channels, is a large source of employment among arise from costs to repair fishing gear, the overall costs of ecosystems, and the wildlife they support,
+concerns, particularly in LMICs with coastal
+certain community groups, the rising levels of plastic fouling incidents, and lost earnings from reduced fishing provide valuable services for tourism, notably by
+communities which rely on valuable marine
+pollution in LMICs is threatening other vital sources of time due to clearing litter from nets. Despite the fishery supporting recreational activities, but also through
+ecosystems for their employment and livelihoods.
+livelihoods. In rural LMIC communities, where populations sector only contributing around 4% of GDP, it provides their educational, cultural, culinary and climate
+Mozambique, a nation in southeastern Africa with
+have few alternative ways of disposing of plastic goods, considerable social value.61 Fisheries are an important regulation roles. Plastic pollution can reduce the
+a coastline of 2,770 km, is one of the countries
+open burning and dumping in fields and inland waterways source of income for many households, with 90% of quality and quantity of these services, both deterring
+that suffers the detrimental impacts of plastic
+is building long-term threats to the viability of agricultural fish being caught by small-scale fishers for their own visitors and burdening local tourism operators with
+pollution on marine industries, most notably
+livelihoods that communities depend on. The leaching of consumption or local markets.60 However, growing levels the need to spend money on clean-up activities.64,65
+fisheries.57 Mozambique is not a major producer
+hazardous chemicals from plastic pollution, as well as the of marine plastic pollution are impacting the health and
+of plastic, and remains primarily dependent
+breakdown of plastic into smaller microplastics, can cause abundance of local fish populations, through ingestion,
+on imported plastic products, from single-use MARINE PLASTIC POLLUTION IS COSTLY
+changes in the physio-chemical properties of soil with entanglement and habitat degradation. This in turn
+plastics through to plastic fishing gear. Plastic
+impacts such as reduced root growth and nutrient uptake. reduces the quantity and quality of the catch, threatening TO FISHERIES, WITH ESTIMATED
+waste is almost entirely disposed of in unsanitary,
+Stunted plant growth and reduced crop yields threaten the 20% of Mozambique’s population who depend on
+unsafe dumps, with less than 1% being recycled.58 DAMAGES OF
+the viability of surrounding communities’ livelihoods, fishing for their income.61 Losses in fish supply also pose
+With limited options for managed waste disposal,
+especially those that operate around the subsistence line. If a food security problem in a country where 80% of the $5.5 MILLION
+Mozambique has one of the highest plastic
+unaddressed, terrestrial plastic pollution can lead to longer- population cannot afford a nutritious diet,62 and where IN 2017
+leakage rates in Africa – nearly 10% of plastic
+term socioeconomic fallout from reduced food security and during certain seasons fish is the only accessible source
+waste generated finds its way into the marine
+lower incomes. of protein for coastal communities.63
+environment.59
+WHO PAYS FOR PLASTIC POLLUTION? 27CHAPTER 3
+EQUITABLE SOLUTIONS TO THE PLASTIC CRISIS
+© Shutterstock / WWF
+WHO PAYS FOR PLASTIC POLLUTION? 29CASE STUDY
+© www.naturepl.com / WWF KENYA’S STRUGGLE TO ENFORCE
+PLASTIC POLLUTION REDUCTION
+POLICIES IN THE ABSENCE OF A
+GLOBAL TREATY
+In 2017, Kenya took a bold step in
+the fight against plastic pollution by
+banning single-use plastic bags. This
+move involved stringent penalties, including
+significant fines and imprisonment, for
+consumers and businesses caught using or
+manufacturing plastic bags. While Kenya’s ban
+was initially largely effective, with highways
+once littered with plastic bags becoming clean,69
+a transboundary challenge emerged due to
+illegal waste moving through its borders with
+neighboring countries such as Uganda and
+Tanzania.
+Despite the ban on single-use plastic
+bags within Kenya, illicit trade remained
+rampant along its borders. Traders found
+ways to smuggle single-use plastic bags into the
+country, often hiding them within shipments of
+other plastic materials exempt from the ban, like
+packaging products.70 Kenya’s porous borders
+revealed the true transboundary nature of plastic
+pollution. As these bags infiltrated local markets,
+perpetuating their use and undermining Kenya’s
+commitment to environmental sustainability,
+the people and ecosystems continued to suffer
+the effects of plastic pollution. Six years after the
+ban, colorful single-use plastic bags are piling
+up in the Dadach Boshe dump, with strong
+winds sending them flying into ecosystems and
+farms. Locals have reported the loss of goats
+from the ingestion of plastic bags, which has led
+to swollen stomachs and fatal health issues.70
+The situation was exacerbated by manufacturers
+Seychelles beaches comes from far-off sources, meaning
+Global and binding rules are cope with the volume of plastic waste generated. However, of plastic bags who, although relocating to
+Seychelles bears the burden of pollution for which it is not
+it’s more and more evident that national initiatives have other countries, maintained connections with
+needed to address plastic responsible.68
+inherent limitations and are less efficient and effective Kenya and continued to smuggle their products
+pollution equitably and without global coordination. Many LMICs cannot effectively enforce national across the borders to boost their businesses.
+product regulations without global coordination. In addition, a reluctance to enforce the ban at
+effectively Like Seychelles, Kenya is another example of a country the borders further complicated the situation,
+Despite a 60% increase in national and subnational that turned to national product bans in response to the highlighting the need for broader awareness of
+policies between 2017 and 2022, the total volume unprecedented growth in single-use plastics. However, as the environmental impacts of single-use plastic
+Without global rules, national efforts are not enough of plastic in the ocean has increased by more than highlighted in the example below, without regional and global bags.
+to tackle the escalating plastic pollution crisis – 50%.10 In part, this reflects the transboundary nature of coordination, Kenya has faced challenges enforcing this ban
+although there is a clear upward trajectory in the number of plastic pollution: reducing it in one country does not prevent as it battles illegal plastic inflows.69 The transboundary plastic LOCALS HAVE REPORTED
+national policy initiatives, including regulatory, information, it in others. Many of the plastic items that wash up on trade, as seen along Kenya’s borders, requires coordinated
+and economic-based instruments.9,66 Policymakers in HICs beaches around the world originate from thousands of miles international efforts to establish harmonized regulations for THE LOSS OF GOATS
+and LMICs alike are increasingly encouraged to develop away, and national action plans will not prevent this from plastic production, use and sale, ensuring that illegal trade FROM INGESTION OF
+national action plans, including ambitious goals and targets happening. A notable example of this is Seychelles, which does not undermine national bans. By fostering a sense of
+for addressing the problem through plastic cleanups and implemented bans on single-use plastic bags and straws in shared responsibility among nations, a global treaty would PLASTIC BAGS WHICH
+improvement in waste management and collection systems. 2017.67 Despite reducing national plastic consumption, a promote accountability throughout the entire plastic value LEAD TO SWOLLEN
+For many LICs and SIDS, these measures have been growing burden of plastic from other countries is polluting chain. Stemming from this, the illegal flow of plastic products
+promoted as the primary levers to combat plastic pollution its beaches and marine ecosystems. A recent study led by can be eliminated, with national policies uniformly respected STOMACHS AND FATAL
+and ease pressure on waste management systems that cannot the University of Oxford found that most plastic debris on and enforced. HEALTH ISSUES
+WHO PAYS FOR PLASTIC POLLUTION? 31Action at the global level has been limited, largely its 2019 Plastic Waste Amendment has been instrumental
+focused on voluntary targets. Plastic pollution has in providing LMICs such as Malaysia with a framework to Structural Inequity Proposed Solution
+long been recognized as a global threat. Global action can refuse hazardous imports of plastic waste.
+be traced back several decades to landmark agreements
+However, the absence of binding global obligations
+such as the London Convention on the Prevention of i. Non-plastic-producing LMICs This inequity can only be addressed through a global treaty with binding
+with actionable control measures across the whole
+Marine Pollution, or the Basel Convention on the Control and SIDS have little to no influence obligations that enforce global design regulations aimed at incentivizing
+value chain is undermining this fight.9,74 Efforts
+of Transboundary Movements of Hazardous Wastes and on international plastic product circularity through design and product standards which protect
+to address plastic pollution remain fragmented, and
+their Disposal. While these conventions gained substantial production. High levels of demand and vulnerable communities and ecosystems from severe impacts of plastic
+lack effective coordination across the value chain. While
+international attention and contained mechanisms to review excessive consumption of virgin plastic production. Where possible, production and consumption of problematic
+international agreements such as the Basel and Stockholm
+compliance, more recent policy efforts have tended to operate products globally has spurred record plastics should be significantly reduced. For these global rules to truly
+treaty showcase the potential for international action to
+on a nationally determined or voluntary basis, lacking clear, production of plastic products that are be effective, LMICs, especially LDCs and SIDS, must have a voice in
+promote sound waste management practices, by definition
+measurable targets and legal enforcement mechanisms. designed without consideration for the the decision-making processes. Therefore, the treaty must establish a
+they do not address the root of the plastic crisis, which lies
+According to the Plastic Pollution Policy Inventory,66 a global needs of LMICs and SIDS. multilateral platform with full global representation to ensure the most
+upstream in production and consumption. Consequently,
+database consisting of government documents targeting effective and equitable outcomes.
+global upstream actions such as product bans and phase-outs
+plastic pollution, the 28 international policies created since
+on high-risk plastics, such as single-use items and fishing
+2000 to address plastic pollution have predominantly
+gear, are the only way to reduce the amount of plastic that
+used voluntary, non-binding agreements.9 Consequently, ii. LMICs have limited capacity to While improving waste management systems globally is essential
+ends up mismanaged – conclusively addressing plastic
+signatories are not obligated to implement any agreed-upon manage growing volumes of plastic to reduce leakage, it does not conclusively tackle plastic pollution.
+pollution at the source.
+actions, with no mechanisms in place to ensure accountability waste. LMICs face prohibitive costs to Insufficient environmentally sound waste management infrastructure
+for their commitments. A comprehensive global treaty is essential to expand waste management infrastructure and capacity should only be seen as part of a larger global problem, with
+address the structural inequities in the plastic value
+to cope with current and future flows of more pressing root causes in the production and consumption stages.
+There is clear potential for binding international
+chain and level the playing field for LMICs and
+plastic waste. Without coordinated global action, as well as the means to influence
+action to balance the asymmetries that lead to
+SIDS. Binding global measures with actionable targets,
+waste management decisions of actors outside of national jurisdictions,
+inequities across the plastic value chain in LMICs.
+that include banning avoidable high-risk plastic products,
+LMICs’ actions risk being undermined. Upstream action that limits the
+Recent international environmental treaties have shown
+harmonizing product design rules worldwide and mandatory
+level of plastic production and promotes the design of products that can
+that coordinated, binding global action is possible. Key
+implementation of EPR schemes in all countries around the
+be easily recycled is essential to alleviate the pressure borne by LMICs.
+examples include the Montreal Protocol on Substances
+world hold the most promise to address plastic pollution
+This should include global bans and phase-outs of high-risk problematic
+that Deplete the Ozone Layer (signed in 1987), the Basel
+equitably and effectively at the source. In the face of a
+plastics such as single-use items, fishing gear and microplastics.
+Convention on the Control of Transboundary Movements
+worsening global problem, collaborative global solutions
+Measures should be enforced through binding commitments that
+of Hazardous Wastes and their Disposal (signed in 1989),
+are required to alleviate the inequities faced by LMICs and
+apply to all countries, collectively shouldering the responsibility to
+and the Stockholm Convention on Persistent Organic
+SIDS. A harmonized framework would not only alleviate the
+prevent plastic pollution, while supporting LMICs and SIDS with their
+Pollutants (signed in 2001). Following global commitments
+complexity and inconsistency often associated with diverse
+inequitable burdens. At the same time, globally coordinated upstream
+to ban or significantly limit the use of persistent organic
+national policies and regulations, but it would also promote
+actions must be matched with accelerated efforts in infrastructure and
+pollutants (POPs) through the Stockholm Convention,
+the international cooperation which is essential to ensure
+capacity building, allowing LMICs to leverage the financial and technical
+monitoring indicates that POP concentrations in humans
+successful worldwide implementation and enforcement. The
+resources available on a global level, and thereby mitigate plastic leakage
+and the environment have declined since it was initiated, and
+examples below explain how a new lifecycle approach in
+continue to decline.71 Similarly, the Basel Convention and at a faster pace and expedite a just transition. Given that many LMICs,
+global action can conclusively end these inequities:
+especially SIDS, suffer from transboundary plastic pollution, a global
+treaty with common measures is essential to ensure that all countries are
+able to collaboratively develop their waste management infrastructure to
+meet globally determined standards, leveling the playing field for LMICs,
+and reducing their plastic mismanagement rates.
+iii. There is no mechanism to share The global treaty must enforce accountability on the responsible actors
+accountability for the costs of plastic and provide compensation for the environmental and societal harm
+pollution. LMICs are disproportionately caused. This accountability can be enforced in the form of waste trade
+affected by the human and environmental levies that disincentivize waste exports to LMICs, as well as EPR fees that
+costs of plastic pollution, which are not mandate financial or physical responsibility for end-of-life treatment
+accounted for by those responsible for its or disposal. This ensures that the costs of managing plastic waste are
+production. equitably borne by those who produce and profit from it, rather than
+being shouldered by non-producing LMICs and SIDS. While EPR fees are
+already implemented in many HICs including the USA, EU and Japan,
+they are typically not at full functionality in plastic-producing LMICs
+such as China, and even less so in LICs.75 Finally, when imposing taxes
+or EPR fees, it’s crucial to consider their potential economic implications
+– especially increased commodity prices. To mitigate this, fees must be
+specific to the most harmful plastic products. This targeted approach
+ensures that the responsibility is appropriately distributed and does
+not disproportionately impact consumers, especially those with lower
+incomes.
+© Shutterstock / Kiki Dohmeier / WWF
+WHO PAYS FOR PLASTIC POLLUTION? 33CASE STUDY
+TACKLING PLASTIC POLLUTION: © Andik Hardiyanto / WWF Indonesia.
+INDONESIA MADE A RESOLUTE
+A CASE STUDY OF
+COMMITMENT TO CUT MARINE
+PLASTIC LEAKAGE BY
+70%
+INDONESIA’S CIRCULAR
+INDONESIA
+BY 2025 AND TO ELIMINATE PLASTIC
+ECONOMY INITIATIVES
+POLLUTION ENTIRELY BY 2040
+Recognizing that plastic pollution contributes to carbon
+Indonesia is at the forefront of the battle against by the Indonesia National Plastic Action Partnership
+emissions and greenhouse gasses, improving the quality
+plastic pollution and mismanaged waste. The rapid (NPAP), a multistakeholder platform dedicated to tackling
+of waste management has become an important strategy
+growth of Indonesia’s population, along with rising income plastic pollution and waste. The NPAP unites regional
+in climate change mitigation. Further, the National
+levels, has contributed to a significant increase in plastic governments, government ministries, leading companies,
+Development Planning Agency is focusing on developing
+consumption. Much of this has been met with domestic embassies and other organizations – for example, in early
+a circular economy policy in a low-carbon framework to
+production, with Indonesia mandating that 70% of plastic 2023, Coca-Cola Europacific Partners, Dynapack Asia,
+achieve national development goals. Collectively, these
+products must be produced domestically.78 At the same and its non-profit foundation Mahija Parahita Nusantara,
+measures are expected to prevent 16 million tonnes of
+time, however, its waste management infrastructure has opened Amandina Bumi Nusantara: Indonesia’s first food- The case of Tridi Oasis exemplifies the positive
+plastic from leaking into Indonesia’s oceans and, notably,
+not been able to keep pace with the higher levels of plastic grade plastic recycling facility.81,82 transformations that are achievable through
+create more than 150,000 jobs by 2024. Between 2018
+products that are disposed of as waste. And without a the collective efforts of policy measures and
+In addition to large multistakeholder projects, and 2021, national plastic waste generation already
+cohesive waste management system as well as policy and circular economy initiatives in Indonesia. While
+small-scale circularity initiatives also provide decreased by 28.5%.85 So far, more than 75 cities and
+financial support, landfills have exceeded their capacity, the production of plastic in Indonesia may be seen as
+valuable employment and economic outcomes, provinces have implemented regulations to reduce or ban
+leading to cases where they catch fire, causing public an important pillar of economic development, small-
+alongside environmental protection. One inspiring the use of plastic bags and packaging in shopping centers
+concern. As a result, Indonesia has the world’s second- scale schemes offer significant potential for job creation,
+example is Tridi Oasis, a female-led Indonesian recycling and traditional markets. And between 2018 - 2022,
+highest marine plastic waste emission rates from rivers.79 especially among vulnerable communities and population
+company specializing in the transformation of PET bottles Indonesia reduced plastic waste leakage into the sea by
+And while there is a high level of community engagement cohorts. Tridi Oasis is just one of many examples that
+into recycled PET flakes.83 Its innovative approach enables approximately 36%. However, while progress has been
+and participation, they are generally local in scope and lack highlight the potential of greater circularity while
+the creation of products like food-grade packaging and made, the NPAP only represents one facet of a broader,
+focus more on managing waste rather than reducing it. simultaneously improving livelihoods, reducing plastic
+textiles from mixed plastic products that are traditionally transboundary issue. Global action is vital not only to
+pollution, and promoting economic growth. As Indonesia
+In response to this crisis, Indonesia has embarked difficult to recycle. Through collaborative efforts with local address plastic pollution at its source but also to provide
+and its partners strive to meet their ambitious targets, such
+on an ambitious national action plan. In 2020, and international partners, as well as direct engagement a collaborative platform where nations worldwide can
+success stories serve as beacons of hope and inspiration for
+Indonesia made a commitment to cut marine plastic with local communities, Tridi Oasis has made significant support one another in achieving sustainable economic
+other countries in their fight against plastic pollution.
+leakage by 70% by 2025, and to eliminate plastic strides in advancing the local circular economy. Its growth while safeguarding the environment. Going
+pollution entirely by 2040.80 The national action plan work has not only created more than 120 stable jobs for Unlocking the wider benefits of a circular economy forward, the global treaty must create the conditions for
+laid out a System Change Scenario aimed at reducing the Indonesians, but it has also had a profoundly positive requires global and coordination. National action LMICs to work with other countries and corporations to
+consumption of avoidable plastics by more than 1 million impact on the environment, recycling 250 million plastic to promote circularity has shown promise, enabling capitalize on the opportunities in circularity, leveraging
+tonnes per year and doubling current recycling capacity. bottles in 2021 alone and reducing the need for primary Indonesia to drive its journey toward sustainable economic harmonized design regulations and shared knowledge and
+The delivery of this ambitious action plan is governed plastic production.84 development in the face of a pressing plastic problem. technologies.
+A clearly defined set of global rules can give each i. Plastic pollution is transnational – a shared ii. Protecting the environment through global also promotes the development of new products and
+country the flexibility to decide how to implement its response benefits all countries. Regardless of who rules will not come at the cost of economic opportunities. This enables companies to access new
+obligations, according to its national circumstances is polluting, plastic that leaks into the ocean from one development. As articulated in the Rio Declaration on markets; for example, by developing alternative materials
+and capacities. It’s increasingly clear that a treaty based country will enter global circulation and may end up Environment and Development, sustainable development or exporting recycling/reuse technology to LMICs and
+on national action and voluntary options will only increase damaging coastal and marine ecosystems in other parts and environmental protection are deeply intertwined: one SIDS. This collective commitment to circularity will
+inequity by putting all the burden of implementation on of the world. A recent study estimated that a plastic bottle cannot exist without the other.77 A global binding treaty create a vibrant ecosystem of economic opportunities,
+national measures. National action plans, while useful to discarded into the Mediterranean Sea travels 200km can play a pivotal role in enabling sustainable economic where businesses thrive while contributing to a healthier,
+coordinate and align national measures, cannot be the focus a year.76 Therefore common, coordinated action that development across all countries, ensuring that economic more sustainable world for all. One country that has
+of global action. The purpose of the global treaty is not to eliminates a race to the bottom is essential. Drawing sacrifices are not a necessary consequence. For instance, implemented a portfolio of circular economy initiatives
+detail how states should implement their obligations, but a parallel with global action to protect Earth’s ozone the global treaty can serve as a catalyst for unlocking new is Indonesia, where local businesses and partnerships
+rather, to define global obligations that act as the foundation layer through the 1987 Montreal Protocol, a similar growth opportunities, propelling businesses toward a have created new jobs, spurred innovation and improved
+upon which national action can be built. international framework is urgently needed to combat circular economy model. Expanding a product’s use phase social equity, all while addressing plastic pollution.
+global plastic pollution with a common, comprehensive through reuse models, recyclable materials and durable
+These global measures will deliver benefits to the
+set of regulations that are adhered to by all. designs not only prevents plastic waste generation, but
+people and environment in LMICs and HICs alike.
+WHO PAYS FOR PLASTIC POLLUTION? 35Negotiations on the global treaty to end plastic
+pollution must therefore progress towards common
+© Arnold Mugasha / WWF
+binding rules that target the root causes of plastic
+pollution. WWF calls for targeted global rules to address
+the fundamental drivers of inequity across the plastic
+value chain. A truly global approach is vital to minimize
+the potential for loopholes, foster a sense of collective
+responsibility among nations, and level the playing field.
+HICs must play by the same rules as LMICs, with measures
+applied universally, encompassing every facet of plastic
+across the value chain from its production and distribution
+to its consumption and eventual end-of-life management.
+Crucially, the treaty must give each country flexibility in
+deciding how to implement these rules at a national level so
+that actions can be tailored to suit specific national needs.
+This, along with generous technical and financial support, is
+especially important. Actions must include:
+i. Global bans, phase-outs and strict regulations for
+high-risk plastics: Immediately banning, significantly
+phasing down, and imposing strict regulations on high-
+risk products – particularly single-use plastics, fishing
+equipment and microplastics – is a critical step toward
+addressing the plastic pollution crisis. While stringent
+and immediate bans are appropriately reserved for the
+most harmful plastics, it’s equally vital to consider a
+broader approach. All non-essential plastics and plastic
+products, unless proven to be unproblematic, should be
+systematically phased out or replaced by alternatives with
+demonstrably reduced environmental impacts. A sense of
+urgency surrounding the elimination of high-risk plastics
+at the source is crucial, as these materials are not only
+highly prone to becoming pollutants but also have the
+potential to inflict severe harm on both people and the
+environment. Encouragingly, there are already numerous
+plastic circularity. Establishing these guidelines will be traced and responsibility assigned. At the same time, affected by plastic pollution or the treaty’s measures. To
+more sustainable alternatives to many of these single-
+ensure that the production of necessary plastic items does action against ghost gear can include the establishment establish a sustainable financial framework, the treaty
+use items that are readily available in some markets.
+not exacerbate the plastic crisis, while also leveling the of deposit return schemes. Concerning microplastics, should serve as a vehicle for the creation of funds or
+Development of these alternatives will not only benefit
+playing field for LMICs, who currently bear the brunt of the global treaty must also focus on preventing their financing mechanisms. Funding from corporations can
+new and existing industries, particularly in LMICs, but
+the impacts. leakage into the environment. This involves global bans also be raised through EPR fees and taxes. These funds
+will also drive further technological innovation. Moreover,
+and phaseouts of leakage-prone products, uses and can then be strategically allocated to support countries in
+transitioning to lower impact, circular alternatives iii. A fully accountable lifecycle approach: The scope of
+material compositions, product design requirements, implementing binding measures under the treaty. Beyond
+would alleviate the burden on plastic waste management the global treaty must encompass the full plastics lifecycle,
+and material composition standards to minimize leakage the financial aspect, technical experts, government
+systems in LMICs while also championing a more from production to waste management. It should target
+through practices such as the elimination of microplastics bodies and private sector actors can leverage the global
+responsible and sustainable approach to consumption. the most pressing sources of plastic pollution, which
+in outdoor paint, the installation of appropriate filters platform provided by the treaty to offer valuable technical
+include single-use plastics, fishing gear and microplastics.
+ii. Global product design requirements: It is vital that on washing machines, the development of new tire assistance and capacity-building programmes.
+For each of these, the global treaty must hold the relevant
+all plastic products remaining in circulation are subject materials that reduce abrasion, and the implementation
+stakeholders accountable for their environmental and Most of the world recognizes the urgency of an
+to stringent rules promoting reusability and recyclability. of best practices for managing storm drains. This shift
+socioeconomic impacts of the products that they produce. ambitious treaty that includes these actions – but
+These rules will ensure that they maintain value in the in responsibility is crucial to alleviate the burden on
+This accountability should extend to producers through a democratic decision-making process is still
+economy for as long as possible without needing to be non-producing LMICs. At the same time, changes in the
+the establishment of global requirements and minimum needed. A historic step was taken toward this reality
+disposed of, preventing them from being mismanaged production and consumption of plastic products need to
+criteria for national EPR schemes in all countries, ensuring in March 2022 when United Nations member states
+and ultimately leaking into the environment. To achieve be appropriately managed as part of a just and equitable
+that those who create and profit from plastic products embarked on the development of a global treaty, through
+this ambitious goal, a harmonized set of general and transition, to ensure the benefits are not undone by any
+bear the responsibility for their end-of-life management. the Intergovernmental Negotiating Committee (INC),
+sector-specific global design standards is needed. resulting socioeconomic costs borne by LMICs. Alongside
+Furthermore, global rules on end-of-life management cost aimed at ending plastic pollution. This represents a pivotal
+These standards should be created collaboratively, ensuring gradual transitions, financial and technical
+accountability will serve as a powerful incentive for plastic opportunity to catalyze systemic change and promote equity
+with particular input from LMICs, to ensure that support is vital to support the most vulnerable countries in
+waste collection and reduce reliance on environmentally across the entire plastic value chain. The fact that nations
+plastic products are designed with circularity and realizing these changes.
+harmful practices like informal landfilling and dumping. are coming together to negotiate and draft a treaty of this
+environmentally sound end-of-life management in mind.
+Different measures will need to be taken for different iv. Robust technical and financial mechanisms: To nature is a positive indication of the global commitment
+This means going beyond traditional product design
+plastic product groups. For example, accountability for ensure implementation of the global rules across the to addressing the plastic pollution crisis, serving as a
+and considering the entire lifecycle of these items. The
+discarded fishing gear – or ghost gear – can be ensured whole lifecycle, financial support for LMICs is critical. beacon of hope and a clear indication that a treaty with
+standards should encompass all aspects of product
+through global commitments to mandate appropriate Such support will underpin the ability of these countries significant, positive global impact is indeed feasible. As the
+design, from mandating minimum recycled content
+marking of all fishing gear, so that if these items are lost, to effectively implement the provisions outlined in the international community’s discussions have continued, 140
+inputs and setting ambitious reuse targets to restricting
+neglected or intentionally discarded, their origins can treaty, as well as aid the communities most severely states have already agreed that high-risk plastics should be
+the use of specific polymers and materials that hinder
+WHO PAYS FOR PLASTIC POLLUTION? 3728 INTERNATIONAL POLICIES CREATED SINCE 2000 TO ADDRESS THE
+specific obligations. Such approaches put all the burden on
+PLASTICS PROBLEM HAVE TENDED TO USE VOLUNTARY, NON-BINDING
+individual states, without addressing the global barriers to
+action and implementation. While voluntary actions can
+AGREEMENTS. CONSEQUENTLY, SIGNATORIES ARE NOT OBLIGATED TO
+undoubtedly complement binding global rules, relying on
+them as the key global measures will substantially limit IMPLEMENT AGREED-UPON ACTIONS, WITH NO MECHANISMS IN PLACE TO
+the effectiveness of the treaty. Thus, all negotiators must
+advocate for the strongest and most effective measures to ENSURE ACCOUNTABILITY FOR THEIR COMMITMENTS.
+ensure the global treaty is ambitious and impactful. A treaty
+THE GLOBAL with the strongest options would cut annual mismanaged
+DESPITE A
+plastics by an estimated 90% and primary plastic production
+TREATY MUST
+by 30% by 2040 – significantly reducing pollution, while
+TARGET THE MOST promoting equity and circularity.88 In contrast, without a 60% INCREASE
+global treaty, the business-as-usual scenario results in almost
+PRESSING SOURCES OF
+a 90% increase in annual plastic waste mismanagement and a
+PLASTIC POLLUTION, 66% increase in primary plastic production by 2040.88
+WHICH INCLUDE SINGLE-USE Ensuring equity for all in the long term requires IN NATIONAL AND SUBNATIONAL
+a regime that can gradually strengthen over
+PLASTICS, FISHING GEAR,
+time. Plastic pollution is undeniably a complex issue
+AND MICROPLASTICS. to regulate, reflecting its transboundary nature and the POLICIES BETWEEN 2017 AND 2022,
+deep interdependencies in the plastic value chain. This is
+illustrated by the fact that no single country on the planet
+has managed to eliminate it entirely. In the face of this THE TOTAL VOLUME OF PLASTIC
+uncertainty, a gradual, start-then-strengthen approach is
+required. In practical terms, this entails beginning with a
+banned or phased out, and 145 states have supported global
+framework that can be progressively reinforced over time, IN THE OCEAN HAS
+requirements to ensure circularity.86 Support extends to the
+in terms of continuously developing the control measures,
+public too. In a 2022 survey, 70% of people in 34 countries
+expanding the lists of products and materials subject to
+supported global rules to stop plastic pollution, of which 70%
+each measure, and gradually expanding participation by INCREASED BY
+expressed the need for accountability and consequences for
+onboarding new members. To ensure the success of this
+rule-breaking.87 However, even with a global majority and key
+approach, global measures must incorporate mechanisms
+plastic producing and consuming economies in favor, there
+for monitoring progress and evaluating efforts, as well
+is a looming risk that specific interest groups could disrupt
+as specific procedures to enable the original treaty and
+MORE THAN 50%
+negotiations, potentially leading to delays or interference
+annexes to be amended and protocols added as needed
+in the effort to establish global rules. Therefore, prioritizing
+to respond to emerging challenges. Equally important is
+the common precedent of a democratic decision-making
+the establishment of an inclusive future decision-making
+process over introducing a consensus-based approach is
+system that incorporates the perspectives of marginalized
+essential to prevent the creation of a de facto veto situation,
+communities, civil society and rights-holders, empowers
+where a single country could obstruct decisions. WWF calls
+all member countries to have equal decision-making rights,
+for negotiators to push for an ambitious treaty with a critical
+and prevents vetoing of important decisions by special
+mass of states on board rather than to accept a weak treaty by
+interests. This is vital to overcome the core structural
+consensus.
+inequities that LMICs face, to ensure that global measures
+Now is the time for all countries and negotiators to are enforced and continue to reflect their needs. Therefore,
+dial up their ambition and finalize a global treaty the institutional setups of the treaty, including its governing
+on plastic pollution that is binding in both form body and subsidiary bodies, should reflect this commitment.
+and content. The Zero Draft released by the Chair of Overall, it’s vital to consider the procedures related to the
+the Intergovernmental Negotiating Committee represents treaty’s entry into force, compliance, and potential future
+the transition from general discussions to concrete text amendments. As well as containing a strong structure for
+negotiations and reflects the widespread desire for a robust promoting, supporting and incentivizing implementation and
+treaty with global rules. It also includes many binding compliance, the regime should enable parties to proactively
+obligations that are fundamental in addressing the plastic develop and share new knowledge, as well as ensuring long-
+crisis. However, despite these promising developments, there term participation and accountability.
+is a risk that these global ambitions will be watered down
+toward voluntary and nationally determined actions. This
+is evident in the inclusion of options within the Draft that
+employ substantially weaker language and propose fewer
+WHO PAYS FOR PLASTIC POLLUTION? 39ANNEX: METHODOLOGY
+MODEL CALCULATIONS
+This annex describes the methodology used by the authors are not physical, i.e. these countries do not physically pay
+to estimate the total lifetime cost that 1 kilogram of plastic these costs per kilogram of plastic produced and managed.
+has for HICs and LMICs. This model builds upon WWF’s Instead, these costs are an indication of the disproportionate 1. Market cost of 1 kilogram of primary plastic 3. Unit kilogram cost of direct waste management
+previous work to estimate the minimum lifecycle cost of burdens that plastic imposes on countries with different
+plastic in the Plastics: The Costs to Society, the Environment, national incomes.
+The following inputs were used to estimate the unit The following inputs were used to estimate the unit
+and the Economy report (henceforth referred to as the WWF
+Encompassing various cost dimensions that have been kilogram market cost of primary plastic produced in kilogram waste management cost of the plastic produced
+Plastic Cost report).54 As such, the model only includes the
+adequately documented, the model only incorporates 2019: in 2019:
+components of the plastic lifecycle that were quantifiable in
+cost estimates that are “quantifiable”. Dimensions lacking
+that report. Quantifiable components in this context refer to sufficient data to generate a cost estimate, referred to as a. Average cost of primary plastic per tonne, as estimated a. Data on municipal solid plastic waste management
+the impacts of the plastic lifecycle for which there are peer- “currently unquantifiable costs”, have been excluded from the in the WWF Plastic Cost report by calculating a stages is provided by the Pew Charitable Trusts,
+reviewed publications and sufficient data to enable a “best- model. The sources used for quantifiable cost dimensions rely weighted average cost per tonne based on production collected for their Breaking the Plastic Wave report.8
+guess” estimate. The report also provides an overview of the on the best available data relating to different impacts of the share.54,e This includes formal collection and sorting,i informal
+unquantified costs that are not incorporated into this model. collection and sorting,j disposal mass and cost,k and
+plastic crisis. They often provide monetary estimations based
+The following steps were taken estimate the unit
+recycling (open and closed loop) mass and cost.l Mass
+MODEL OVERVIEW on existing data, albeit with the understanding that these kilogram market cost of primary plastic produced in
+and cost data for these dimensions were categorized
+estimates are “best-guess” approximations.
+2019:
+into eight different geographic archetypes: high-
+This model aims to offer a more comprehensive Given that many impacts of the plastic lifecycle remain b. To convert the cost per tonne into cost per kilogram, income countries (HICs); upper-middle income
+understanding of how the cost of plastic varies among HICs, inadequately documented, the estimate presented by this the average market cost of primary plastic per tonne is countries (UMICs); lower-middle income countries
+upper-middle-income countries (UMICs), lower-middle- model represents the minimum lifetime cost imposed divided by 1000. (LMICs, not to be confused with the umbrella group
+income countries (LMICs, not to be confused with the by plastic produced in 2019 in both HICs and LMICs. low and middle income countries); and low-income
+umbrella group low and middle income countries used in This encompasses everything from upstream production and 2. Unit kilogram cost of lifecycle GHG emissionsf countries (LICs); with each split into urban and rural
+the main report), and low-income countries (LICs). While manufacturing to the downstream total degradation of the classifications.m
+the model outputs are presented as the “monetary costs” of 1 plastic. The model’s approach is outlined in Figure 3 (this is
+The following inputs were used to estimate the unit
+b. Proportion of managed (landfilled, incinerated,
+generic kilogram of plastic in different countries, these costs a copy of Figure 3 in Chapter 2) below.
+kilogram cost of lifecycle GHG emissions (production
+recycled) waste per OECD and non-OECD group
+and end-of-life) from the plastic produced in 2019: is provided by the OECD Global Plastics Outlook
+Figure 3. Overview of the quantifiable and unquantified costs considered to estimate the minimum lifecycle cost of plastic. database.13,n
+a. Total GHG emissions from across the plastic lifecycle
+in 2015 is provided by Zheng et al.89,g The following steps were used to estimate the unit
+The Minimum Lifetime Cost of Plastic (per tonne of plastic produced) kilogram waste management cost of the plastic produced
+b. Cost of 1 tonne of carbon is taken in line with the
+in 2019:
+average price from IPCC based on IAMs used in the
+IPCC SR15 report.90 a. For this model, the respective costs were calculated for
+the 4 income groups: HICs, UMICs, LMICs, and LICs.
+c. Tonnes of CO emissions from production per tonne
+Market Cost of Virgln Plastic Societal Lifetime Cost of Plastic 2
+of plastic produced is estimated from the WWF Plastic b. To calculate the municipal plastic waste management
+(per ton ne of plastic produced) (per tonne of plastic produced )
+Cost report.54 costs per tonne in 2016 for each income group, the
+unit kilogram cost of the different waste management
+d. Tonnes of CO2 emissions from end-of-life per tonne
+stages using the data provided by PEW was summed.
+of plastic produced is estimated from the WWF Plastic
+A weighted average for the landfill, incineration,
+Cost report.54,h
+Managed Waste Costs (per tonne of and recycling costs was constructed based on the
+Costs from production Processes not Mismanaged Waste Costs (per
+plastic produced) The following steps were taken to estimate the unit average proportion of waste in each income group that
+accounted for in the market price (per tonne of plastic produced)
+kilogram cost of lifecycle GHG emissions from the plastic undergoes each of these processes.
+tonne of plastic produced)
+produced in 2019:
+c. To obtain the unit kilogram cost in 2019, the costs
+a. To obtain an estimate of the total amount of COe are inflated from 2018 US$ to 2019 US$ using the US
+2
+released per tonnes of plastic produced across consumer price index.
+production and end-of-life, the respective emissions
+d. To estimate the cost of the portion of a kilogram
+Ecosystem Ecosystem Health per tonne were summed.
+Health GHG costs of plastic that is managed, the cost per tonne is
+Market GHG costs Health Direct GHG costs Service costs Service costs impacts
+price of from impacts of waste from impacts of of Plastic of Plastic from un- of un- b. To calculate the overall estimated cost of GHG multiplied by the proportion of plastic waste that is
+virgin production production mgmt cost waste controlled Pollution Pollution on controlled controlled emissions from the lifecycle of the plastic produced managed in each respective income group.
+plastic plastic
+plastic processes processes for govts mgmt on Marine terrestrial plastic in 2019 per kilogram of plastic, the mass of COe per
+waste waste 2
+ecosystems ecosystems waste tonne is multiplied by the cost of 1 tonne of carbon.
+Upstream Costs Downstream Costs
+Quantifiable costs Currently unquantifiable costs
+WHO PAYS FOR PLASTIC POLLUTION? 41REFERENCES
+MODEL OUTPUT
+4. Unit kilogram lifetime cost of mismanaged plastic waste on The lifetime cost breakdown of a kilogram of plastic for 1. Systemiq (2023). Towards Ending Plastic Pollution 14. Sadan, Z. & De Kock, L. (2022). Plastic Pollution in
+the 4 income groups is shown below. To obtain the average by 2040: 15 Global Policy Interventions for Systems Africa: Identifying policy gaps and opportunities. www.
+marine ecosystem serviceso
+cost for all low- and middle-income countries, a weighted Change. https://www.systemiq.earth/downloads/ wwf.org.za/report/plastic_pollution_policy_in_africa
+average is applied using the proportion of plastic waste that is Systemiq_Towards_Ending_Plastic_Pollution_by_2040.
+15. Center for International Environmental Law. (2017).
+The following inputs were used to estimate the unit mismanaged in UMICs, LMICs and LICs as a proxy. pdf.
+Fueling Plastics: How Fracked Gas, Cheap Oil, and
+kilogram marine ecosystem service lifetime cost of the
+2. O. E. S. Global Plastics Outlook. Global Plastics Outlook Unburnable Coal are Driving the Plastics Boom.
+plastic produced in 2019:
+(database) https://read.oecd-ilibrary.org/environment/
+MODEL LIMITATIONS 16. Verma, R., Vinoda, K. S., Papireddy, M. & Gowda, A.N.S.
+a. Upper and lower bounds for the lifetime cost per global-plastics-outlook_de747aef-en (2022) doi:10.1787/
+(2016). Toxic Pollutants from Plastic Waste – A Review.
+tonne of plastic entering the ocean are estimated from DE747AEF-EN.
+Procedia Environ Sci 35, 701–708.
+the WWF Plastic Cost report.54,p ● Calculations yield a lower-bound minimum estimate as
+3. Landrigan, P. J. et al (2023). The Minderoo-Monaco
+many “currently unquantifiable costs” highlighted in the 17. Kaza, S., Yao, L. C., Bhada-Tata, P. & Van Woerden, F.
+b. Proportion of mismanaged waste per OECD and non- Commission on Plastics and Human Health. Ann Glob
+report have insufficient data (e.g. human health impacts, (2018). What a Waste 2.0: A Global Snapshot of Solid
+OECD group is provided by the OECD Global Plastics Health 89.
+land ecosystem service impacts) which have been omitted Waste Management to 2050. What a Waste 2.0: A
+Outlook database.13,q
+from the model. 4. WHO. Ambient (outdoor) air pollution. https://www. Global Snapshot of Solid Waste Management to 2050.
+The following steps were used estimate the unit kilogram who.int/news-room/fact-sheets/detail/ambient- doi:10.1596/978-1-4648-1329-0.
+● The 1 kilogram of plastic used in the model is a
+marine ecosystem service lifetime cost of the plastic (outdoor)-air-quality-and-health (2022).
+generalization, assumed to be a formless bulk mass that is 18. World Population Review. (2023). Fiji Population 2023.
+produced in 2019:
+averaged over various common types of plastic. 5. Tekman, M B. et al (2022). Impacts of plastic pollution https://worldpopulationreview.com/countries/fiji-
+in the oceans on marine species, biodiversity and population.
+a. To obtain a single lifetime cost per tonne of ● Marine ecosystem cost is the only significant
+ecosystems. https://wwfint.awsassets.panda.org/
+mismanaged plastic waste on marine ecosystem differentiator of costs between HICs and LMICs because 19. United Nations Development Programme (UNDP).
+downloads/wwf_impacts_of_plastic_pollution_on_
+services, the mean of the upper and lower bounds is the other significant costs are unquantifiable. Inclusion of (2023). Turning the Tide on Plastics. https://www.undp.
+biodiversity.pdf.
+taken. these other costs would likely increase the cost difference org/pacific/blog/turning-tide-plastics
+between LMICs and HICs for the same reason that 6. Tearfund (2019). No Time To Waste: Tackling the plastic
+b. To estimate the lifetime cost of the portion of a 20. Lamb, J.B. et al. (2018). Plastic waste associated with
+marine ecosystem costs are higher in LMICs: their waste pollution crisis before it’s too late. https://opendocs.ids.
+kilogram of plastic that is mismanaged, the cost per disease on coral reefs. Science 359, 460–462.
+mismanagement rates are higher. ac.uk/opendocs/handle/20.500.12413/14490.
+tonne is multiplied by the proportion of plastic waste
+21. Reuters. (2018). Coral reefs get sick from plastic waste:
+that is mismanaged in each respective income group. ● The model does not account for the capacity of 7. Elhacham, E., Ben-Uri, L., Grozovski, J., Bar-On, Y. M.
+study. https://www.reuters.com/article/us-environment-
+waste management, so it does not include sunk & Milo, R (2020). Global human-made mass exceeds all
+plastics-idUSKBN1FE2SW.
+costs such as investments already made in waste living biomass. Nature 588, 442–444.
+management infrastructure. 22. World Bank. (2022). Fiji MPO. https://thedocs.
+8. PEW & SYSTEMIQ. (2020).Breaking the Plastic Wave.
+worldbank.org/en/doc/c6aceb75bed03729ef4ff9404dd
+https://www.pewtrusts.org/-/media/assets/2020/10/
+7f125-0500012021/related/mpo-fji.pdf
+breakingtheplasticwave_mainreport.pdf.
+Table SEQ Table \* ARABIC 1. Lifetime costs associated with one kilogram of plastic in HICs and LMICs (low and middle income), 23. Connell, J. (2021). COVID-19 and tourism in Pacific SIDS:
+9. Karasik, R. et al (2020). 20 Years of Government
+with a breakdown of LMICs, into UMICs, LMICs (lower-middle income), and LICs lessons from Fiji, Vanuatu and Samoa? Round Table 110,
+Responses to the Global Plastic Pollution Problem The
+149–158.
+Plastics Policy Inventory. https://nicholasinstitute.
+Low- and
+duke.edu/sites/default/files/publications/20-Years-of- 24. International Union for Conservation of Nature (IUCN).
+High-in- middle-in- Upper mid- Lower-mid-
+come come dle-income dle income Low-income Government-Responses-to-the-Global-Plastic-Pollution- (2023). Gender and Plastics: A review of the links in
+(average) Problem_final_reduced.pdf. select Caribbean and Pacific islands. https://www.iucn.
+org/search?key=plastics
+Mass of plastic mismanaged (kg) 0.05 0.50 0.25 0.43 0.64 10. WWF. (2022) Towards a Treaty to End Plastic Pollution:
+Global Rules to Solve a Global Problem. https://wwfint. 25. Tourism Fiji. (2023). Visitor Arrivals. https://corporate.
+Mass of plastic managed (kg) 0.95 0.50 0.75 0.57 0.36 awsassets.panda.org/downloads/towards_a_treaty_to_ fiji.travel/statistics-and-insights/visitors-arrival
+end_plastic_pollution___final_report.pdf.
+26. International Union for Conservation of Nature (IUCN)
+Market cost (US$) 1.01 1.01 1.01 1.01 1.01 11. Bauer, F. et al (2023). Petrochemicals and climate & Asia Pacific Waste Consultants (APWC). (2023).
+change: Powerful fossil fuel lock-ins and interventions Fiji: Plastic Waste Profile. https://www.iucn.org/
+GHG emissions from production
+0.40 0.40 0.40 0.40 0.40 for transformative change. Environmental and Energy search?key=plastics
+(US$)
+Systems Studies, Lund University.
+27. Meijer, L.J.J., van Emmerik, T., van der Ent, R., Schmidt,
+Managed waste cost ($) 0.49 0.30 0.31 0.29 0.30
+12. Planet Tracker. (2021). Heading Towards a Global C. & Lebreton, L. (2021). More than 1000 rivers account
+Plastic Treaty? https://planet-tracker.org/heading- for 80% of global riverine plastic emissions into the ocean.
+Mismanaged waste cost (US$) 16.90 149.00 76.60 131.69 196.10
+towards-a-global-plastic-treaty/. Sci Adv 7.
+13. OECD Environment Statistics. (2022). Global Plastics 28. Samson, E. (2023). Plastic Pollution affecting Small
+Total cost (US$) 18.80 150.71 78.32 132.71 198.81
+Outlook (database). https://read.oecd-ilibrary.org/ Island Developing States (SIDS). The OECD Forum
+environment/global-plastics-outlook_de747aef-en. Network https://www.oecd-forum.org/posts/plastic-
+HIC multiplierr 1.00 8.41 4.34 7.40 11.06
+doi:10.1787/DE747AEF-EN. pollution-affecting-small-island-developing-states-sids
+WHO PAYS FOR PLASTIC POLLUTION? 4329. UNCTAD. (2020). Global trade in plastics: insights from stream fish by plastic waste in the Brazilian Amazon. 54. WWF. (2021). Plastics: The Costs to Society, the 67. Nature Seychelles. (2022). Plastic-free July – A perfect
+the first life-cycle trade database. https://unctad.org/ Environmental Pollution 266, 115241. Environment and the Economy. https://media.wwf.no/ time to turn the tide on plastic pollution. https://
+system/files/official-document/ser-rp-2020d12_en.pdf assets/attachments/Plastics-the-cost-to-society-the- natureseychelles.org/knowledge-centre/news-and-
+43. World Bank. (2023). Brazil Overview: Development news,
+environment-and-the-economy-WWF-report.pdf stories/874-plastic-free-july-a-perfect-time-to-turn-the-
+30. Eunomia. (2016). Plastics in the Marine Environment. research, data. https://www.worldbank.org/en/country/
+tide-on-plastic-pollution.
+https://www.eunomia.co.uk/reports-tools/plastics-in- brazil/overview#1 55. Organisation for Economic Co-operation and
+the-marine-environment/ Development (OECD). (2016). The Ocean Economy in 68. Vogt-Vincent, N.S. et al. (2023). Sources of marine debris
+44. Alberghini, L., Truant, A., Santonicola, S., Colavita, G. &
+2030. doi:10.1787/9789264251724-EN. for Seychelles and other remote islands in the western
+31. United Nations Environment Programme & United Giaccone, V. (2023). Microplastics in Fish and Fishery
+Indian Ocean. Mar Pollut Bull 187.
+Nations Office for the Coordination of Humanitarian Products and Risks for Human Health: A Review. 56. Environmental Investigation Agency (EIA). (2020).
+Affairs. (2021). X-Press Pearl Maritime Disaster: Sri International Journal of Environmental Research Nothing fishy about it: Meaningful measures on fishing 69. WEF. (2020). Q&A: Kenya’s single-use plastic bag
+Lanka – Report of the UN Environmental Advisory and Public Health vol. 20. Preprint at https://doi. gear at IMO. ban three years on. https://www.weforum.org/
+Mission. org/10.3390/ijerph20010789. agenda/2020/11/q-a-reflecting-on-kenyas-single-use-
+57. Hoguane, A. (2007). Diagnosis of Mozambique Costal
+plastic-bag-ban-three-years-on/
+32. Kaza, S., Yao, L.C., Bhada-Tata, P. & Van Woerden, F. 45. Iriarte, V. & Marmontel, M. (2013). River dolphin (inia Zone . Revista de Gestão Costeira Integrada 7, 69–82.
+(2018). What a Waste 2.0: A Global Snapshot of Solid geoffrensis, sotalia fluviatilis) mortality events attributed 70. Lillian, S. (2023). The toughest plastic bag ban is failing:
+58. IUCN. (2021). Marine Plastic Pollution. https://www.
+Waste Management to 2050. https://openknowledge. to artisanal fisheries in the western Brazilian Amazon. A tale of smugglers, dumps and dying goats. Goats and
+iucn.org/sites/default/files/2022-04/marine_plastic_
+worldbank.org/entities/publication/d3f9d45e-115f-559b- Aquat Mamm 39, 116–124. Soda (NPR) https://www.npr.org/sections/goatsandso
+pollution_issues_brief_nov21.pdf
+b14f-28552410e90a da/2023/08/09/1190211814/the-toughest-plastic-bag-
+46. Ministério das Relações Exteriores. (2023). Declaração
+59. Raes, L., Litulo, C., Pereira, M.A.M. & Manyara, P. (2022). ban-is-failing-a-tale-of-smugglers-dumps-and-dying-goat
+33. Brooks, A., Jambeck, J. & Mozo-Reyes, E. (2020). Presidencial por ocasião da Cúpula da Amazônia – IV
+Marine plastics, fisheries and livelihoods in Mozambique.
+Plastic Waste Management and Leakage in Latin Reunião de Presidentes dos Estados Partes no Tratado 71. United Nations Environment Programme (UNEP).
+https://www.iucn.org/sites/default/files/2022-08/
+America and the Caribbean. https://publications.iadb. de Cooperação Amazônica. https://www.gov.br/mre/ (2023). Effectiveness evaluation of the Stockholm
+marplasticcs_economic_policy_brief_mozambique_final.
+org/publications/english/document/Plastic-Waste- pt-br/canais_atendimento/imprensa/notas-a-imprensa/ Convention on Persistent Organic Pollutants. https://
+pdf
+Management-and-Leakage-in-Latin-America-and-the- declaracao-presidencial-por-ocasiao-da-cupula-da- chm.pops.int/Portals/0/download.aspx?d=UNEP-POPS-
+Caribbean.pdf. doi:http://dx.doi.org/10.18235/0002873. amazonia-2013-iv-reuniao-de-presidentes-dos-estados- 60. World Bank Group. (2018). Communities livelihoods COP.11-19-Add.1.English.pdf
+partes-no-tratado-de-cooperacao-amazonica fisheries: fisheries governance and shared growth in
+34. WEF. (2023). Charted: The key countries that trade 72. Reuters. (2021). Malaysia sends back over 300 containers
+Mozambique. http://documents.worldbank.org/curated/
+in global plastic waste. https://www.weforum.org/ 47. Lin, D. et al. (2020). Microplastics negatively affect of illicit plastic waste. https://www.reuters.com/article/
+en/403651525888008345/Communities-livelihoods-
+agenda/2023/03/charted-the-flow-of-global-plastic- soil fauna but stimulate microbial activity: insights us-malaysia-environment-plastic-idUSKBN2BT1YT
+fisheries-fisheries-governance-and-shared-growth-in-
+waste from a field-based microplastic addition experiment.
+Mozambique 73. Environmental Investigation Agency (EIA). (2021). The
+Proceedings of the Royal Society B 287.
+35. Alencar, M.V. et al. (2023). Advancing plastic pollution Truth Behind Trash.
+61. UNCTAD. (2017). Fishery Exports and the Economic
+hotspotting at the subnational level: Brazil as a case study 48. Monkul, M.M. & Özhan, H.O. (2021). Microplastic
+Development of LDCs: Bangladesh, Cambodia, the 74. University of Portsmouth. (2023). Global Plastics Policy
+in the Global South. Mar Pollut Bull 194, 115382. Contamination in Soils: A Review from Geotechnical
+Comoros, Mozambique, Myanmar and Uganda. https:// Review: Downstream Initiatives. https://plasticspolicy.
+Engineering View. Polymers (Basel) 13.
+36. de Aguiar, L. K. & Manning, L. (2020). The Role of unctad.org/system/files/official-document/aldc2017d2_ port.ac.uk/plastic_cycle/downstream/?_plastic_
+Informal and Semi-Formal Waste Recycling Activities in 49. OECD. (2020). Developing countries and development en.pdf cycle=downstream%2F.
+a Reverse Logistics Model of Alternative Food Networks. co-operation: What is at stake? https://www.oecd.org/
+62. World Food Programme (WFP). (2021). Mozambique 75. Recykal. (2021). Extended Producer Responsibility:
+Food Supply Chains in Cities: Modern Tools for coronavirus/policy-responses/developing-countries-and-
+Country Brief. https://www.wfp.org/countries/ Status around the world. https://recykal.
+Circularity and Sustainability 145–169. doi:10.1007/978- development-co-operation-what-is-at-stake-50e97915/
+mozambique com/2021/07/30/extended-producer-responsibility-
+3-030-34065-0_5/COVER
+50. UN Habitat. (2019). After the tragic landslide that killed status-around-the-world/
+63. Brugere, C. (2014). Study of fisheries and aquaculture
+37. Business Commitment to Recycling (CEMPRE). (2019). 116, Koshe landfill in Addis Ababa is safer. https://
+value chains in Mozambique: How to reduce gender 76. Hatzonikolakis, Y. et al. (2022). Quantifying
+Cempre Review: Selective collection profile. www. unhabitat.org/news/05-jul-2019/after-the-tragic-
+discrimination in the fisheries and aquaculture sectors. Transboundary Plastic Pollution in Marine Protected
+cempre.org.br landslide-that-killed-116-koshe-landfill-in-addis-ababa-
+doi:10.13140/RG.2.1.1121.1128. Areas Across the Mediterranean Sea. Front Mar Sci 8.
+is-safer
+38. Santos, M.E.M. (2022). Labor and Economic
+64. Food and Agriculture Organization of the United Nations 77. UN. (1992). Report of the United Nations Conference on
+Vulnerability of Brazilian Waste Pickers During 51. World Bank. (2022). Behavioral Insights to Reduce Open
+(FAO). (2019). Mozambique – Fishery and Aquaculture Environment and Development.
+the Covid-19 Pandemic. Circular Economy and Waste Burning in Lao PDR.
+Country Profiles. https://www.fao.org/fishery/en/facp/
+Sustainability 1–5. doi:10.1007/S43615-022-00230-5/ 78. Plastics and Rubber Asia. (2013). Indonesia likely to
+52. Sánchez-Triana, E. Environmental Challenges for moz?lang=en.
+METRICS. become Asia’s biggest market for plastic products. http://
+Green Growth and Poverty Reduction: A Country
+65. Agulhas and Somali Current Large Marine Ecosystems plasticsandrubberasia.com/dec2013/leadfeature2.html
+39. Paes, E. da S. et al. (2022). Widespread microplastic Environmental Analysis for the Lao People’s Democratic
+(ASCLME). (2012). National Marine Ecosystem
+pollution in mangrove soils of Todos os Santos Bay, Republic. (2021). https://documents1.worldbank.org/ 79. Jambeck, J.R. et al. (2015). Plastic waste inputs from land
+Diagnostic Analysis (MEDA) Agulhas and Somali
+northern Brazil. Environ Res 210, 112952. curated/en/646361631109058780/pdf/Environmental- into the ocean. Science 347, 768–771.
+Current Large Marine Ecosystems (ASCLME) Project
+Challenges-for-Green-Growth-and-Poverty-Reduction-A-
+40. Gewin, V. (2023). Plastic rocks are threatening wildlife on ASCLME Agulhas and Somali Current Large Marine 80. WEF. (2020). Indonesia unveils action plan to prevent 16
+Country-Environmental-Analysis-for-the-Lao-People-s-
+Brazil’s easternmost island — I’m studying how. Nature Ecosystems Project. https://nairobiconvention. million tonnes of plastic from entering the ocean. https://
+Democratic-Republic.pdf
+620, 238–238. org/clearinghouse/sites/default/files/National%20 www.weforum.org/press/2020/04/indonesia-unveils-
+53. Chatterjee, B. & Fernandes, S. (2019). Plastic waste Marine%20Ecosystem%20Diagnostic%20Analysis%20 action-plan-to-prevent-16-million-tonnes-of-plastic-
+41. Instituto Brasileiro de Geografia e Estatística. (2022).
+flowing into sea major problem in Mumbai. Hindustan %28MEDA%29%20-%20Mozambique.pdf from-entering-the-ocean/.
+Amazônia Legal. https://www.ibge.gov.br/geociencias/
+Times. https://www.hindustantimes.com/india-news/
+cartas-e-mapas/mapas-regionais/15819-amazonia-legal. 66. Duke University Nicholas Institute for Energy. (2023). 81. Amandina Bumi Nusantara. (2023). About Us. https://
+plastic-waste-flowing-into-sea-major-problem-in-
+html?=&t=o-que-e Plastics Policy Inventory. https://nicholasinstitute.duke. amandinabuminusantara.com/about-us
+mumbai/story-X7Kd5TrL46iRzIVQSreYbJ.html
+edu/plastics-policy-inventory/search
+42. Ribeiro-Brasil, D.R.G. et al. (2020). Contamination of
+WHO PAYS FOR PLASTIC POLLUTION? 45ENDNOTES: ADDITIONAL NOTES
+82. Maguire, J. (2023). How CCEP is leading voluntary 89. Zheng, J. & Suh, S. (2019). Strategies to reduce the global a This assumes that a garbage truckload has a maximum of the energy generated, based on94; and expert panel
+action on plastic packaging waste collection and recycling carbon footprint of plastics. Nat Clim Chang 9, 374–378. capacity of 15 tonnes and a plastic waste leakage mass of consensus and incineration costs based on expert panel
+in Indonesia. https://www.cocacolaep.com/media/ 28 Mt into land and water environments.1,91 consensus on data from actual plants. The costs reflect
+90. Intergovernmental Panel on Climate Change (IPCC). (2018).
+news/2022/ccep-leading-voluntatrlastic-packaging- Global Warming of 1.5 oC. https://www.ipcc.ch/sr15/ b This assumes that a 500ml PET plastic water bottle has a the same operating, safety, and environment standards
+waste-collection-and-recycling-in-indonesia/ mass of 10 g and an overall bottle volume of 500 ml, and across all archetypes. Total landfill costs were calculated
+83. Circulate Capital. (2020). Tridi Oasis. https://www. 91. Big Truck Rental. (2022). How Much Trash Can a that an Olympic- sized swimming pool has a volume of 2.5 based on World Bank data and Eunomia data. The costs
+circulatecapital.com/company/tridi-oasis/ Garbage Truck Hold? https://bigtruckrental.com/ million liters. reflect the capital expenditures and annualized operating
+garbage-truck-rental-service/how-much-trash-can-a- expenditures of engineered landfills.
+c Cost calculations are rounded to 2 significant figures
+84. DBS Foundation. (2022). Social Enterprise Spotlight: garbage-truck-hold/
+for visual representation purposes and, as such, the l Net cost per tonne of recycling was calculated using
+Tridi Oasis. https://www.dbs.com/foundation/featured/
+92. Plastics Europe. (2020). Plastics – the Facts 2020: An multipliers differ from those detailed in the annex. recyclate sale prices for different recyclates based on a
+se-spotlight/tridi-oasis
+analysis of European plastics production, demand and composition of high-value plastics (PET, HDPE, and
+d Cost calculations are rounded to 2 significant figures
+85. Muchtar, M. et al. (2023). National Plastic Action waste data. PP) and costs that represent the sum of the capital
+for visual representation purposes and, as such, the
+Partnerships (NPAP): A Multistakeholder Approach to expenditure and the operating expenditure of both
+93. Geyer, R., Jambeck, J.R. & Law, K.L. (2017). Production, multipliers differ from those detailed in the annex.
+Addressing Plastic Pollution in Developing Countries. closed- and open-loop recycling processes. Both capital
+use, and fate of all plastics ever made. Sci Adv 3. e Primary plastic market costs are assumed to be globally
+https://doi.org/10.57405/iges-13061 and operating expenditures for recycling plants were
+equivalent. Average market cost of general primary plastic
+94. Kaza, S., Yao, L.C., Bhada-Tata, P. & Van Woerden, F. based on the experience and knowledge of an expert
+86. WWF-Germany. (2020). Global Plastic is obtained by weighting across PET, HDPE, PP, PS, PVC,
+(2018). What a Waste 2.0: A Global Snapshot of Solid panel and confirmed through interviews. The cost of the
+Navigator. Preprint at https://plasticnavigator. and ‘other’ plastics based on production share.
+Waste Management to 2050. https://openknowledge. recyclate sale process was assumed to be a wash and all
+wwf.de/#/en/policy/?st=0&ch=0&ui-
+worldbank.org/entities/publication/d3f9d45e-115f-559b- f GHG costs are approximated to be equivalent in all recycled waste was assumed to be sold. Furthermore, for
+info=0&ui-mpol=show%3Atrue&info=policy-
+b14f-28552410e90a countries due to a lack of quantifiable data for each simplicity, only the cost of the first waste management
+commitments_1&layers=surface-
+country group. Variations in costs are acknowledged but stage is included (i.e. does not account for costs that
+concentration%7Cpolicy-commitments_1 95. Plastic waste flowing into sea major problem in Mumbai
+have been deemed insignificant compared to other costs, recycled plastic incurs after it is used and becomes waste
+| Latest News India - Hindustan Times. (2017). https://
+87. Ipsos. (2022). Global Attitudes towards Plastic Pollution hence this approximation has been used. GHG costs also again).
+www.hindustantimes.com/india-news/plastic-waste-
+Treaty. do not account for plastic trade and assumes that the m Income classifications are defined by the World Bank.
+flowing-into-sea-major-problem-in-mumbai/story-
+plastic is produced and managed within the same country.
+Urban-rural classifications are defined by the UN. All
+88. W, P. E. & SYSTEMIQ. (2020). Breaking the X7Kd5TrL46iRzIVQSreYbJ.html
+g While these figures do not provide estimates for the use cost data is reported in 2018 US$, so calculated involved
+Plastic Wave. https://www.pewtrusts.org/-/media/
+96. Ethiopia Environmental Protection Agency. (2017). phase of the plastic lifecycle or from mismanaged plastic inflating to 2019 USD using the U.S. Labor Department’s
+assets/2020/10/breakingtheplasticwave_mainreport.pdf
+Annual Report. waste, they are taken as a conservative estimate for GHG Bureau of Labor Statistics’ data on the US consumer price
+emissions from the plastic lifecycle as the data on these index that is 1.018.
+missing components are currently not comprehensive
+n It is approximated that OECD countries correlate to HICs
+enough to provide robust estimates. These figures also do
+and non-OECD countries corelate to LMICs.
+not include the displacement of carbon intensive primary
+o This assumes that the marine pollution remains within
+polymer production by recyclates.
+the jurisdiction of each country and does not account for
+h This assumes that 70% of the 368 million tonnes of plastic
+its transboundary nature. Therefore, it is taken to be a
+produced in 2019 became waste, based on estimates by
+minimum value.
+Geyer et al. and PlasticsEurope Market Research Group
+p Since plastic can take several centuries to degrade in the
+(PEMRG) and Conversio Market & Strategy GmbH.92,93
+ocean and can remain there for thousands of years, plastic
+i PEW assumed that all imported waste was formally
+waste will generate costs for societies and governments
+sorted. Import data was provided only for trade among
+for at least this much time. Therefore, lifetime cost is
+archetypes with no data provided for intra archetype trade
+extrapolated from the 2011 annual cost using an NPV
+and was based on United Nations Comtrade database
+formula with a time horizon of infinity and a discount rate
+for 2018. The sorting costs were prorated for plastics
+of 2%. This estimate assumes that the yearly cost flows
+such that the sorting costs account for only the costs
+remain constant over time even as the plastic degrades
+attributable to plastic waste and are therefore higher
+into microplastics – this is felt to be a reasonable and
+than the sorting of other waste streams, such as organic
+conservative assumption by the marine ecosystem expert.
+waste. Allocation was done to reflect the relatively higher
+This also assumes that the lifetime cost is equivalent to
+volume-to-weight ratio that plastic occupies in a collection
+both HICs and LMICs.
+truck.
+q It is approximated that OECD countries correlate to HICs
+j PEW assumed no informal collection or dumpsite
+and non-OECD countries corelate to LMICs.
+collection in rural archetypes. This was based on input
+r The graphic in Figure 2 uses rounded total cost figures (to
+from the expert panel which said there wasn’t enough
+2 significant figures) and, as such, the multiplier differs
+value/density in the rural waste stream for waste pickers
+from the values presented in this table.
+to profit from collection.
+k Disposal includes incineration and landfilling. Net
+cost per tonne of incineration was calculated using
+incineration revenues that account for the sale price
+WHO PAYS FOR PLASTIC POLLUTION? 47OUR MISSION IS TO CONSERVE
+NATURE AND REDUCE THE
+MOST PRESSING THREATS
+TO THE DIVERSITY OF LIFE
+ON EARTH.
+© Arnold Mugasha / WWF
+© 2023
+Paper 100% recycled
+WWF® and ©1986 Panda Symbol are owned by WWF. All rights reserved.
+WWF, 28 rue Mauverney, 1196 Gland, Switzerland. Tel. +41 22 364 9111
+CH-550.0.128.920-7
+For contact details and further information, please visit our international website
+at wwf.panda.org

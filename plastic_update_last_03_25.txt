@@ -1,0 +1,1605 @@
+rEPort
+Solving PlaStic Pollution
+int
+2019
+through accountability
+Warning: Plastics are polluting
+nature, endangering wildlife and
+taxing natural systems. it is entering
+the food we eat and the air we breathe.contEntS
+call to action ..................................................................... 6
+ExEcutivE SuMMary ............................................................. 8
+acKnoWlEDgEMEntS
+The report was written by Dalberg Advisors, and the team comprised of Wijnand de Wit, Pollution FroM PlaSticS – a thrEat to naturE anD SociEty ......... 12
+Adam Hamilton, Rafaella Scheer, Thomas Stakes, Simon Allan.
+thE root cauSE oF thE ProblEM – a tragEDy oF thE coMMonS ....... 18
+Special thanks to Alona Rivord, a conservationist and a campaigner.
+buSinESS aS uSual – Pollution Will DoublE by 2030 .................... 26
+DalbErg aDviSorS
+Dalberg Advisors is a strategy consulting firm that works to build a more inclusive a SyStEMS aPProach to StoP thiS tragEDy oF thE coMMonS ........ 32
+and sustainable world where all people, everywhere, can reach their fullest potential.
+We partner with and serve communities, governments, and companies providing an
+annEx 1: PlaSticS 101 - What iS thiS MatErial? .......................... 38
+innovative mix of services – advisory, investment, research, analytics, and design – to
+create impact at scale.
+annEx 2: MoDElling MEthoDology ..........................................40
+WWF
+gloSSary ........................................................................... 42
+WWF is one of the world’s largest and most experienced independent conservation
+organizations, with over 5 million supporters and a global network active in more than EnDnotES ........................................................................... 43
+100 countries.
+WWF’s mission is to stop the degradation of the planet’s natural environment and to
+build a future in which humans live in harmony with nature, by conserving the world’s
+biological diversity, ensuring that the use of renewable natural resources is sustainable,
+and promoting the reduction of pollution and wasteful consumption.
+Published in March 2019 by WWF – World Wide Fund For Nature
+(Formerly World Wildlife Fund), Gland, Switzerland.
+Any reproduction in full or in part must mention the title and credit the
+above-mentioned publisher as the copyright owner.
+© Text 2019 WWF
+All rights reserved
+Design: Ender Ergün
+ISBN 978-2-940529-93-3
+WWF International Dalberg
+Avenue du Mont-Blanc Rue de Chantepoulet 7
+1196 Gland, Switzerland 1201 Geneva, Switzerland
+www.panda.org www.Dalberg.com
+FWW
+/ senohC
+/ kcotsrettuhS
+©
+a rEPort For WWF bySolving Plastic Pollution Through Accountability 5
+FWW
+/ yeraC
+hciR
+/ kcotsrettuhS
+©call to action
+WWF’S call For WWF callS on all govErnMEntS to: WWF callS on all coMPaniES anD inDuStriES WWF callS on civil SociEty grouPS to:
+involvED in ProDucing, ProMoting anD
+● Agree to a legally binding international treaty ● Work together with industries and
+collEctivE to eliminate plastic pollution from leaking into SElling PlaStic gooDS to: governments to identify systemic solutions that avoid
+the oceans, thereby significantly contributing to negative environmental and social consequences.
+Sustainable Development Goal 14.1. ● Reduce excessive and unnecessary plastic to
+● Provide the public with mechanisms that
+global prevent it from becoming mismanaged waste or plastic
+● Establish national targets for plastic reduction, empower their voices as advocates.
+pollution.
+recycling and management in line with global treaty
+● Hold accountable international institutions,
+commitments, including transparent reporting ● Commit to sourcing recycled plastics or
+national governments, and private sector
+mechanisms that recognize the trans-boundary nature sustainable plastic alternatives for product
+entities that fail to take action or to work in good faith
+of the problem. packaging.
+in addressing the systemic drivers that perpetuate the
+● Deploy appropriate policy instruments to ● Innovate and seek out sustainable alternatives plastic crisis.
+action incentivize the creation and use of recycled plastics to plastics that promote circular economy models and
+over new plastics, and the innovation of viable do not have severe negative social or environmental
+alternatives to plastics that have smaller environmental impacts. WWF callS on thE Public to:
+footprints.
+● Leverage individual and collective influence to
+● Engage with government representatives to
+● Collaborate with industries and civil society shift industries away from harmful economic models
+ensure that they take action to reduce, recycle and
+groups to ensure a systems-based approach that that endanger wildlife, pollute natural systems, and
+manage plastic waste in a transparent and accountable
+addresses plastic production, consumption, waste create long-term social and environmental problems.
+manner.
+management and recycling as a single system, and
+● Invest in ecologically sound waste management
+Plastic is not inherently bad; it is a man-made invention refrain from individual, fragmented or symbolic policy ● Use your power as consumers and call on
+systems in end-use markets and countries where
+that has generated significant benefits for society. actions. industries to demonstrate leadership through reducing
+plastic waste is imported for disposal.
+Unfortunately, the way industries and governments dependency on single-use and unnecessary plastics
+● Invest in ecologically sound waste management
+have managed plastic, and the way society has converted ● Support the development of legislation and best while investing in environmentally sound alternatives.
+systems domestically and in countries where national
+it into a disposable and single-use convenience, practices to ensure a sector-wide shift and the effective
+plastic waste is exported for disposal, thereby locking ● Reduce your consumption of unnecessary plastics,
+has transformed this innovation into a planetary implementation of government policies.
+in long-term economic social and environmental reuse and recycle what you do use.
+environmental disaster.
+benefits.
+Nearly half of all plastic products littering the world
+● Legislate effective extended producer
+today were created after 2000. This issue is only decades
+responsibility as a policy mechanism for all plastic-
+old, and yet over 75 per cent of all plastic ever produced
+producing sectors to ensure the greater accountability
+is already waste.
+of companies in the collection, reduction, reuse,
+Based on the findings from this study, WWF urges recycling and management of the plastic waste
+governments, industries, and members of the public originating in their trade chains.
+to acknowledge that the current global approach to
+● Implement sufficient monitoring and
+addressing the plastics crisis is failing. The absence
+compliance measures for all policies related to the
+of an effective systemic response—at either the
+production, collection and management of waste by all
+national or international levels—hinders progress,
+stakeholders in the plastic system.
+threatens sustainable economic growth, and has direct
+consequences on the environment, species and people. ● Work at appropriate subnational levels and
+invest in city approaches to establish robust
+While the current trajectory for plastics growth
+management plans and transparent accounting
+shows that the crisis is expanding, we can change
+mechanisms that prevent plastic leakage into
+this with a single approach taken across all by taKing accountability oF our actionS,
+water systems or other mismanaged waste disposal
+sectors: accountability.
+mechanisms.
+anD WorKing togEthEr, WE Will SolvE thE
+PlanEtary ProblEM oF PlaStic.
+6 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 7ExEcutivE
+Since 2000, the world has produced as much Mismanaged waste is a direct result of underdeveloped waste management
+plastic as all the preceding years combined. infrastructure. Effective plastic waste management performance is correlated to
+Production has grown rapidly this century as plastic is the income status of a nation19. This is a major challenge in low and middle-income
+cheap, versatile and reliable1. These traits support the countries, leading to low collection rates and high rates of open dumping and
+SuMMary
+development of disposable plastic products, and almost uncontrolled landfilling. Collection rates are generally higher, but issues remain in
+half of all plastic becomes waste in less than three high-income counties, such as low levels of recycling and preference for landfilling
+years. Most of these throwaways are consumed in high and incinerating plastic waste20. Constraints on waste management capacity create
+and upper-middle income countries. This issue is only challenges for end-users. Failure to properly sort or dispose of plastic leads to waste
+decades old yet already over 75 per cent of all plastic ever being discarded directly into landfills or dumped into nature21. The world’s inability to
+produced is waste2. manage plastic waste results in one-third of plastic, 100 million metric tons of plastic
+waste, becoming land or marine pollution22.
+Due to waste mismanagement, one-third of plastic waste is estimated
+to have entered nature as land, freshwater or marine pollution3. Rapid Closing the loop of plastics is hindered by an unprofitable recycling
+consumption practices generate huge amounts of plastic waste that the world is ill- industry unable to scale, and by limited consumer choices for
+equipped to handle; 37 per cent of plastic waste is currently managed ineffectively. environmentally sound alternatives to plastic. Currently, only 20 per cent
+x3
+Mismanaged plastic waste is a critical concern as it is more likely to become pollution of plastic waste is collected for recycling. In Europe, material loss during recycling
+than waste managed through a controlled waste treatment facility. Mismanaged is almost half of total collected, as much of the plastic collected for recycling cannot
+waste refers to plastic left uncollected, openly dumped, littered, or managed through be recycled for health, safety, or quality and contamination reasons23. Furthermore,
+uncontrolled landfills4. The majority of this mismanaged plastic waste is believed to most secondary plastic materials created from recycled plastic are of inferior quality
+have polluted land-based ecosystems, and 80 per cent of ocean plastics are estimated to co EMiSSionS to virgin plastic, and therefore trade for a lower price. Yet, the scaling of recycling is
+come from land-based sources5. 2 a real possibility by improving the quality issues stemming from high levels of mixed
+and contaminated plastic waste, and by increasing economies of scale. Operating costs
+Plastic has become ubiquitous in nature creating a serious challenge for the carbon DioxiDE
+for recycling ventures are prohibitively high due to waste collection and separation
+natural world, society and the global economy. The planet’s soil, freshwater and EMiSSionS FroM costs, and a limited supply of recyclable plastic24. Environmentally-sound alternatives
+oceans are contaminated with macro, micro and nano-plastics6. Each year, humans and
+to virgin plastics remain sparse, and limited mechanisms are in place to encourage
+incinEration oF
+other animal species are ingesting more and more nano-plastic from food and drinking
+upstream actors to support the development of alternatives25.
+water, with the full effects still unknown7. Plastic pollution kills wildlife, damages PlaSticS May
+natural ecosystems, and contributes to climate change8. Carbon dioxide emissions If business continues as usual, by 2030 the plastic system is expected to
+triPlE by 2030.
+are growing each year from increased production and incineration of waste plastic. double the amount plastic pollution on the planet, with oceans the most
+Plastic production consumes four per cent of total oil and gas demand annually9. The visibly affected. The systemic failures along the plastic trade chain make it cheaper to
+UN Environment Programme (UNEP) estimates the natural capital cost of plastic at discharge plastic into nature than to effectively manage plastic to the end-of-life stage.
+US$8 billion per year, with fisheries, maritime trade and tourism directly and adversely Although existing initiatives to combat plastic pollution are in place in many regions,
+impacted by plastic pollution. It is also estimated that there is four times more plastic they are not enough, as the current plastics system is locked into polluting the planet26.
+pollution on land than in the oceans, suggesting that the total economic impact of Annual ocean plastic leakage will remain above nine million metric tons per year
+plastic pollution is actually much greater. Plastic also has severe human impacts. Local until 2030, because the growth in plastic consumption outstrips the growth in waste
+communities are affected by airborne pollutants from the open burning of plastic, and management capacity. This plastic debris is a threat to wildlife – more than 270 species
+from unregulated waste incineration and recycling, which is a common occurrence in have been harmed by entanglement in discarded fishing gear and other plastic – and
+regions with underdeveloped waste management capacity10,11. 240 species have been recorded living with ingested plastic; this is both a marine health
+and human health issue. Annual waste generation could increase by 41 per cent over
+Plastic pollution comes at a cost that is not carried by all stakeholders
+the next 15 years due to accelerated production of plastics driven by the falling costs of
+that are profiting from plastic production and usage. The plastics life cycle
+production27,28,29. Carbon dioxide emissions from plastic waste management could triple
+does not have a global feedback loop to hold upstream stakeholders accountable for
+by 2030 as other waste treatment infrastructure remains more economically attractive
+their products after the point of sale12. Falling production costs have resulted in the
+than recycling. Unmonitored, an incineration-lead waste-to-energy approach to the
+accelerated production of virgin plastics13, reaching 396 million metric tons in 2016, and
+plastic pollution problem risks creating other pollutant issues for nature and society
+an associated drop in their sale price14. Yet, plastic producers are not held accountable
+beyond carbon dioxideemissions. The likelihood of this outcome is a concern given
+for the negative impacts of production, as the market price of virgin plastic today does
+varied regional environmental regulations and incineration plant performance, coupled
+not represent its full life cycle costs to nature and society15. In the United States, China
+with incineration capacity predicted to grow by 7.5 per cent a year until 2023 in Asia30.
+and Europe, petrochemical production is not deemed sufficiently energy intensive
+and is exempt from carbon regulation16. Manufacturers of products made out of virgin Plastic’s negative externalities are tied to a fragile global waste trade
+plastic, known as plastic converters, have limited responsibility for the impacts of their system that is struggling to adapt to national trade policy reforms. In 2016,
+actions on plastic waste and pollution; these factors are largely ignored during product four per cent of global plastic waste was exported, amounting to roughly 13 million
+design17. Insufficient incentives exist to ensure plastic waste is managed properly, let metric tons, of which G7 countries were the source for nearly 50 per cent of this export
+alone re-captured for recycling or reuse18. waste. China recently increased quality standards for plastic waste imports into the
+8 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 9country resulting in these G7 nations unable to export to China due to their highly mismanaged. The final step to eliminate plastic pollution requires ending open
+contaminated domestic waste31. Given that two-thirds of all plastic waste exports had dumping and uncontrolled landfilling to stop a predicted 54 million metric tons of
+previously arrived in China, further changes to trade patterns could have a significant plastic from being mismanaged.
+impact on plastic pollution. Without China’s waste management system, it is estimated
+All stakeholders in the plastic system must be aligned to the common goal
+that 111 million metric tons of plastic waste would be displaced by 203032. Unless
+of ending plastic pollution and fixing the plastic value chain. This systemic
+plastic exporters heighten their contamination standards, or countries invest in their
+solution can achieve this goal, but bold action from a broad range of stakeholders is
+own recycling capacity, the international plastics trade will remain fragile, and will risk
+needed to implement strategic and tactical interventions. Beyond current initiatives, a
+exacerbating the damage that plastics have on the environment.
+pathway to reach this common goal requires critical action.
+Immediate action is needed to stop the uncontrolled growth of plastic
+pollution, and coordinated initiatives are required to hold each stakeholder
+accountable for resolving the plastics tragedy of the commons. In the
+business as usual scenario, each actor remains unaccountable for ensuring that the
+plastic value chain is sustainable. Current efforts to improve waste management
+capacity across the planet are insufficient to stop a predicted 104 million metric tons of
+plastic at risk of leakage into nature in 2030. The current trajectory for plastic pollution
+results from: consumption patterns that support single-use business models for plastic
+products; waste mismanagement leaking plastic into nature; and a supply chain
+currently producing five times more virgin plastic than recycled plastic.
+104M
+A systems approach, deploying tactical and strategic interventions across
+the plastic life cycle, is needed to create a path to no plastic in nature. To
+stop the growth of plastics, tactics should include building on and reinforcing existing
+MEtric tonS
+initiatives, such as banning problematic single-use plastics, and upgrading national
+waste management plans. At the same time, to tackle underlying issues, a global
+currEnt accountability mechanism should be created featuring a multilateral agreement with
+clear on the ground plans, robust domestic laws, and commercial devices to distribute
+EFFortS to
+responsibility appropriately across the plastic life cycle. Measures should be put in place
+iMProvE WaStE to ensure the global price of plastic reflects its full life cycle cost to nature and society.
+Additionally, consumers must be persuaded to change their behaviours and provided
+ManagEMEnt
+with alternative choices and products that cause plastic pollution.
+caPacity acroSS
+This approach could cut plastic waste generation by 57 per cent and reduce
+thE PlanEt arE virgin plastic production by nearly half, compared with business as usual.
+Phasing out single-use plastics, those that have a one-year lifespan, has the potential
+inSuFFiciEnt to
+lower plastic demand by up to 40 per cent by 2030. Reducing plastic consumption,
+StoP a PrEDictED
+coupled with growing secondary plastic material production, could half virgin plastic
+104 Million production by 2030. Phasing out single-use plastic usage lessens the plastic burden
+placed on the waste system and is estimated to lower plastic waste generation to 188
+MEtric tonS oF
+million metric tons, a 57 per cent reduction from the business as usual scenario.
+PlaStic at riSK
+Eliminating waste mismanagement and reusing plastic can create a plastic
+oF lEaKagE into pollution-free system, and create over a million jobs in plastic recycling and
+remanufacturing. As an alternative to the business as usual scenario, the no plastic
+naturE in 2030.
+in nature scenario calls for developing capacity to recycle 60 per cent of plastic waste,
+or about 113 million metric tons. Cleaner sorting of waste into specific types of plastic,
+coupled with designing products for ease of reuse, would create a consistent volume of
+high-quality plastic waste to support the development of increased recycling capacity.
+Over a million new jobs could be created through recycling and remanufacturing
+plastic33. This job creation potential is dependent on the scale of recycling growth in a
+closed loop plastic system and on operating efficiencies within each plant. Improving
+waste collection rates to 100 per cent would enable all plastic waste to enter a formal
+waste management system stopping an estimate 50 million metric tons from being
+10 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 11
+segamI
+ytteG
+/ pfA
+/ ukusaK
+werdnA
+©
+Boys compete with their handmade boat by plastic waste during the official voyage launch of the dhow made by
+recycled plastic at Lamu Island, northern coast of Kenya. Flipflopi, the worlds first 100 per cent recycled plastic dhow,
+embarked on its 500 km maiden voyage from Lamu, Kenya to Tanzania's Zanzibar, visiting schools, communities and
+government officials, sharing solutions and changing mindsets along the way.40%
+6,000
+incrEaSE in PlaStic
+ProDuction
+by 2030.
+Pollution FroM Since 2000, the plastics industry has
+396 Million
+produced as much plastic as all the
+preceding years combined. The production of
+PlaSticS – 5,000
+virgin plastic has increased 200-fold since 1950,
+MEtric tonS
+and has grown at a rate of 4 per cent a year since
+a thrEat to
+200034. In 2016, the most recent year for which
+data is available, production reached 396 million in 2016, ProDuction rEachED
+metric tons. That is equivalent to 53 kilograms of 396 Million MEtric tonS.
+naturE anD plastic for each person on the planet. Production that iS EquivalEnt to
+of plastic in 2016 resulted in approximately 2
+53 KilograMS oF PlaStic
+billion metric tons of carbon dioxide emissions,
+For Each PErSon
+which accounts for almost 6 per cent of the
+4,000
+SociEty
+year’s total global carbon dioxide emissions35. on thE PlanEt.
+If all predicted plastic production capacity is
+constructed, current production could increase by
+40 per cent by 203036.
+3,000
+/
+1 3 oF PlaStic
+75%
+(100 M MEtric tonS)
+anD 104 M MEtric tonS at riSK oF
+oF all PlaStic EvEr
+lEaKagE into naturE in 2030 ProJEctED
+ProDucED iS WaStE.
+in buSinESS aS uSual ScEnario.
+2,000
+halF oF thE virgin PlaStic
+ProDucED bEtWEEn 1950 anD 2016
+80% haS occurrED SincE 2000.
+oF ocEan PlaSticS arE
+EStiMatED to coME FroM 1,000
+lanD-baSED SourcES.
+Figure 1: Global plastic
+production from 1950 to
+2030(e), in million metric tons
+0
+1950 1960 1970 1980 1990 2000 2016 2030
+12 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 13
+Source: Dalberg analysis, Jambeck & al (2017)Almost half of all plastic is used to create throwaway products that have a dioxide into the atmosphere for every metric ton of incinerated plastic waste40. Only 20
+lifespan of fewer than three years; most of these throwaways are consumed per cent of the planet’s plastic waste is currently collected for recycling. Even if plastic
+in high and upper-middle income countries. Plastic’s low cost and versatility is collected for recycling there is no guarantee that it will be reprocessed into new
+has led to innumerable applications across many industries. The packaging industry is material. For example, less than half of plastic waste collected for recycling in Europe is
+the largest converter of virgin plastics into products and was responsible for converting actually recycled due to high levels of contamination41.
+almost 40 per cent of total plastic produced in 201537. The construction and automotive
+Mismanaged plastic waste is a critical concern because it is more likely
+industries are the second and third largest converters of virgin plastic. Many packaging
+to become pollution than waste managed through a controlled waste
+products are known as single-use plastics, as they are designed to be used only once
+treatment facility. Mismanaged waste refers to plastic left uncollected, openly
+before disposal. Examples include shopping bags, food packaging and beverage bottles.
+dumped into nature, littered, or managed through uncontrolled landfills.
+Most these products are consumed in high income and upper-middle income countries.
+The increasing use of plastic, and the world’s inability to manage plastic
+Rapid consumption practices generate huge amounts of plastic waste that
+waste, results in one-third of plastic waste becoming land or marine
+the world is ill-equipped to handle; 37 per cent of plastic waste is currently
+pollution. An estimated 87 per cent of the plastic that entered a mismanaged waste
+managed ineffectively. Almost 310 million metric tons of plastic waste was
+stream in 2016 was leaked into nature and became plastic pollution42. The majority
+generated in 2016 or the equivalent of over 2,200 plastic water bottles for every human
+of this mismanaged plastic waste, 90 per cent, is believed to have polluted land-based
+on earth, with the level of plastic waste growing at more than 3 per cent per year since
+nature, such as soil and freshwater bodies. The remaining ten per cent has, or is
+201038. However, in 2016, only 63 per cent of plastic waste entered a controlled waste
+expected to, reach the oceans43. Of the plastic waste that reaches the oceans, just one
+treatment stream with a low risk of creating plastic pollution, as shown in Figure 2.
+per cent is estimated to accumulate on the surface44; the rest is thought to be below the
+The most prevalent plastic waste management systems are landfilling, surface or on the ocean floor45.
+incineration, and dumping. In 2016, 39 per cent of plastic waste was sent directly
+Figure 2: Overview of
+to landfills where it requires over 400 years to decompose39. Industrial incineration
+main waste management
+is used to treat 15 per cent of plastic waste, which releases 2.7 metric tons of carbon PlaStic haS bEcoME an ubiquitouS MatErial crEating a SEriouS
+streams for plastic
+challEngE For thE natural WorlD, SociEty anD global EconoMy
+Environmental Impacts
+Entanglement: Wildlife entanglement has been recorded in over 270 different animal
+species, including mammals, reptiles, birds and fish46. Entanglement in plastic debris
+often leads to acute and chronic injury or the death of affected animals. It is estimated
+that a minimum of a thousand marine turtles die every year due to entanglement in
+plastic waste, which includes lost or discarded fishing gear47.
+Ingestion: Ingested plastic is damaging to the health of animals. Records have
+documented more than 240 different animal species ingesting plastic48. These animals
+are often unable to pass the plastic through their digestive systems, resulting in internal
+abrasions, digestive blockages, and death49. Further, toxins from ingested plastic have
+also been shown to harm breeding and impair immune systems. This is of particular
+concern for endangered species with small populations that are exposed to multiple
+stressors in addition to plastic ingestion50.
+Habitat damage: Plastic waste has been found in soils, rivers and oceans where
+it can degrade or destroy wildlife habitats. Microplastic pollution has been shown to
+alter soil conditions, which can impact the health of fauna and increase the likelihood
+of harmful chemical leaching in the soil51. Plastic waste is also accelerating coral
+degradation. Abandoned, lost, or discarded fishing gear can smother fragile reefs, and
+the microbial colonies that form on plastic waste can lead to higher rates of disease in
+corals52.
+Social Impacts
+Plastic pollution has effects on air quality, water systems, and soil conditions. The most
+common direct impacts are related to unregulated plastic waste management, human
+ingestion of micro and nano-plastics, and plastic contamination of soils.
+14 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 15
+etsaw
+deganaM
+Management Description % of 2016 generated
+process plastic waste
+etsaw
+deganam-siM
+• Managed disposal of waste on land with little or
+Controlled no pre-treatment. Site meets requirements for gas
+28 landfill1 monitoring, site compacting and land covering
+• Plastic collected from the waste stream and
+reprocessed into a secondary material2 Recycling 20
+• Combustion of plastic in a controlled and closed
+Industrial industrial process with exhaust gases adhering to 15
+incineration environmental emission regulations
+• Discarded plastic directly on land, freshwater or marine
+Open dumping areas. Alternatively, littering or any form of unregulated
+& other plastic waste management such as open burning 14
+• Absence of control of the disposal operations of
+Uncontrolled plastic and lack of management of the landfill site
+or unspecified
+landfill3 12
+• Unrecovered plastic from the end-user via a waste
+Uncollected collection system and does not enter a formal
+waste 11
+waste treatment process
+saw
+etsaw
+fo
+%36
+saw
+etsaw
+fo
+%73
+deganam
+ylevitceffe
+ta
+dna
+deganam
+ylevitceffeni
+noitullop
+gnimoceb
+fo
+ksir
+Notes: (1) We consider that all landfills on high Income countries are controlled based World Bank data from the “What a Waste 2.0” Report; (2) Not
+accounting for plastic losses during the recovery process; (3) Unless explicitly specified as “controlled” or “sanitary”’ landfills, we consider landfills in
+upper middle, lower middle and low Income countries as uncontrolled or unspecified.
+Source: Dalberg analysis, Jambeck & al (2015), World Bank (2018), SITRA (2018), European Commission (2001)Unregulated plastic waste management: In 2016, 37 per cent of plastic waste Economic Impacts
+$�
+was mismanaged through unregulated waste management processes, including open
+The total economic impact of plastic pollution is not yet known, although most research
+incineration, open dumping, and uncontrolled recycling. These processes, particularly
+so far has focused on the impact on oceans. The UN Environment Programme (UNEP)
+open incineration, release toxic gases, halogens, as well as nitrous and sulphur oxides, £
+� estimates the economic impact of plastic pollution on oceans at US$8 billion per year63.
+all of which can affect air quality53. Open dumping also pollutes nearby aquifers, water
+It is also estimated that there is four times more plastic pollution on land than in the
+bodies, and settlements54. Additionally, plastic-related compounds associated with
+oceans, suggesting that the total economic impact of plastic pollution is actually much
+poorly regulated incineration or open burning have been shown to heighten respiratory
+greater64.
+ailments, increase the risk of heart disease, and damage the human nervous system55.
+Communities located close to inadequately controlled waste management facilities are While our understanding of the total economic impact is still emerging, below we
+particularly at risk56. highlight the existing impact on specific industries.
+Human plastics ingestion: Although humans are highly likely to ingest micro Fisheries: Oceanic plastic pollution reduces both the supply of, and demand for,
+and nano-plastics, the direct health impacts are unknown. Humans can ingest plastic seafood due to animal deaths and concerns that animals have ingested plastic. Plastic
+by consuming foods contaminated with micro and nano-plastics. This is most likely pollution, including abandoned fishing gear, can also clog boat engines leading to
+to occur via seafood, particularly shellfish, mussels and oysters57. There are many disruption of the fishing industry. Costs from the interruption of business due to
+other sources of contamination. A recent study of bottled water found microplastic plastic pollution in the European Union were estimated at 0.9 per cent of total industry
+contamination in 93 per cent of bottles, sourced from 11 different brands across nine revenues, which amounts to €61.7 million per year65.
+countries58.
+Maritime trade: Commercial shipping vessels are also extremely sensitive to
+Soil and water contamination: Microplastics released during clothes washing collisions with plastic pollution, as damage to the vessel could endanger human lives.
+and nano-plastics used in cosmetics products can accumulate in wastewater systems. The Asia-Pacific Economic Cooperation (APEC) estimated the cost of litter damage to
+Wastewater treatment processes remove many of these plastic particles as a sewage commercial shipping at US$297 million per year66.
+sludge byproduct59. This sludge is often used as field fertilizer causing several thousand
+Tourism: Plastic pollution can reduce income and increase costs in the tourism
+metric tons of microplastics to end up in soils each year60. Wastewater treatment plants,
+industry. For example, plastic pollution has led to reduced tourist numbers in Hawaii67,
+however, are currently unable to remove all plastic particles from wastewater before it is
+the Maldives68 and Korea69. Further, removing this plastic pollution imposes additional
+released back into the environment61 or municipal water systems62.
+costs for governments and businesses. The French city of Nice, for instance, spends €2
+million each year to keep municipal beaches clean70.
+thE Full EFFEctS oF MicroPlaSticS on thE natural WorlD anD
+SociEty arE Still unKnoWn
+Many knowledge gaps on the impacts of plastic pollution still exist including
+the economic impact of land-based pollution and the effects of micro-plastic
+ingestion on humans and other animal species. Further research is crucial to
+fully understanding the risks associated with plastic pollution. The findings of the
+World Health Organization’s recently announced review into the effects of the
+microplastics in drinking water will be an important step toward understanding
+the health risks of prolonged exposure and long-term ingestion of plastics71.
+Despite limited knowledge of plastic ingestion on human health, the harmful
+health effects of many additives used in plastic production are well documented.
+BPA, phthalates, and some plastic flame retardants have been shown to
+contain substances that, with sufficient exposure, can cause birth defects
+and development disorders72. These findings led the USDA Food and Safety
+Inspection Service to recommend to the public that several types of plastics
+should not be heated73. Additionally, plastics released into the environment
+absorb high levels of organic contaminants, potentially making them particularly
+toxic when ingested74. Further research into the health effects of ingestion is
+urgently needed.
+16 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 17thE root cauSE Plastic pollution comes at a cost that is not 1. Plastic production
+carried by the stakeholders that are profiting
+Falling production costs have resulted in the accelerated production of
+from plastic production and usage.
+oF thE ProblEM – virgin plastics, reaching 396 million metric tons in 2016, and an associated
+The plastics life cycle currently comprises five key drop in their sale price. The cost of raw materials used to produce plastic, such
+steps, as seen in Figure 3. Each step is driven by, as natural gas and oil, have declined by almost half over the last decade77. U.S. liquid
+a tragEDy and influences, key stakeholders such as producers, natural gas (LNG) acts as catalyst for changes in the wider energy market78. Due to
+plastic converters, end users, governments, and increasing cheap U.S. exports, LNG in Europe and China (the world’s largest plastic
+waste management actors*. Much like other forms of producers) shifted toward a period of lower prices79. As a result of low raw material
+pollution, the design of this system does not hold these costs, producing virgin plastic has become increasingly profitable for the petrochemical
+oF thE
+actors accountable for the negative consequences of industry. This contributes to a plastics system that favours virgin plastic over secondary
+their actions75. The system’s lack of accountability has recycled plastic, which is more expensive and laborious to produce.
+contributed to the current situation of unsustainable
+Plastic producers are not held accountable for the negative impacts of
+plastics production and increasing plastic pollution76.
+coMMonS production as the market price of virgin plastic today does not represent
+The lack of accountability in the system results its full life cycle costs to nature and society. The regulatory incentives currently
+in one-third of all plastics waste generated, or in place to curtail virgin plastic production are limited. For example, petrochemical
+100 million metric tons of plastic waste, polluting companies located in the U.S., China and Europe do not currently pay for the carbon
+nature each year. Plastic pollution and carbon dioxide dioxide emissions resulting from virgin plastic production80. Emissions trading schemes
+emissions are a trans-boundary issue, as their impacts exist in Europe81 and more recently in China82, but petrochemical production is exempt
+are experienced globally. The following section details the from carbon emission caps. Unlike aluminium, steel and cardboard production, plastic
+failures at each stage in the plastics life cycle and illustrates how these failures lead to a production is not deemed sufficiently energy intensive to require the purchasing of
+system that leaks a third of all plastic waste into nature. carbon allowances83.
+2. Plastic usage
+Plastic converters, manufactures of products made out of virgin plastic,
+* See Glossary for a more detailed explanation of each stakeholder and its role within the plastics life cycle.
+have limited responsibility for the downstream impacts of their actions
+Figure 4: The five causing a prevalence of single-use plastic business models. The rate of plastic
+Figure 3: Overview of the
+segments of the plastic life consumption has grown by more than 25 per cent since 2010. Plastic products often
+plastic life cycle
+cycle, (million metric tons, have a complex blend of additional materials that reduce the costs of production84.
+2016) However, this also reduces the recycling potential of these mixed material products
+1 2 3 4 5
+Plastic Plastic Waste Waste Secondary
+Production Usage Collection Treatment Markets
+1 2 3 4 5
+Plastic Plastic Waste Second.
+Prod. Usage Collection Waste Treatment Markets
+• Manufacturing • Use of plastic • Recovering • Treatment of • Reuse of plastic
+of virgin plastic from conversion disposed plastic sorted plastic within an economy
+78%
+from fossil fuel of material into waste from end- waste through after reprocessing
+chemicals by specific products users and sorting various methods waste into a 20%
+431
+Description a process of until disposal of waste into various such as landfilling, secondary
+polymerization or product as waste streams for incineration, material Secondary 35
+polycondenzation by the end-user treatment recycling and 121 In Europe, less than 60% of
+plastic waste collected is recycled.
+dumping 396
+Over 40% is lost in processes.
+35
+310 85
+Virgin 275
+• Petrochemical • Plastic converters1 • End customers • Local and national • Plastic recyclers 38
+companies authorities 47
+• End customers • Local or national • Plastic converters
+43
+• Oil & gas (individual, authorities • Regulatory bodies
+Keystake companies institutional, and 62
+• Waste • Plastic producers
+holders commercial)
+management • Waste management Plastic Plastic Generated Uncollected Collected Controlled Uncontrolled Incinerated2 O pen Recycled
+companies production still in use waste waste waste landfills landfills1 dump1
+companies
+• Plastic converters
+• Plastic converters Recirculation of secondary
+materials back into system
+Notes: (1) Manufacturers of plastic products in all plastic markets (e.g., packaging, building and construction, transport) that convert virgin plastic
+into a specific products for use within the economy. These plastic products can be combined with other non-plastic materials during the conversion Notes: (1) Plastic at risk of being openly burnt; (2) Controlled incineration in plants only; (3) Manufacturers of plastic products in all plastic markets
+process. (e.g., packaging, building and construction, transport) by converting virgin plastic into a specific plastic item
+Source: Dalberg analysis, Jambeck & al (2014), World Bank (2018), SITRA (2018) Source: Dalberg analysis, Jambeck & al (2014), World Bank (2018), SITRA (2018)
+18 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 19by introducing impurities and contaminants and increasing the sorting and cleaning Collection rates are generally higher, but issues remain in high-income
+costs85. As result, more than 40 per cent of plastic waste collected for recycling cannot counties. Collection rates are above 95 per cent in most high-income countries, but
+be profitability recycled, and is instead managed through incineration and landfilling86. rates are often lower in rural areas as waste collection systems are not modernized in
+line with urban environments93. Unless waste management systems improve across
+Plastic converters do not design resource-efficient products that enable
+the globe, as the rate of waste generation continues to grow, the amount of uncollected
+effective end-of-life plastic waste management. Decisions taken by plastic
+waste and resulting plastic pollution is certain to rise.
+converters directly affect the price competitiveness and quality of secondary recycled
+plastic. This results in an abundance of high quality, low cost virgin plastic products. End-users face challenges properly sorting and disposing of plastic waste,
+Downstream waste management companies unfairly carry the financial burden of which leads to waste being discarded directly to landfills or dumped into
+the decisions made by plastic converters87. Due to design and material choices of nature. Communities in low and middle-income countries often need to travel many
+converters, the cost of plastic waste management increases, and the quality of secondary kilometres from their homes to dispose of waste in a central container or collection
+materials decreases88. point where it is picked up by their municipality94. End-users are often unaware of the
+importance of effective separation and waste disposal, which often results in substantial
+The plastics life cycle does not have a global feedback loop to hold upstream
+littering, particularly in urban centres95.
+stakeholders accountable for their products after the point of sale89. While
+policies exist such as extended producer responsibility in some OECD countries, many 4. Waste treatment
+regions with high rates of mismanaged plastic waste have yet to implement similar
+Mismanaged waste is a direct cause of plastic pollution. While the
+programs90. As of yet, there is no universal policy, governance mechanism, or regulatory
+mismanagement of waste exists in most regions, it is greatest in low and middle-
+body to ensure transparency and accountability of upstream actors, which limits the
+income countries as a result of inadequate waste management infrastructure (see
+ability to generate systemic change in the plastics life cycle.
+Figure 6). In countries with limited recycling capacity and fewer effective end-of-life
+3. Waste collection waste management systems, plastic waste is far more likely to end up in inadequately
+controlled landfills or open dumps96. Without improvements to waste management
+Uncollected plastic waste often becomes plastic pollution91. In 2016, 11 per
+systems, the global volume of plastic pollution is set to increase rapidly.
+cent of plastic waste generated went uncollected, the main causes being underdeveloped
+waste management infrastructure and barriers that make it difficult for end-users to Scaling recycling capacity remains unprofitable and challenging due to the
+sort and dispose of their waste. The ability of companies to effectively sort and manage risky business model. In 2016, less than a 20 per cent of plastic waste was recycled97.
+plastic waste varies by country and is negatively impacted by the design decisions of In Europe, a continent with some of highest recycling rates, plastic recycling economics
+upstream plastic converters. remain unprofitable. Operating costs are estimated to be €924 per metric ton to recycle
+plastic, which is significantly less than the average selling price of secondary plastic
+Underdeveloped waste management infrastructure is a major challenge in
+material, €540 per metric ton98. Currently, landfilling and incineration are a more
+low and middle-income countries, and it leads to low collection rates. There
+widely utilized form of waste treatment than recycling across all income groups, as
+is limited investment in waste management infrastructure in low and middle-income
+seen in Figure 8. A landfill or an incineration plant earns revenue for the storage and
+countries amid the many competing development priorities. Low-income countries
+treatment of waste99. Whereas recycling plants earn an income almost exclusively from
+invest three times less into waste management systems than in high-income countries92.
+the sale of the recycled material they produce100. Landfill and incinerator business
+In 2016, the average collection rate in low-income countries was below 50 per cent.
+models are based on a steady supply of raw waste. Plastic recyclers, in contrast, depend
+Figure 5: Share of plastic
+309 35
+waste generated and Figure 6: Share of plastic
+6%
+uncollected by income waste treatment by 8%
+16% 4%
+group, (% 2016; million income group 11% 6%
+31% 12%
+metric tons in bubbles)
+2% 7%
+20% 33%
+16% 25%
+41% 28%
+35%
+43% 24% 48% 84%
+40% 1%
+47% High income Upper middle income Lower middle income Low income
+12%
+Modern waste Waste management treatments
+management treatments with high leakage risks
+Share of waste generated Share of uncollected waste
+Waste collected for recycling Waste in inadequately controlled landfills
+High income Low income Lower middle income Upper middle income
+Waste incinerated Waste in open dump
+Source: Dalberg analysis, Jambeck & al (2014), World Bank (2018), SITRA (2018) Waste in controlled landfills
+20 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 21EFFEctivE PlaStic WaStE ManagEMEnt PErForMancE iS corrElatED Figure 7: Country income status comparison by kilograms of plastic waste generated per person, mismanaged
+plastic waste at risk of pollution, and plastic recycling rates (2016)
+to thE incoME StatuS oF a nation
+% weighted average recycling rate
+High income countries produce ten times more waste per person than low income countries, as shown in Figure 7.
+100
+Over half the plastic waste in 2016 came from high income countries and over a third from upper-middle income
+countries. However, high income countries have lower waste mismanagement rates, between five per cent and 10 80
+per cent, compared to higher rates other regions. High income countries also export between 10 per cent and 25 per
+cent of their waste, making their capacity to manage waste sensitive to global trade dynamics. Thus, these rates of 60
+mismanagement in high income countries may be underreported as their data assumes all export waste is effectively High income
+treated in the importer country101. 40
+118 Upper middle income
+Plastic pollution and carbon dioxide emissions are a transboundary issue, as their impacts are experienced globally,
+30 43 Lower middle income
+but it is the consumption habits of high-income countries that are driving plastic production. In 2016, carbon dioxide
+17
+emissions due to plastic consumption was four times higher per kilogram of plastic produced in Italy than in Senegal, 11
+0
+as seen in Figure 8. Reducing the consumption of virgin plastics in high-income countries is, therefore, an important Low income
+step in reducing the carbon footprint of the global plastics life cycle. -20
+-10 0 10 20 30 40 50 60 70 80 90 100
+As lower middle and low-income countries continue to develop, their rates of plastic waste generation are expected
+% portion of mismanaged waste* at risk of becoming pollution
+to increase from 11 kilograms toward the 118 kilograms of plastic waste generated per person in high income
+* Mismanaged plastic waste includes all uncollected plastic waste and waste disposed in inadequately managed landfills or open dumps
+countries. As a result, larger and larger volumes of global plastic waste will need to be disposed of through plastic
+Source: Dalberg Analysis, World Bank “What a Waste 2018” database; UN Basel Convention (2002); SITRA (2018); Plastics Europe (2017)
+waste management systems. Despite middle to low-income countries producing less plastic waste than high income
+countries, underdeveloped waste management infrastructure leads to higher rates of mismanaged waste. In 2016,
+Figure 8: Deep dive into 1 kilogram of plastic waste in different countries
+over 76 per cent of total plastic waste in low-income countries was mismanaged. Efforts are being made to improve
+waste management infrastructure. In Sub-Saharan Africa there is a large focus on increasing collection coverage and
+Waste Collected waste treatment Second.
+providing suitable final disposal options102. However, challenges with planning, regulation and financing remain. Plastic Usage Collection excluding recycling Markets
+A typical Produces 1kg ...emitting For each kg of ... of which... ...resulting in... For each kg of
+citizen in of plastic from plastic waste, plastic waste...
+waste in production up to...
+0.4
+0.7 0.2
+0.6 0.1kg 0.3
+Italy
+0.3 0.2
+0.9
+0.6
+0.3kg 0.1
+Brasil
+0.4
+0.2 0.4 ̴
+1kg ˂ 0.1
+Indonesia
+0.2
+0.1 0.2 0.0 ̴ 1kg 0.0
+Senegal
+days kgs of CO kgs are kgs are kgs are being are collected for
+2 per day to collected disposed inadequately mismanaged recycling
+meet demand in landfills disposed and at risk of
+waste2 entering nature3
+Source: (1) Extrapolation based on figures for LDPE. Production of 1 kg of LDPE requires the equivalent of about 2 kg of oil (raw material and
+energy). (2) Disposed in inadequately controlled landfills or in open dumps; (3) Excludes plastic waste arising from littering and assumes all exported
+waste is correctly treated in importer country
+22 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 23
+segamI
+ytteG
+aiv
+tekcoRthgiL
+/ dasA
+.M.K
+©
+2 3 4 5
+Plastic waste is burning at the side of Burigonga River in Kamrangirchar, Bangladesh.on largely unreliable supplies of separated waste. Recycling businesses also exposed to bottles in Tanzania110. Current estimates of Tanzanian plastic waste mismanagement are
+material losses during the recycling process, and the low quality and low selling price above 90 per cent111. Compared to glass, plastic does not have a circular deposit recovery
+of the secondary material they produce103. The profitability of recycling is affected by system112. This corporate decision is expected to cause higher plastic consumption,
+changes to any of these parameters, which are currently beyond the control of recycling to increase the amount of pollution generated, and to disrupt the glass circular value
+businesses themselves. chain.
+Recycling operating costs are prohibitively high due to high collection Without systemic change to the plastic life cycle, the current plastic
+and separation costs, and a limited supply of recyclable plastic. Collecting pollution crisis risks spiralling out of control. The plastics industry has
+and sorting is a time consuming and labour-intensive process due to the high levels produced more plastics since 2000 than all the preceding years combined. Over 75 per
+of mixed and contaminated plastic waste. Together, collecting and sorting constitute cent of this plastic is already waste. In fact, a third of this plastic waste is estimated to
+approximately 40 per cent of recycling costs104. In many cases, the inclusion of different have become plastic pollution due mismanaged waste management processes. As result,
+materials or harmful substances to virgin plastic products means that the plastic waste plastic has contaminated the planet’s soils, freshwater bodies and oceans. Additionally,
+cannot be recycled for health, safety, or quality control reasons105. humans are ingesting more plastic from their food and drinking water, and carbon
+dioxide emissions from plastic production and incineration are growing each year. To
+5. Secondary markets
+reverse this tragedy of the commons, the plastic life cycle needs urgent systemic change.
+Secondary plastic materials are of an inferior quality than virgin plastic,
+and therefore trade for a lower price. Due to its lower quality, recycled plastic
+has more limited reuse applications, reducing its demand, its price, and therefore the
+revenues of recycling companies. Secondary recycled plastic can trade for as little as a
+third of the price of the virgin plastic106.
+There are limited mechanisms in place to encourage upstream actors to
+support the development of environmentally sound alternatives to virgin
+plastics107. Secondary materials, unlike virgin plastics, carry the cost and consequences
+of poor upstream product design and weak waste management infrastructure. However,
+there are currently a lack of incentives in many regions to improve the costs, technical
+capabilities, and quality of secondary materials and other alternatives108.
+The failures of the current plastic system make it cheaper to discharge
+plastic into nature than to effectively managing plastic to the end-of-life
+stage. Since these economics are true for all actors in many locations around the world,
+the current plastics system is locked into polluting the planet109. In this broken system,
+decisions taken by upstream stakeholders, like multinational corporations, can have
+Figure 9: Summary of profound deleterious effects on the scale of global plastic pollution. For example, in
+failures across the plastic 2015, a leading global beverage company changed its packaging from glass to plastic
+system driving plastic
+pollution
+1 2 3 4 5
+Lifecycle Plastic Plastic Waste Waste Secondary
+Production Usage Collection Treatment Markets
+Price of plastic Cheap plastic Low collection Low recycling Inferior quality
+System
+excludes negative results in rates and limited rates and and low value
+Failures
+consequences to prevalence waste sorting in high levels of secondary material
+nature and society of single-use many regions mismanaged
+business models waste treatment
+Outcome
+Seal pup choking on plastic fishing line.
+24 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 25
+segamI
+ytteG
+/ bmaL
+eimaJ
+©
+onE-thirD
+oF PlaStic WaStE bEcoMES
+PlaStic PollutionbuSinESS aS uSual – The plastic system is expected to double plastic Annual waste generation could increase by 41 per cent over the next 15
+pollution by 2030, with oceans the most visible years due to accelerated production of plastics driven by the falling costs of
+affected by this pollution. Within the next 15 years, production. With business continuing as usual, plastic waste generation is to expected
+Pollution
+the current plastic life cycle is expected to result in increase by 128 million metric tons, and plastic consumption will continue to grow at
+almost double the amount of plastic accumulated in the a recent rate of above three per cent. Most plastic is made from byproducts of natural
+ocean between 1950 and 2015. Ocean plastic pollution gas exploration or crude oil refinement, and plastic production capacity is expected
+could reach 300 million metric tons by 2030, based on to increase given supply surplus over the coming years from additional Liquefied
+Will DoublE
+current population growth forecasts, GDP per capita Natural Gas capacity in the U.S.114. On its current trajectory, China could consume 90
+projections, and current plastic waste generation per per cent more crude oil in the production of petrochemicals by 2030 than in 2015115.
+capita. This is enough waste to make the equivalent Additionally, UK multinational chemical company INEOS is planning the first major
+by 2030 of 11 trillion 500ml plastic bottles.* Annex 2 provides investments in European chemicals capacity in over 20 years by expanding two
+more detail on the methodology used for this projection. ethylene facilities and constructing a new propylene production plant116. If all predicted
+Furthermore, land-based pollution could be much plastic production capacity is constructed, it may lock in an expansion of virgin plastic
+higher by 2030 given that recent evidence suggests production for decades117. Driven by the growth in consumption, reliance on virgin
+there is potentially four times more plastic in terrestrial plastic remains analogous to today as shown in Figure 11.
+ecosystems than in the oceans113.
+Carbon dioxide emissions from plastic waste management could triple by
+Annual ocean plastic leakage will remain above nine million metric tons 2030 as other waste treatment infrastructure remains more economically
+per year until 2030 because the growth in plastic consumption outstrips attractive than recycling. Over 350 million metric tons of carbon dioxide could
+the growth in waste management capacity. The plastic system is producing waste be emitted in 2030 by continuing to pursue a waste-to-energy (WtE) incineration
+faster than it can be managed. If business continues as usual, improvements to waste approach for dealing with plastic waste. Global incineration capacity may continue to
+management capacity are unlikely to stop plastic leakage into nature. The growth of total grow faster than recycling given the lower risk “pay as you store” waste management
+plastic waste from uncontrolled consumption counteracts the net improvements in waste business model and the current financial support mechanisms for WtE plants118.
+management capacity, resulting in a small reduction in mismanaged plastic as seen in
+Unmonitored, an incineration lead WtE solution to the plastic pollution
+Figure 10. In absolute terms, mismanaged waste is expected to decrease from 115 million
+problem risks creating other pollutant issues for nature and society
+metric tons to 104 million metric tons over the next 15 years. As a result, plastic leakage
+beyond carbon dioxideemissions. Furthermore, additional health and safety
+Figure 10: Plastic leakage will remain similar to current levels. Over nine million metric tons of plastic - equivalent
+concerns for local communities are raised by pursing this path, given varied regional
+consequences from plastic to around 1.4 million 500ml plastic bottles leaking into the ocean every minute.
+environmental regulations and incineration plant performance. Asia is expected to be
+growth in the business as
+Figure 11: Projection of the fastest growing region for incineration capacity until 2023, with annual growth of
+usual scenario, (million 1 * 2 S .7 e e g r G a l m os s s . a C ry a . l c M u a la s t s io o n f b p a la s s e t d ic o p n o 9 llu 0 t , i 0 o 0 n 0 w s a e s a t c in o g n v c e a r p te a d c i i t n y t o fo e o q tb u a iv ll a s le ta n d t iu n m um w b i e th r o vo f l a u m st e a n o d f a 4 r , d 0 0 5 0 0 , 0 0 m 00 l m PE 3. T 1 p m la 3 s is ti c e q b u o a tt l l e to , w 1 i , t 0 h 0 a 0 m litr a e s s s . of plastic life cycle 2030, 7.5 per cent119. Incineration capacity in China has doubled since 2012, with 28 plants
+metric tons, 2030)
+(Million metric tons, BAU in operation, and capacity growth is expected due to increasing waste generation and
+scenario)
+2016 waste generation Uncollected waste Recycled
+438 186
+Waste growth by 2030 Uncontrolled landfills Incinerated2
+1 2 3 4 5
+2016 waste treatment Open dump1 Plastic Plastic Waste Second.
+capacity Prod. Usage Collection Waste Treatment Markets
++41% 128
+78%
+CO emissions 2016 2030
+2
+may triple by 2030 624 186
+30
+148 given current growth Secondary 35 27%
+rates of incineration
+55 capacity 163 438 50
+388 77
+310
+Net waste 396 34
+140
+93 treatment capacity
+Virgin
+104 improvements are 310 20
+20 insufficient to stop 254 117
+plastic leakage due
+34
+to expected growth of
+50 waste generation Plastic Plastic Generated Uncollected Collected Controlled Uncontrolled Incinerated2 Open Recycled
+production still in use waste waste waste landfills landfills1 dump1
+Generated waste Existing waste Net growth in Mismanaged waste
+in 2030 treatment capacity waste treatment in 2030
+from 2016 capacity by 2030 Recirculation of secondary materials back into system
+Notes: (1) Plastic at risk of being openly burnt; (2) Controlled incineration in plants only Notes: (1) Plastic at risk of being openly burnt; (2) Controlled incineration in plants only
+Source: Dalberg analysis, Jambeck & al (2014), World Bank (2018) Source: Dalberg analysis, Jambeck & al (2014), World Bank (2018)
+26 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 27favourable government initiatives131. The government in India also supports WtE
+incinEration riSKS turning a PlaStic Pollution criSiS facilities. Continuing on this waste management path means China and India will “lock-
+in” this infrastructure for the duration of the investment cycle, typically 30-40 years,
+into air quality anD grEEnhouSE gaS iSSuE
+and are unlikely to pursue recycling opportunities.
+Of the 275 million metric tons of waste collected globally in 2016, 47 million metric tons was incinerated. In Plastic’s negative externalities are tied to a fragile global waste trade
+a business as usual scenario, this is projected to increase to 140 million tons of plastic waste incinerated in system that is struggling to adapt to national trade policy reforms. Today,
+2030. Currently, incineration of plastic waste makes a small contribution to global carbon emissions. Without roughly 13 million metric tons of plastic waste is traded, but China recently increased
+improved technologies or regulations, however, incineration of larger quantities of waste will lead to equivalent quality standards for plastic waste imports into the country. Further changes to trade
+increases in carbon emissions. patterns could be have a significant impact on plastic pollution. Without China’s
+waste management system, for example, it is estimated that 111 million metric tons
+Alternative technologies to incineration are available but remain unproven and are surrounded by
+of plastic waste would be displaced by 2030132. Unless plastics exporters heighten
+environmental uncertainties. Waste-to-energy has the potential to offset some of the carbon dioxide emissions
+their contamination standards, or countries invest in their own recycling capacity, the
+by reducing the energy supplied by burning fossil fuels. To reduce these emissions, Norwegian waste-to-energy
+international plastics trade will remain fragile, and will risk exacerbating the damage
+facilities are piloting the implementation of carbon capture and storage (CCS) technology120. However, this is the
+that plastics have on the environment.
+exception and not the norm, and further research is required to fully understand the environmental impacts of
+CCS. Other technologies such as gasification, or using enzymes for bio-chemical processing, are available, but are Urgent tactical action and strategic adjustments to the plastic system are
+in their infancy and are not commercially viable. needed to stop leakage, and further accumulation, of plastic in nature.
+In the business as usual scenario, each actor remains unaccountable for ensuring
+There are concerns that incinerators will be chosen as a short-term solution to deal with stockpiling of plastic
+the plastic value chain is sustainable. Current efforts to improve waste management
+waste121. This has the potential to “lock in” demand for incinerators for years to come, rather than focusing on
+capacity across the planet are insufficient to stop plastic leakage, given growth
+reducing usage and scaling recycling to build a circular value chain122.
+trajectories for plastics. The current trajectory for plastic pollution results from:
+International standards for incineration are non-homogenous, and the issues associated with incineration as a consumption patterns that support single-use business models for plastic products;
+means of plastic disposal vary globally. Local environmental effects such as air pollution are felt more keenly in waste mismanagement leaking plastic into nature; and a supply chain currently
+emerging markets due to a lack of adherence to regulations, improper sorting of waste prior to incineration, and producing five times more virgin plastic than recycled plastic. Immediate action is
+lack of space available for landfills123. Children have fun in the needed to stop the uncontrolled growth of plastic pollution, and coordinated initiatives
+For example, the emission standards for mercury in China are lower than those found in Europe and the U.S. water, after school in are required to hold each stakeholder accountable for reversing the plastics tragedy of
+Lamu, Kenya. The ocean is the commons.
+Environmental laws and regulations are also often poorly enforced in China124. Consequently, the solid waste
+full with plastic waste.
+incineration sector in China is a leading source of the national mercury emission growth. Additionally, 78 per
+cent of China’s waste-to-energy facilities fail to meet European Union standards for dioxin emissions125. This is
+a result of poor waste classification which leads to a high moisture content and high concentrations of organic
+matter in the incinerated waste126.
+In India, plastics make up around 12 per cent of municipal solid waste. When burnt, plastic releases toxic gases
+such as dioxins and furans127. The practice of open burning in India is seen to be a significant contributor to
+urban air pollution128. The government intends to increase support for waste-to-energy facilities, which has
+raised concerns relating environmental compliance and flue gas scrubbing for these plants129. Non-compliant
+waste incineration will exacerbate the negative health effects associated with existing open burning practices130.
+275 Million tonS oF WaStE collEctED globally in 2016,
+47 Million tonS WaS incinEratED. in a buSinESS aS uSual
+ScEnario, thiS iS ProJEctED to incrEaSE to 140 Million tonS
+oF PlaStic WaStE incinEratED in 2030
+28 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 29
+FWW
+/ reiemhoD
+ikiK
+/ kcotsrettuhS
+©no china, no traDE: thE FragilE StatE oF thE global PlaStic WaStE traDE SyStEM
+In 2016, four per cent of global plastic waste was exported, of which G7 countries made up nearly 50 per cent of export
+trade133 as seen in Figure 13. In Japan, more than 20 per cent of plastic waste was exported for treatment in another
+country. For France, Germany and the United Kingdom, exports were above 10 per cent. China and Hong Kong were
+the largest importers of plastic waste. Almost two-thirds of plastic waste exports were received by these two nations.
+This made China and Hong Kong the centre of the global plastic waste trade in 2016.
+In December 2017, China made the decision to enforce a significantly higher purity standard on plastic waste
+imports to improve performance of the country’s waste management system134. China implemented the new import
+requirements in 2018 under its National Sword policy. However, the global waste management system was unprepared
+and unable to meet the new regulations. Thus, this policy reform is forcing global exporters to send higher quality
+waste to China, and to lower their amounts of contaminated export waste.
+The net result of this policy change was a plastic waste exports decrease of over 20 per cent between 2017 and 2018.
+Additionally, South East Asian countries picked up a larger share of the remaining plastic waste exports. In Korea,
+plastic waste imports tripled the month after the reform, while exports experienced a ten-fold reduction135. Recycling
+become unprofitable given this change in the market, which caused forty-eight private Korean recycling companies
+stop accepting domestic waste. This left government facilities struggling to meet demand despite operating beyond
+their capacities136.
+China’s reform also led to a five-fold increase in plastic waste exports to Vietnam and Malaysia in the first half of 2018.
+These nations were already having challenges with effective waste management prior to the ban by China and Hong
+Kong.
+As a result, they were ill equipped to handle the sudden influx of imports. Therefore, plastics collected and exported
+for recycling since China’s policy change may have ended up in landfills, incinerators or dumped in the open137.
+Furthermore, hundreds of new recycling facilities have appeared around the Thai port of Laem Chabang, leading to
+complaints about associated pollution. Raids on the port have also found that 95 per cent of imports violate the rules
+and contamination standards set out by Thailand’s Department of Industrial Works138.
+Concerns have also emerged related to the additional costs needed to solve this trade issue. For waste collection
+companies in the U.S., transportation costs to new plastic waste importers are higher139, and the price of contaminated
+plastic has fallen to below zero. There is speculation that some cities and towns may opt out of recycling services as
+they are too expensive140.
+Figure 12: Overview of 2016 global plastic waste trade
+Breakdown of global 310 Overview of waste exports
+waste by exports and 13 (million metric tons, 2016)
+domestic treatment
+(million metric tons, 2016)
+6.2 48%
+Exported 297 13.0
+Treated
+domestically
+6.8
+Exported waste G7 Rest of world
+Global waste A Bangladeshi child works in a plastic bottle recycling factory in Dhaka, Bangladesh. Recycling workers in
+Bangladesh, one of the world's poorest countries, make recycling of plastics in primitive working conditions and are
+Source: Dalberg analysis, Jambeck & al (2014), World Bank (2018), SITRA (2018)
+paid per day $2. Even child laborers work under these conditions and risk their lives.
+30 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 31
+segamI
+ytteG
+aiv
+otohPruN
+/ ynamaR
+ynoS
+©a SyStEMS As seen in previous chapters, the present plastics ● Eliminating waste mismanagement by eradicating plastic waste
+system is enabling uncontrolled growth of dumping, littering and uncontrolled landfilling, and reaching 100
+plastic waste, and current initiatives are unable per cent waste collection rates. Plastic is a globally produced, traded, and
+aPProach to
+to prevent plastic pollution from doubling by polluting material. Plastic pollution is experienced around the world, and affects the
+2030. Stopping plastic pollution requires developing environment, society and the economy. Global support is needed to eliminate waste
+a global system that makes treating plastic waste more mismanagement in places with highest rates of occurrence, namely lower middle and
+rESolvE thiS
+economical than discharging plastic directly into nature. low-income countries. These countries can’t eliminate waste mismanagement alone,
+At present, actors in the plastic system find it more given the competing development priorities grappling for finite public resources.
+tragEDy cost effective to discharge their waste into nature than Financial and technical support will be required to help under-resourced countries to
+to effectively manage plastic to its end-of-life. Since develop waste management capacity, governance and regulation, as well as to lower
+this is true for all stakeholders across the trade chain, the physical barriers for end-users to effectively dispose of waste.
+the plastics system is locked into polluting the planet.
+● Scaling up environmentally sound alternatives to plastic and supporting
+oF thE Downstream interventions, currently the singular focus
+additional research into the behaviour, fate and effects of these materials
+of plastic waste reduction efforts, are severely limited and
+0% in the natural world. Implementing measures to scale opportunities to replace
+ineffective.
+4 plastic with alternative materials should be encouraged. Policy support at national
+To resolve this tragedy of the commons, a levels is needed to remove the barriers to scale commercially viable alternatives,
+coMMonS
+systems approach, deploying tactical and with a net positive environmental impact. Improving material competition with
+strategic interventions across the trade chain, is conventional plastic requires innovation and entrepreneurship. Encouraging policy
+currEntly,
+needed to create a path to no plastic in nature. implementation for more sustainable products should be pursued. The use of
+To stop the growth of plastics, tactics should include 40 PEr cEnt alternatives must be part of a broader strategy towards more sustainable production
+building on and reinforcing existing initiatives, such as and consumption patterns. Understanding the full life cycle effects of alternatives to
+oF PlaStic iS
+banning single-use plastics and upgrading national waste management plans. At the plastic is a high priority as many of these materials may have environmental trade-
+same time, a global accountability mechanism should be created featuring a multilateral SinglE-uSE anD offs. Replacing plastics must only be done with materials with a net positive impact
+agreement with clear on the ground plans, robust domestic laws, and commercial on the environment.
+haS a liFESPan
+devices to distribute responsibility appropriately across the plastic life cycle.
+Strategic interventions should focus on holding plastic system stakeholders
+Additionally, consumers must be persuaded to change their behaviours and provided oF onE yEar.
+accountable in all nations by:
+with alternative choices to plastic.
+PhaSing out
+● Creating global commitment through a multilateral agreement to protect
+Tactical interventions toward stopping plastic pollution should build on
+thESE ProDuctS nature from plastic pollution and to resolve this tragedy of the commons.
+and reinforce existing initiatives including:
+Steps have been taken in some geographies to ban single-use plastic. The European
+iS thE FirSt
+● Banning problematic single-use plastics to reduce consumption and to Union circular economy package and national level plastic bag bans are just a few
+StEP toWarD
+force actors to design products for reuse. Transitioning away from single-use examples, but global level commitments to transition away from single-use plastics
+plastic should start by focusing products with the shortest lifespan, as these plastics rEDucing are necessary to stop plastic pollution. These legally-binding commitments should
+are the main drivers of consumption and waste generation. Currently, 40 per cent not only address short term issues with plastic waste growth, but also the longer term
+conSuMPtion.
+of plastic is single-use and has a lifespan of one year. Phasing out these products is issues linked to fixing the plastic system. To stop plastic pollution, a comprehensive
+the first step toward reducing consumption. The phaseout of single-use plastic can global agreement must set out this international goal to fix the plastics system and
+include bans of certain single-use products, such as straws or shopping bags, as seen outline the pollution reduction targets to eliminate all plastic pollution and further
+in many countries. Importantly, these initiatives cannot exist in a vacuum. They leakage of plastics into nature.
+must have supporting legal frameworks at the global, regional, national and local
+● Developing policy measures to ensure the price of plastic reflects its full
+levels that create the conditions for a no plastic in nature future. These conditions
+life cycle cost to nature and society. Robust laws and commercial schemes must
+include incentivizing reuse business models, recycling, and sustainable alternatives
+ensure that the price of plastic accounts for: carbon dioxide emissions; the harmful
+to plastic. A consumption reduction will lower demand for virgin plastic, and will
+environmental, economic and social impacts of leakage; and the use of plastic
+lessen the overall management burden placed on the downstream waste system.
+additives preventing waste from being recycled. A plastic price reflective of natural
+Plastic producers and converters must design plastic products for beyond point of
+and societal costs may improve the economics, and demand for alternative materials
+sale focusing on reuse. Increasing the reusability of plastic requires shifting supply
+or secondary plastics. Critically, scaling recycling capacity requires investment into
+chains from single-use to reuse business models, designing products with single-
+what is currently an unprofitable industry in most parts of the world. Improving
+source materials, and phasing out harmful additional substances that are blended
+recycling profitability entails increasing revenues by growing demand for recycled
+with plastic inhibiting their reprocessing for health and safety reasons.
+plastic, and improving the quality of secondary material to attract a higher market
+price. Reducing operating costs can also boost profits. Increasing secondary material
+production volumes at recycling facilities can lower the cost per metric ton, and
+32 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 33uncontaminated flows for all types of plastic are needed from product design to waste 2030. Compared to the business as usual scenario, phasing out single-use plastic usage
+treatment to lower collection and sorting costs. Extended producer responsibility lessens the plastic burden placed on the waste system and is estimated to lower plastic
+mechanisms share these costs with actors involved in the system, and incentivize waste generation to 188 million metric tons, a 57 per cent reduction from the business
+designing a system for reuse and make recycling a more attractive prospect. as usual case.
+● Changing consumer behaviour with regard to plastic by providing Eliminating waste mismanagement and reusing plastic can create a plastic
+environmentally sound alternatives, and supporting reduced use of pollution-free system and create over a million jobs in plastic recycling and
+unnecessary plastics. Consumers should be encouraged to phaseout usage remanufacturing. As an alternative to the business as usual scenario, the no plastic
+of unnecessary plastics, and seek proven environmentally sound alternatives as in nature scenario calls for developing capacity to recycle 60 per cent of plastic waste
+substitutes for remaining plastics. Legislation and financial incentives should support by 2030, or about 113 million metric tons. Existing incineration capacity is assumed to
+usage of environmentally sound alternative usage over conventional plastic, to be operational in 2030 given the effect of infrastructure investment “lock-in.” Cleaner
+maximize opportunities to scale for commercially viable alternatives. Additionally, sorting of waste into specific types of plastic, coupled with designing products for ease
+policy, regulation and education programs should be put in place to help consumers of reuse, would create a consistent volume of high-quality plastic waste to support
+create cleaner and separated plastic waste to facilitate scaling recycling capacity. the development of increased recycling capacity. Over a million new jobs could be
+created through recycling and remanufacturing plastic141. This job creation potential
+Implementing tactical and strategic interventions could cut plastic waste
+is dependent on the scale of recycling growth in a closed loop plastic system and
+generation by 57 per cent and reduce virgin plastic production by nearly
+on operating efficiencies within each plant. Improving waste collection rates to 100
+half compared with the business as usual scenario. Phasing out single-use
+per cent would enable all plastic waste to enter a formal waste management system
+plastics that have a one-year lifespan has the potential to lower plastic demand by up to
+stopping an estimate 59 million metric tons from being mismanaged. The final step to
+40 per cent by 2030, as seen in Figure 13. Reducing plastic consumption, coupled with
+Figure 13: A systemic eliminate plastic pollution requires ending open dumping and uncontrolled landfilling
+growing secondary plastic material production, could half virgin plastic production by
+solution to enable no to stop a predicted 54 million metric tons of plastic from being mismanaged.
+plastic in nature by 2030
+All stakeholders in the plastic system must be aligned to the common goal
+of ending plastic pollution and to reversing this tragedy of the commons.
+A systems approach can deliver a solution using tactical and strategic interventions
+Plastic Plastic Waste Waste
+to achieve this goal, but bold action from a broad range of stakeholders is needed to
+Production Usage Collection Treatment
+implement these interventions. Beyond current initiatives, a pathway to reach this
+common goal requires:
+Recycle 27%
+44% recycling ● A global treaty setting the international goal to eliminate all plastic
+40% plastic is 89% collection of waste and
+41% increase
+single use rate leaving dumped or
+process losses
+pollution and further leakage of plastics into the ocean. Like the successful
+from 2016 plastic and low quality
+with a one year 49 million tons uncontrolled Montreal Protocol to protect the ozone layer, a bold multilateral convention is needed production of secondary
+lifespan uncollected landfill 55 million
+material to protect people and nature from plastic pollution. To reach this ambitious goal,
+tons of plastic
+commitments should be put in place to: phase out problematic single-use plastic
+usage; transition business models to reuse frameworks; establish a global waste
+Recycle 60%
+20% recycling
+100% collection of waste and manage performance standard; and support lower middle and low-income countries
+28% reduction Phase out single process losses
+rates and eliminate in developing waste management capacity. The global standard to eliminate waste
+from 2016 plastic use plastic with a and high quality
+cleaner sorting dumping and
+production one year lifespan of secondary mismanagement should target 100 per cent collection rates, including cleaner flows of of plastic waste uncontrolled
+material plastic from product design to waste treatment, and should mandate the eradication
+landfilling
+of open dumping and uncontrolled landfilling. A new technology framework for reuse
+waste treatment methods and the boundaries of acceptable alternatives to plastic
+should be outlined in the treaty. Further, a capacity building framework should be
+included in treaty to amplify support to lower middle and low-income countries to
+improve waste management capacity in line with their own national objectives.
+● Regional and national implementation plans to execute upon the
+objectives of the global treaty to stop plastic pollution. Governments must
+develop implementation plans to stop plastic pollution by developing governance
+and policy mechanisms to lower plastic consumption and eliminate waste
+mismanagement. Local regulators must create plastic waste standards and regulation
+to deliver upon these policies. Additionally, financial flows will be needed to tackle
+waste mismanagement by building local technical capacity and developing reuse
+waste management infrastructure. Public-private partnerships can support this
+Source: Dalberg analysis, Jambeck & al (2014), World Bank (2018), SITRA (2018)
+34 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 35
+ssenisuB
+:0302
+citsalP
+oN
+:0302
+nosirapmoc
+oiranecS
+)snot
+cirtem
+noillim
+,0302(
+elcycefiL
+lausU
+sA
+erutaN
+ni
+Secondary
+Virgin
+624
+65
+374
+90
+559
+284
+%94-
+%04-
+Still in use Mismanaged
+waste
+Plastic waste
+Collected
+waste
+624
+186
+374
+186
+438
+188
+%75-
+Secondary
+Markets
+Controlled landfill Reprocessing
+losses
+Recycled
+Secondary
+Incineration material
+438
+50 388
+54
+77
+388 188 117 188
+28
+117 113
+140 113 52 23
+47 65 90
+2030
+BAU NPiNtransition and reduce the funding burden placed on the state. Creating an enabling into reuse business models. A portion of the proceeds from these commercial schemes
+environment for these partnerships will be critical. could be used to bridge the funding gap for this transition. Creating a plastic price
+reflective of its true cost to nature and society will improve the economics of recycling.
+● Enhanced transparency and a governance system to hold every nation
+Measures such as market-based pollutant trading schemes or taxes can help rectify
+accountable for implementing treaty obligations. All governments must put
+some of these price distortions. The European Union Emission Trading Scheme is an
+forward their best efforts through nationally determined contributions, and commit
+example of such an intervention.
+to strengthening these efforts in the years ahead. All parties should report regularly
+on the plastic consumption, waste management performance, and plastic reuse ● Appropriate government policy instruments to incentivize the use of
+within their economies. These results should measure against their implementation recycled plastics over new plastics. Reuse business models need recycling to be
+efforts and be made publicly available. There should also be a global review every profitable and scalable. Increasing secondary material demand could be achieved by
+five years to assess the collective progress toward achieving the purpose of treaty. offering tax-rebates to companies for a higher volume of secondary material usage
+Accountability will be achieved primarily through tracking progress made by in their products. Legislating for a minimum volume of secondary material could
+countries in implementing and achieving their commitments. These reports will be be effective, and less costly to governments. Improving the quality of the secondary
+subject to an independent review by technical experts. The transparency framework materials requires investment in research and development to support recycling
+should apply to all countries but provide built-in flexibility to accommodate varying innovations. Lowering the cost of recycling requires creating standards, policies
+national capacities. The aim should be for all parties to work toward the same and regulations for cleaner flows of all types of plastic from product design to waste
+standards of accountability as their capacities strengthen over time. Meeting the treatment. Finally, policies should support a consistent volume of uncontaminated
+objectives of the treaty is of the utmost importance, and a mechanism to should be plastic waste using financing mechanisms to increase the production capacity of
+put in place to help countries falling behind on their commitments get back on track. recycling facilities in order to create economies of scale that lower the unit cost of
+Penalties for noncompliance can be considered as a last resort. recycled plastic.
+● Robust laws and commercial schemes to hold plastic producers and ● Industry to innovate and scale environmentally sound alternatives and to
+converters accountable for reversing this tragedy of the commons. The offer consumers product choices beyond plastics. Legislation and financial
+responsibility for effectively managing plastic must be shared by all the actors within incentives should support industry to develop environmentally sound alternatives
+Figure 14: Life cycle a plastics system. Implementing commercial schemes at regional, national and sub- to conventional plastic, and to maximize opportunities to scale commercially viable
+interventions needed national levels, such as extended producer responsibility, for all industries benefiting alternatives. Governments and multilateral institutions should develop grant schemes
+to transition onto a no from plastics is a method to achieve this objective. Phased legislation is also needed to for research and development to innovate scalable alternatives to plastic with net
+Fisherwoman using tiffins
+plastic in nature path at transition all industries with plastic supply chains from single-use to reuse business positive environmental impacts. Industry should support consumers to phase out
+after plastic bags ban at
+regional and national models. The industries affected by this legislation may require incentives to invest usage of unnecessary plastics and to embrace reuse business models.
+Dadar, in Mumbai, India.
+levels.
+Value Chain Today No Plastic in Nature Future
+Price of plastic excludes negative
+Price of plastic reflective of true
+consequences to nature and
+Plastic cost to nature and society
+Production society
+Cheap plastic results in prevalence Plastic products designed to be
+Plastic of single-use business models reused or recycled
+Usage
+Low collection rates and limited 100% collection rates and
+Waste waste sorting in many regions sophisticated waste sorting globally
+Collection
+Low recycling yields and high High recycling yields and zero
+Waste
+levels of mismanaged waste tolerance for mismanaged waste
+Treatment
+Inferior quality and low value High quality secondary material
+Secondary
+secondary material cheaper than virgin plastic
+Markets
+Source: Dalberg analysis, Jambeck & al (2014), World Bank (2018), SITRA (2018)
+36 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 37
+segamI
+ytteG
+aiv
+semiT
+natsudniH
+/ etaB
+hsitaS
+©annEx 1: PlaSticS The term plastic applies to a wide range of materials Figure 16: Overview of the most common thermoset
+capable of flow during the manufacturing process142.
+Plastic polymers are typically prepared by polymerization Type of plastic material Common uses
+What
+of monomers derived from oil or gas, and plastics
+101 - are usually made from these by addition of various 1 • Polyurethane • Coatings, adhesives, sealants
+and elastomers
+chemical additives143. Polymerization is a process
+• Bedding and furniture
+of chemically bonding identical monomers, such as
+iS thiS
+• Building insulation
+ethylene and propylene, together to form a polymer of
+plastic. Polycondensation is a condensation reaction • Electronics
+of a monomer having two functional groups to create a
+MatErial? polymer of plastic. Both reactions require a catalyst144.
+Plastic is inexpensive, lightweight, corrosion-resistant, into two overarching material groups requiring completely different recycling processes:
+and has electrical insulation properties145. More than thermoplastics, which are generally mechanically recyclable147, and thermosets plastics,
+30 types of plastics are produced with a vast array of which are only chemically recyclable148. In fact, six plastics constitute over 80 per cent
+properties146. The various types of plastics can be divided of plastic produced between 1950 and 2015149. Five thermoplastics and one thermoset
+make up this group as seen in Figure 15 and 16.
+Virgin plastics have different properties and applications in many sectors. The
+Figure 15: Overview of the five most common thermoplastics packaging, building and construction, and automotive industries are the three largest
+converters of virgin plastic into various products150 seen in Figure 17. Durability of
+Type of plastic material Common uses plastic is valued by industries, with half the plastic produced in 2016 expected to have
+a single-use life span of above three years151. Yet, the remaining plastic is produced for
+1 • Polyethylene • Plastic bags and bin bags short-term, single usage152. Almost all the plastic produced by the packaging industry
+• Food containers
+falls into this category, which was almost 40 per cent of plastic produced in 2016153.
+• Computer hardware casing
+• Playground fixtures and equipment
+Figure 17: 2016 plastic
+production segmented by
+2 • Polypropylene • Carpeting, rugs and upholstery
+converter industry and
+• Laboratory equipment
+mean life cycle time of
+• Automotive parts
+converted plastic product
+• Medical devices
+Total plastic production (mt)
+3 • Polyvinyl-chloride • Plumbing products 1,800
+• Electrical cable insulation
+1,600
+• Clothing Packaging
+• Medical tubing 1,400 Almost 50% of plastic produced
+is converted into products with a
+1,200
+lifetime below 3 years
+4 • Polyethylene Terephthalate • Bottles 1,000
+• Foods containers
+800
+• Polyester clothing Textiles
+• First-aid blankets 600 Industrial Machinery
+400 Other sector
+5 • Polystyrene • Food and liquid containers
+• Building insulation 200 Consumer & Transportation Building and Construction
+Institutional
+• Packaging materials 0
+Products
+Electrical/Electronic
+• CD cases
+0 10 20 30
+Source: Dalberg analysis, Jambeck & al (2017), The American Chemistry Council (2018), PlasticsEurope (2018) Mean product lifetime (years)
+38 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 39annEx 2: MoDElling The modelling methodology followed three key steps: Figure 19: Overview of databases used for report analysis
+1. Collect data from comprehensive, reputable and
+Database Description Considerations Solutions
+MEthoDology validated sources
+2. Standardize data to allow for valid comparisons
+• Breakdown of • Waste management • The World Bank categories
+3. Analyse data to assess the current state of the World Bank
+Municipal Solid categories were not aligned were regrouped into the
+plastics system and to forecast to 2030 “What a Waste
+Waste (MSW) for with technologies specific appropriate waste treatment
+2.0” Database
+each country by to plastic technologies
+Specific actions within each of these steps are illustrated in Figure 18.
+type of waste and
+• Underreporting bias in low • The missing data was
+A global plastic pollution estimation was made using aggregate data from by treatment type income countries adjusted using a proxy
+216 countries instead of summing regional forecasts by income level. value specific to the income
+Limited data was available in low income groups. Country level data inconsistencies group, which was scaled by
+raised concerns about forecasting at regional levels using per capita regression population
+forecasting given low income countries are expected to have the greatest growth rates
+in the next 15 years. Waste generation data per country came from the World Bank’s
+• A database of • Lack of data for trade flows • Trade inflows and outflows
+“What a Waste 2.0” database. This larger sample size helped to improve the model’s UN Comtrade the total plastic between Hong Kong and were balanced and verified
+Data
+accuracy. An estimate of plastic production until 2030 was developed based on imported and China make it difficult to against World Bank waste
+historical growth rates over the last 15 years, current new-build commitments for new exported by determine where the waste generation data. If there was
+petrochemical production capacity across the global, and was benchmarked against country was imported and where it a discrepancy the data was
+was treated adjusted based on the more
+existing plastic production forecasts.
+accurate data source
+During the process of data collection and cleaning there were some issues regarding
+data validity availability, outlined in Figure 19.
+• Selection of • Predictions were up to • Trade inflows and outflows
+Jambeck
+data used for 2025, not 2030 were balanced and verified
+Research
+production against World Bank waste
+Group –
+growth forecast, and Jambeck data was used
+University of
+benchmarking to benchmark the production
+Georgia
+leakage data, projection made by Dalberg
+Figure 18: Overview of methodology for report analysis
+and waste Advisors up until 2025
+management
+• An additional 2030 forecast
+technology
+Collect Standardize Analyze from Material Economics, and
+segmentation
+an extrapolation of Jambeck
+• Dalberg developed a plastic • Dalberg cleaned some of the • Using the cleaned, standardized data to 2030, were used to
+waste life cycle dataset based waste data as some countries data, Dalberg assessed overall calibrate estimate from 2026
+on waste management data have not published data across waste generation, waste to 2030
+from 216 countries from the each section of the plastic collection and recycling rates
+World Bank, and the 135 waste life cycle to determine income status
+countries involved in global regions (and countries) with the
+• Dalberg aggregated countries
+waste trade from UN Comtrade worst performing plastic waste
+by income level as almost 70%
+data management system
+of 2016 waste was generated
+• The plastic dataset includes in high and upper middle • Dalberg also showed regions
+a 2016 actuals and 2030 income countries, which are responsible for import and export
+estimates for: also the countries with the of plastic waste and highlighted
+most comprehensive waste plastic waste loss in the system
+- Total waste generated
+management datasets into nature
+- Waste collection rate
+• For missing country-level data, • Predictions for 2030 were
+- Waste disposal by treatment
+Dalberg developed a proxy developed based on a “business-
+method
+on a per capita basis for each as-usual scenario” by analyzing
+- Import and export of plastic income band and extrapolated trends in the plastic life cycle over
+waste up for each country based on the last 15 years
+the respective population size
+• Sensitivity analysis was performed
+• Dalberg benchmarked the on the predictions for 2030 to show
+model outputs for 2016 with impact of system change across
+results from existing research the plastic value chain
+to ensure validity
+40 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 41gloSSary EnDnotES
+1. Country level income status are classifications 7. Waste management companies develop, 1 PlasticsEurope, Conversio Market & Strategy GmbH, Oil, and Unburnable Coal Are Driving the Plastics
+by income level determined by the World Bank. As operate, and maintain waste management and myCEPPI, “Plastics – the Facts 2017: An Analysis Boom” (Washington, DC: Center for International
+of European Plastics Production, Demand and Waste Environmental Law, September 21, 2017), https://www.
+of 1 July 2016, income status was defined as a Gross infrastructure. These entities are responsible for
+Data” (Brussels: PlasticsEurope’s Market Research and ciel.org/news/fueling-plastics/.
+National Income (GNI) per capita of: i. US$1,025 or plastic waste from the point at which it is disposed
+Statistics Group, 2018). 14 2017 IEA, “A World in Transformation: World Energy
+less in 2015 for low-income economies; ii. US$1,026 by the end-user at a collection point until the end of 2 Silpa Kaza et al., “What a Waste 2.0 : A Global Outlook 2017” (France: International Energy Agency,
+and US$4,035 for lower middle-income economies; the waste treatment process158. Waste treatment can Snapshot of Solid Waste Management to 2050,” November 2017), https://www.iea.org/newsroom/
+iii. between US$4,036 and US$12,475 for upper take many forms, but the most common methods in Urban Development (Washington, DC: World Bank news/2017/november/a-world-in-transformation-
+Group, 2018), https://openknowledge.worldbank.org/ world-energy-outlook-2017.html.
+middle-income economies; and US$12,476 or more use today are landfilling, incineration, mechanical
+handle/10986/30317. 15 Kaffine and O’Reilly, “What Have We Learned about
+for high-income economies. recycling, chemical recycling, and dumping159.
+3 Anderson Abel de Souza Machado et al., “Microplastics Extended Producer Responsibility in the Past Decade? A
+2. Mismanaged waste refers to plastic left 8. Recycling firms reprocess plastic waste into a as an Emerging Threat to Terrestrial Ecosystems,” Survey of the Recent EPR Economic Literature.”
+uncollected, openly dumped into nature, littered, or secondary material for reuse160. These actors create Global Change Biology 24, no. 4 (April 1, 2018): 1405– 16 Paul W. Griffin, Geoffrey P. Hammond, and Jonathan B.
+16, https://doi.org/10.1111/gcb.14020. Norman, “Industrial Energy Use and Carbon Emissions
+managed through uncontrolled landfills. the circular feedback loop within the plastic value
+4 Jenna R. Jambeck et al., “Plastic Waste Inputs Reduction in the Chemicals Sector: A UK Perspective,”
+chain.
+3. Producers of virgin plastic are petrochemical from Land into the Ocean,” Science 347, no. 6223 Transformative Innovations for a Sustainable Future
+companies such as Dow, Exxon Mobil Chemical, 9. Incineration businesses are responsible for (February 13, 2015): 768, https://doi.org/10.1126/ – Part III 227 (October 1, 2018): 587–602, https://doi.
+and INEOS154. These companies are often integrated burning waste materials at very high temperatures. science.1260352. org/10.1016/j.apenergy.2017.08.010.
+5 W.C. LI, H.F. TSE, and L. FOK, “Plastic Waste in the 17 MESAB, “The Circular Economy - a Powerful Force for
+with upstream oil and gas facilities, as oil and gas In some cases, energy recovery from the incineration
+Marine Environment: A Review of Sources, Occurrence Climate Mitigation” (Stockholm: Material Economics
+by products form the raw materials for over 30 process is possible. The burning of plastics can
+and Effects,” Science of The Total Environment Sverige AB, 2018).
+plastics155. release toxins into the air and the surrounding 566–567 (October 1, 2016): 333–49, https://doi. 18 MESAB.
+4. Plastic converters manufacture products from environment. These plants operate in controlled and org/10.1016/j.scitotenv.2016.05.084. 19 Kaza et al., “What a Waste 2.0 : A Global Snapshot of
+virgin plastic. These companies include fast moving regulated conditions, but evidence exists showing 6 Fionn Murphy et al., “Wastewater Treatment Works Solid Waste Management to 2050.”
+(WwTW) as a Source of Microplastics in the Aquatic 20 Kaza et al.
+consumer goods companies, retailers, and building that conditions are not held to consistent standards
+Environment,” Environmental Science & Technology 21 Jambeck et al., “Plastic Waste Inputs from Land into the
+and construction material manufacturers. Critically,
+globally161. Open burning of plastic waste is not
+50, no. 11 (June 7, 2016): 5800–5808, https://doi. Ocean.”
+the decisions made by plastic converters have classified as incineration and is seen as a form of org/10.1021/acs.est.5b05416. 22 de Souza Machado et al., “Microplastics as an Emerging
+substantial impacts on downstream stakeholders156. opening dumping in this report. 7 Mary Kosuth, Sherri A. Mason, and Elizabeth V. Threat to Terrestrial Ecosystems.”
+Wattenberg, “Anthropogenic Contamination of Tap 23 MESAB, “The Circular Economy - a Powerful Force for
+5. End-users are the final consumers of plastic 10. Single-use plastic often also referred to as Water, Beer, and Sea Salt,” PLOS ONE 13, no. 4 (April Climate Mitigation.”
+products. These consumers can be individuals, disposable plastics, are commonly used for plastic 11, 2018): e0194970, https://doi.org/10.1371/journal. 24 MESAB.
+institutions and/or commercial vendors; packaging and include items intended to be used pone.0194970. 25 Peter Kershaw, “Exploring the Potential for Adopting
+however, they collectively play a role in shaping only once before they are thrown away or recycled. 8 UNEP, “Marine Plastic Debris and Microplastics Alternative Materials to Reduce Marine Plastic Litter,”
+the consumption patterns for plastic products157. These include, among other items, grocery bags, – Global Lessons and Research to Inspire Action 2018.
+and Guide Policy Change” (Nairobi: United Nations 26 Kaffine and O’Reilly, “What Have We Learned about
+End-users are the starting point for the waste food packaging, bottles, straws, containers, cups and
+Environment Programme, 2016). Extended Producer Responsibility in the Past Decade? A
+management system. Ensuring that plastic ends cutlery. In most cases they have a lifespan of less 9 IEA, “Oil 2018: Analysis and Forecasts to 2023” Survey of the Recent EPR Economic Literature.”
+up in a formal waste management system relies on than one year and in all cases less than three years. (International Energy Agency, March 5, 2018), https:// 27 Ann Koh and Alfred Cang, “A $24 Billion China Refinery
+end-users disposing of plastic waste at appropriate www.iea.org/oil2018/.Canada, and Norway, oil markets Sees a Great Future in Plastics,” Bloomberg Quint,
+now look adequately supplied through 2020. There is September 2016, https://www.bloombergquint.com/
+collection points for waste management.
+no call for complacency, however, and more investment china/a-24-billion-china-refinery-bets-on-a-great-
+6. Government authorities and regulatory is needed now to ensure secure supplies to meet robust future-in-plastics#gs.xgvbIfLg.
+bodies are responsible for providing the demand growth.”,”URL”:”https://www.iea.org/oil2018 28 CIEL, “Fueling Plastics: How Fracked Gas, Cheap Oil,
+governance, regulations, and resources for the /”,”author”:[{“family”:”IEA”,”given”:””}],”issued”:{“da and Unburnable Coal Are Driving the Plastics Boom.”
+te-parts”:[[“2018”,3,5]]},”accessed”:{“date-parts”:[[“20 29 INEOS, “INEOS 20th Anniversary Special Report:
+plastics system. At a local and national level,
+18”,12,17]]}}}],”schema”:”https://github.com/citation- Growth, Successes and New Horizons,” July 2018,
+these stakeholders play a pivotal role in setting
+style-language/schema/raw/master/csl-citation.json”} https://www.ineos.com/globalassets/ineos-group/
+performance targets, setting regulation, drafting 10 Xinwen Chi et al., “Informal Electronic Waste Recycling: home/20th-anniversary-supplement/ineos-
+legislation, developing and enforcing accountability A Sector Review with Special Focus on China,” Waste anniversary_final_hi_res.pdf.
+mechanisms to ensure adequate performance, Management 31, no. 4 (April 1, 2011): 731–42, https:// 30 Hefa Cheng and Yuanan Hu, “China Needs to Control
+doi.org/10.1016/j.wasman.2010.11.006. Mercury Emissions from Municipal Solid Waste (MSW)
+and shaping strategies to develop technology
+11 Rinku Verma et al., “Toxic Pollutants from Plastic Incineration,” Environmental Science & Technology
+innovations.
+Waste- A Review,” Waste Management for Resource 44, no. 21 (November 1, 2010): 7994–95, https://doi.
+Utilisation 35 (January 1, 2016): 701–8, https://doi. org/10.1021/es1030917; Gopal Krishna, “In India,
+org/10.1016/j.proenv.2016.07.069. Critics Assail Proposal to Build 100 Waste-Fueled Power
+12 Daniel Kaffine and Patrick O’Reilly, “What Have We Plants,” Science | AAAS, June 30, 2017, https://www.
+Learned about Extended Producer Responsibility in the sciencemag.org/news/2017/06/india-critics-assail-
+Past Decade? A Survey of the Recent EPR Economic proposal-build-100-waste-fueled-power-plants.
+Literature,” 2013. 31 Erica E. Phillips, “U.S. Recycling Companies Face
+13 CIEL, “Fueling Plastics: How Fracked Gas, Cheap Upheaval from China Scrap Ban,” Wall Street Journal,
+42 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 43August 2, 2018, sec. Business, https://www.wsj.com/ smothering are highlighted and discussed. The number documents/2014-067.pdf. 86 Kaza et al., “What a Waste 2.0 : A Global Snapshot of
+articles/u-s-recycling-companies-face-upheaval-from- of species known to have been affected by either 68 Thevenon, Caroll, and Sousa. Solid Waste Management to 2050.”
+china-scrap-ban-1533231057. entanglement or ingestion of plastic debris has doubled 69 UNEP, “Marine Plastic Debris and Microplastics – 87 Kaffine and O’Reilly, “What Have We Learned about
+32 Amy L. Brooks, Shunli Wang, and Jenna R. Jambeck, since 1997, from 267 to 557 species among all groups Global Lessons and Research to Inspire Action and Extended Producer Responsibility in the Past Decade? A
+“The Chinese Import Ban and Its Impact on Global of wildlife. For marine turtles the number of affected Guide Policy Change.” Survey of the Recent EPR Economic Literature.”
+Plastic Waste Trade,” Science Advances 4, no. 6 (June species increased from 86 to 100 % (now 7 of 7 species 70 Patrick ten Brink et al., “Plastics Marine Litter and the 88 MESAB, “The Circular Economy - a Powerful Force for
+1, 2018): eaat0131, https://doi.org/10.1126/sciadv. 50 Paul D. Jepson et al., “PCB Pollution Continues to Circular Economy,” A Briefing by IEEP for the MAVA Climate Mitigation.”
+aat0131. Impact Populations of Orcas and Other Dolphins in Foundation, 2016. 89 Kaffine and O’Reilly, “What Have We Learned about
+33 Ellen MacArthur Foundation, World Economic Forum, European Waters,” Scientific Reports 6 (January 14, 71 BBC News, “Plastic: WHO Launches Health Review,” Extended Producer Responsibility in the Past Decade? A
+and McKinsey & Company, “The New Plastics Economy 2016): 18573. March 15, 2018, http://www.bbc.com/news/science- Survey of the Recent EPR Economic Literature.”
+- Rethinking the Future of Plastics,” 2016, http://www. 51 de Souza Machado et al., “Microplastics as an Emerging environment-43389031. 90 Kaza et al., “What a Waste 2.0 : A Global Snapshot of
+ellenmacarthurfoundation.org/publications). Threat to Terrestrial Ecosystems.” 72 John D Meeker, Sheela Sathyanarayana, and Shanna Solid Waste Management to 2050.”
+34 Roland Geyer, Jenna R. Jambeck, and Kara Lavender 52 UNEP, “Marine Plastic Debris and Microplastics – H Swan, “Phthalates and Other Additives in Plastics: 91 Kaza et al.
+Law, “Production, Use, and Fate of All Plastics Ever Global Lessons and Research to Inspire Action and Human Exposure and Associated Health Outcomes,” 92 Kaza et al.
+Made,” Science Advances 3, no. 7 (July 1, 2017): Guide Policy Change.” Philosophical Transactions of the Royal Society B: 93 Silpa Kaza et al., What a Waste 2.0: A Global Snapshot
+e1700782, https://doi.org/10.1126/sciadv.1700782. 53 Verma et al., “Toxic Pollutants from Plastic Waste- A Biological Sciences 364, no. 1526 (July 27, 2009): of Solid Waste Management to 2050 (World Bank
+35 IEA, “Oil 2018: Analysis and Forecasts to 2023.” Review.” 2097–2113, https://doi.org/10.1098/rstb.2008.0268. Publications, 2018).
+36 MESAB, “The Circular Economy - a Powerful Force 54 Kaza et al., “What a Waste 2.0 : A Global Snapshot of 73 FSIS, “Cooking Safely in the Microwave Oven,” United 94 Kaza et al., “What a Waste 2.0 : A Global Snapshot of
+for Climate Mitigation”; CIEL, “Fueling Plastics: How Solid Waste Management to 2050.” States Department of Agriculture Food Safety and Solid Waste Management to 2050.”
+Fracked Gas, Cheap Oil, and Unburnable Coal Are 55 Verma et al., “Toxic Pollutants from Plastic Waste- A Inspection Service, 2013, https://www.fsis.usda. 95 Kaza et al.
+Driving the Plastics Boom.” Review.” gov/wps/portal/fsis/topics/food-safety-education/ 96 MESAB, “The Circular Economy - a Powerful Force for
+37 Geyer, Jambeck, and Law, “Production, Use, and Fate of 56 Xinwen Chi et al., “Informal Electronic Waste Recycling: get-answers/food-safety-fact-sheets/appliances-and- Climate Mitigation.”
+All Plastics Ever Made.” A Sector Review with Special Focus on China,” Waste thermometers/cooking-safely-in-the-microwave/ 97 Kaza et al., “What a Waste 2.0 : A Global Snapshot of
+38 Geyer, Jambeck, and Law. Management 31, no. 4 (April 1, 2011): 731–42, https:// cooking-safely-in-the-microwave-oven. Solid Waste Management to 2050.”
+39 Geyer, Jambeck, and Law. doi.org/10.1016/j.wasman.2010.11.006. 74 ten Brink et al., “Plastics Marine Litter and the Circular 98 MESAB, “The Circular Economy - a Powerful Force for
+40 MESAB, “The Circular Economy - a Powerful Force for 57 FAO, “The State of World Fisheries and Aquaculture” Economy,” 2016. Climate Mitigation.”
+Climate Mitigation.” (Rome: Food and Agriculture Organization of the 75 Kaza et al., “What a Waste 2.0 : A Global Snapshot of 99 Kaza et al., “What a Waste 2.0 : A Global Snapshot of
+41 MESAB. United Nations, 2014). Solid Waste Management to 2050.” Solid Waste Management to 2050.”
+42 de Souza Machado et al., “Microplastics as an Emerging 58 Sherri A Mason, Victoria G Welch, and Joseph Neratko, 76 Ellen MacArthur Foundation, World Economic Forum, 100 MESAB, “The Circular Economy - a Powerful Force for
+Threat to Terrestrial Ecosystems.” “Synthetic Polymer Contamination in Bottled Water,” and McKinsey & Company, “The New Plastics Economy Climate Mitigation.”
+43 Jambeck et al., “Plastic Waste Inputs from Land into the Frontiers in Chemistry 6 (September 11, 2018): 407– - Rethinking the Future of Plastics.” 101 MESAB.
+Ocean.” 407, https://doi.org/10.3389/fchem.2018.00407. 77 CIEL, “Fueling Plastics: Fossils, Plastics & 102 Kaza et al., What a Waste 2.0: A Global Snapshot of
+44 Marcus Eriksen et al., “Plastic Pollution in the World’s 59 Murphy et al., “Wastewater Treatment Works Petrochemical Feedstocks” (Washington, DC: Center for Solid Waste Management to 2050.
+Oceans: More than 5 Trillion Plastic Pieces Weighing (WwTW) as a Source of Microplastics in the Aquatic International Environmental Law, September 21, 2017). 103 James Okot-Okumu, “Solid Waste Management in
+over 250,000 Tons Afloat at Sea,” PLOS ONE 9, no. 12 Environment.” 78 IEA, “A World in Transformation: World Energy African Cities–East Africa,” in Waste Management-An
+(December 10, 2014): e111913, https://doi.org/10.1371/ 60 de Souza Machado et al., “Microplastics as an Emerging Outlook 2017.” Integrated Vision (InTech, 2012).
+journal.pone.0111913. Threat to Terrestrial Ecosystems.” 79 International Energy Agency, “World Energy Outlook 104 MESAB.
+45 Jambeck et al., “Plastic Waste Inputs from Land into the 61 Murphy et al., “Wastewater Treatment Works 2017,” 2017. 105 MESAB.
+Ocean.” (WwTW) as a Source of Microplastics in the Aquatic 80 Griffin, Hammond, and Norman, “Industrial Energy 106 MESAB.
+46 S Harding, “Marine Debris: Understanding, Preventing Environment.” Use and Carbon Emissions Reduction in the Chemicals 107 Kershaw, “Exploring the Potential for Adopting
+and Mitigating the Significant Adverse Impacts on 62 Kosuth, Mason, and Wattenberg, “Anthropogenic Sector: A UK Perspective.” Alternative Materials to Reduce Marine Plastic Litter.”
+Marine and Coastal Biodiversity.,” Secretariat of the Contamination of Tap Water, Beer, and Sea Salt.” 81 Jesse D. Jenkins, “Political Economy Constraints on 108 Kershaw.
+Convention on Biological Diversity, no. No.83 (2016): 63 UNEP, “Marine Plastic Debris and Microplastics – Carbon Pricing Policies: What Are the Implications 109 Kaffine and O’Reilly, “What Have We Learned about
+78 pp. Global Lessons and Research to Inspire Action and for Economic Efficiency, Environmental Efficacy, Extended Producer Responsibility in the Past Decade? A
+47 EM Duncan et al., “A Global Review of Marine Turtle Guide Policy Change.” and Climate Policy Design?,” Energy Policy 69 Survey of the Recent EPR Economic Literature.”
+Entanglement in Anthropogenic Debris: A Baseline for 64 de Souza Machado et al., “Microplastics as an Emerging (June 1, 2014): 467–77, https://doi.org/10.1016/j. 110 Kevin Lehmann and Nico Salemans, “Coca-Cola and
+Further Action,” Endangered Species Research, no. 36 Threat to Terrestrial Ecosystems.” enpol.2014.02.003. Its Plastic Bottle,” July 2016, https://leidenlawblog.nl/
+(December 11, 2017): 229–67. 65 Patrick ten Brink et al., “Plastics Marine Litter and the 82 Ling Xiong et al., “The Allowance Mechanism of articles/coca-cola-and-its-plastic-bottle.
+48 Harding, “Marine Debris: Understanding, Preventing Circular Economy,” A Briefing by IEEP for the MAVA China’s Carbon Trading Pilots: A Comparative Analysis 111 Kaza et al., “What a Waste 2.0 : A Global Snapshot of
+and Mitigating the Significant Adverse Impacts on Foundation, 2016. with Schemes in EU and California,” Clean, Efficient Solid Waste Management to 2050.”
+Marine and Coastal Biodiversity.” 66 APEC, “Understanding the Economic Benefits and Costs and Affordable Energy for a Sustainable Future 185 112 Kaffine and O’Reilly, “What Have We Learned about
+49 Susanne Kühn, Elisa L. Bravo Rebolledo, and Jan A. van of Controlling Marine Debris In the APEC Region” (January 1, 2017): 1849–59, https://doi.org/10.1016/j. Extended Producer Responsibility in the Past Decade? A
+Franeker, “Deleterious Effects of Litter on Marine Life,” (Asia-Pacific Economic Cooperation, April 2009), apenergy.2016.01.064. Survey of the Recent EPR Economic Literature.”
+in Marine Anthropogenic Litter, ed. Melanie Bergmann, http://publications.apec.org/Publications/2009/04/ 83 Griffin, Hammond, and Norman, “Industrial Energy 113 de Souza Machado et al., “Microplastics as an Emerging
+Lars Gutow, and Michael Klages (Cham: Springer Understanding-the-Economic-Benefits-and-Costs-of- Use and Carbon Emissions Reduction in the Chemicals Threat to Terrestrial Ecosystems.”
+International Publishing, 2015), 75–116, https:// Controlling-Marine-Debris-In-the-APEC-Region. Sector: A UK Perspective.” 114 The American Chemistry Council, “How Plastics Are
+doi.org/10.1007/978-3-319-16510-3_4.”page”:”75- 67 F Thevenon, C Caroll, and J Sousa, “Plastic Debris in 84 Ellen MacArthur Foundation, World Economic Forum, Made - The Basics of Plastics,” 2018, https://plastics.
+116”,”event-place”:”Cham”,”abstract”:”In this review the Oceans: The Characterization of Marine Plastics and McKinsey & Company, “The New Plastics Economy americanchemistry.com/How-Plastics-Are-Made/.
+we report new findings concerning interaction between and Their Environmental Impacts” (Switzerland: - Rethinking the Future of Plastics.” 115 Chang Koh, Ann Alfred, “A $24 Billion China Refinery
+marine debris and wildlife. Deleterious effects and International Union for Conservation of Nature, 2014), 85 MESAB, “The Circular Economy - a Powerful Force for Sees a Great Future in Plastics,” September 20, 2016,
+consequences of entanglement, consumption and https://portals.iucn.org/library/sites/library/files/ Climate Mitigation.” https://www.bloomberg.com/news/articles/2016-09-
+44 Solving Plastic Pollution Through Accountability Solving Plastic Pollution Through Accountability 4520/a-24-billion-china-refinery-bets-on-a-great-future- RECYCLING-MYTH/.
+in-plastics. 138 Blood et al., “Why the World’s Recycling System
+116 INEOS, “INEOS 20th Anniversary Special Report: Stopped Working.”
+Growth, Successes and New Horizons.” 139 Phillips, “U.S. Recycling Companies Face Upheaval from
+117 CIEL, “Fueling Plastics: Fossils, Plastics & China Scrap Ban.”
+Petrochemical Feedstocks” (Washington, DC: Center for 140 Wesley Stephenson, “Why Plastic Recycling Is so
+International Environmental Law, September 21, 2017). Confusing,” December 18, 2018, sec. Science &
+118 WEC, “World Energy Resources: Waste to Energy” Environment, https://www.bbc.com/news/science-
+(London: World Energy Council, October 2016), environment-45496884.
+https://www.worldenergy.org/publications/2016/ 141 Ellen MacArthur Foundation, World Economic Forum,
+world-energy-resources-2016/. and McKinsey & Company, “The New Plastics Economy
+119 GMR, “Waste to Energy Market Size - Global WTE - Rethinking the Future of Plastics.”
+Industry Share Report 2024” (Delaware, USA: Global 142 PlasticsEurope, Conversio Market & Strategy GmbH,
+Market Insights, August 2016). and myCEPPI, “Plastics – the Facts 2017: An Analysis
+120 GMR, “Waste to Energy Market Size - Global WTE of European Plastics Production, Demand and Waste
+Industry Share Report 2024.” Data.”
+121 Hari Pulakkat, “Can Incinerators Help Manage India’s 143 PlasticsEurope, Conversio Market & Strategy GmbH,
+Growing Waste Management Problem?,” The Economic and myCEPPI.
+Times, September 9, 2015. 144 PlasticsEurope, Conversio Market & Strategy GmbH,
+122 Roger Harrabin, “Reality Check: Should We Burn or and myCEPPI.
+Bury Waste Plastic?,” February 20, 2018, sec. Science 145 MESAB, “The Circular Economy - a Powerful Force for
+& Environment, https://www.bbc.com/news/science- Climate Mitigation.”
+environment-43120041. 146 Geyer, Jambeck, and Law, “Production, Use, and Fate of
+123 Pulakkat, “Can Incinerators Help Manage India’s All Plastics Ever Made.”
+Growing Waste Management Problem?” 147 PlasticsEurope, Conversio Market & Strategy GmbH,
+124 Cheng and Hu, “China Needs to Control Mercury and myCEPPI, “Plastics – the Facts 2017: An Analysis
+Emissions from Municipal Solid Waste (MSW) of European Plastics Production, Demand and Waste
+Incineration.” Data.”
+125 Dongliang Zhang et al., “Waste-to-Energy in China: 148 PlasticsEurope, Conversio Market & Strategy GmbH,
+Key Challenges and Opportunities,” Energies 8, no. 12 and myCEPPI.
+(2015), https://doi.org/10.3390/en81212422. 149 Geyer, Jambeck, and Law, “Production, Use, and Fate of
+126 Zhang et al. All Plastics Ever Made.”
+127 Verma et al., “Toxic Pollutants from Plastic Waste- A 150 Geyer, Jambeck, and Law.
+Review.” 151 Jambeck et al., “Plastic Waste Inputs from Land into the
+128 Verma et al. Ocean.”
+129 EAI Consulting, “Waste to Energy in India,” 2017, http:// 152 Jambeck et al.
+www.eai.in/ref/ae/wte/wte.html. 153 MESAB, “The Circular Economy - a Powerful Force for
+130 Krishna, “In India, Critics Assail Proposal to Build 100 Climate Mitigation.”
+Waste-Fueled Power Plants.” 154 CIEL, “Fueling Plastics: Fossils, Plastics &
+131 WEC, “World Energy Resources: Waste to Energy.”132 Petrochemical Feedstocks,” September 21, 2017.
+Brooks, Wang, and Jambeck, “The Chinese Import Ban 155 PlasticsEurope, Conversio Market & Strategy GmbH,
+and Its Impact on Global Plastic Waste Trade.” and myCEPPI, “Plastics – the Facts 2017: An Analysis
+132 Brooks, Wang, and Jambeck, “The Chinese Import Ban of European Plastics Production, Demand and Waste
+and Its Impact on Global Plastic Waste Trade.” Data.”
+133 United Nations Statistics Division, UN Comtrade (New 156 MESAB, “The Circular Economy - a Powerful Force for
+York : United Nations, n.d.), https://search.library.wisc. Climate Mitigation.”
+edu/catalog/9910002505602121. 157 MESAB.
+134 David Blood et al., “Why the World’s Recycling System 158 Kaza et al., “What a Waste 2.0 : A Global Snapshot of
+Stopped Working,” Financial Times, October 25, 2018, Solid Waste Management to 2050.”
+https://www.ft.com/content/360e2524-d71a-11e8- 159 Geyer, Jambeck, and Law, “Production, Use, and Fate of
+a854-33d6f82e62f8. All Plastics Ever Made.”
+135 Lim Sun-Young, Chon Kwon-Pil, and Esther 160 MESAB, “The Circular Economy - a Powerful Force for
+Chung, “Inside the Chaos of Korea’s Plastic Waste Climate Mitigation.”
+Crisis,” Korea JoongAng Daily, April 2018, http:// 161 Zhenwu Tang et al., “Contamination and Risk of Heavy
+koreajoongangdaily.joins.com/news/article/article. Metals in Soils and Sediments from a Typical Plastic
+aspx?aid=3046555. Waste Recycling Area in North China,” Ecotoxicology
+136 Sun-Young, Kwon-Pil, and Chung. and Environmental Safety 122 (December 1, 2015):
+137 Greenpeace, “The Recycling Myth: Malaysia and 343–51, https://doi.org/10.1016/j.ecoenv.2015.08.006.
+the Broken Global Recycling System” (Malaysia:
+Greenpeace, November 27, 2018), http://www.
+greenpeace.org/seasia/Press-Centre/publications/THE-
+46 Solving Plastic Pollution Through AccountabilitySolving plastic pollution
+through accountability 100%
+RECYCLED
+41%
+Increase in
+plastic waste
+104 generation
+by 2030
+Million metric
+tons of plastic at
+risk of leakage
+in 2030
+50%
+111
+Increase in CO2
+emissions across
+plastics value chain Million metric
+by 2030 tons of displaced
+plastic waste by
+2030 without
+China’s waste
+management
+system
+Why we are here
+To stop the degradation of the planet’s natural environment and
+to build a future in which people live in harmony with nature.
+panda.org
+© 1986 Panda symbol WWF – World Wide Fund For Nature (Formerly World Wildlife Fund)
+®© “ W19W8F6 ”P ias nad Wa sWymF bRoel gWisWteFre –d WTroardlde mWaidrke. FWuWndF F, Aorv eNnautuer ed u( FMoormnte-rBlyla Wnco,r 1ld1 9W6i lGdlliafen dF,u Sndw)itzerland
+Te®l .“ +W4W1 2F2” i3s6 a4 W 91W11F FRaexg +is4te1r 2e2d 3Tr6a4d 0e3m3a2r.k .F Wor WcoFn, tRaucet dMeatauivlse rannedy f2u8rt,h er information, please visit our
+International website at www.panda.org © Text 2016 WWF. All rights reserved
+1196 Gland, Switzerland – Tel. +41 22 364 9111; Fax. +41 22 364 0332. For contact details
+and further information, visit our international website at panda.org
+•
+Solving
+PlaStic
+Pollution
+through
+accountability
+go.PanDa.org/PlaSticS
